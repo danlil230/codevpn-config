@@ -33,185 +33,185 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-  - {"name": "🇩🇪 ⭐ Германия · main (6b878dx.nl24.h1clayd.shop:443)", "type": "vless", "server": "6b878dx.nl24.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "6b878dx.nl24.h1clayd.shop", "reality-opts": {"public-key": "_nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8", "short-id": "eaf16e75feabc584"}}
-  - {"name": "🇩🇪 🔔 Германия · main (8ba6c3t.nl24.h1clayd.shop:443)", "type": "vless", "server": "8ba6c3t.nl24.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "8ba6c3t.nl24.h1clayd.shop", "reality-opts": {"public-key": "43bHrvqzL5Sw8lvtDSE3LAlp_0WbixVc7nYcAf17bhg", "short-id": "16b6715de8577aaa"}}
-  - {"name": "🇵🇱 ☃️ Польша · main (af48d6t.pl10.h1clayd.shop:443)", "type": "vless", "server": "af48d6t.pl10.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "af48d6t.pl10.h1clayd.shop", "reality-opts": {"public-key": "yELja29OBDJ2V0qacVXg_5NDN7uNk1YQVMgGKN9Kc2g", "short-id": "f36b61d044905efb"}}
-  - {"name": "🇵🇱 ⭐ Польша · main (9030b9g.pl10.h1clayd.shop:443)", "type": "vless", "server": "9030b9g.pl10.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "9030b9g.pl10.h1clayd.shop", "reality-opts": {"public-key": "oE6MuoxfZqB5fkSnx_XWL28kNoBGODAQk58pRNS3qXY", "short-id": "d28c89350a91e479"}}
-  - {"name": "🎅 ⭐ 🌐 LTE 2 · main · main (185.31.114.249:443)", "type": "vless", "server": "185.31.114.249", "port": 443, "uuid": "c358d323-c2c7-4457-bfdb-dd736ba16d38", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "d7pcwwyzii.a.trbcdn.net"}
-  - {"name": "🇸🇪 ⭐ Швеция · main (88.218.170.118:443)", "type": "vless", "server": "88.218.170.118", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇸🇪 🛷 Швеция · main (88.218.170.118:443)", "servername": "ruswedmicro2.gangplatform.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Hk7E17R41exzrPKAOeETobKQ0LOAmuLSzFXdEwLSmiQ", "short-id": "b92d7008f05da71e"}}
-  - {"name": "🎅 🛷 🌐 LTE 1 · main · main (178.248.236.11:443)", "type": "vless", "server": "178.248.236.11", "port": 443, "uuid": "1afa09d0-d359-11f1-b20f-366953a4fe86", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "tiktok.transitbp2systems.com", "flow": "xtls-rprx-vision#🌐 LTE 1 · main", "reality-opts": {"public-key": "KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU", "short-id": "e34fbbe0114a2ae9"}}
-  - {"name": "🇳🇱 🛷 Нидерланды · main (186.246.48.214:443)", "type": "vless", "server": "186.246.48.214", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇳🇱 Нидерланды · main (186.246.48.214:443)", "servername": "rusbox596.aidating.am", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "WSoclfqxCDnfT4JJOeRXkXedigewJQFCvfKrScqvYTs", "short-id": "5d4c3c6c3990a22a"}}
-  - {"name": "🇩🇪 🎅 Германия · main (217.216.217.127:443)", "type": "vless", "server": "217.216.217.127", "port": 443, "uuid": "By-BlackRay-Channel", "udp": true, "tls": true, "network": "tcp#🇩🇪 германия · main (217.216.217.127:443)", "client-fingerprint": "chrome", "servername": "nl.wordpress.org", "reality-opts": {"public-key": "DHhDwTmyUJETVMQUC3xCUK2yApgnRMsyOUK8oVUceRY", "short-id": "21439457"}}
-  - {"name": "🇳🇱 ❄️ Нидерланды · main (84.54.44.117:443)", "type": "vless", "server": "84.54.44.117", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp#🇳🇱 нидерланды · main (84.54.44.117:443)", "client-fingerprint": "firefox", "servername": "rumicro642.richhoodfoc.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "fPvZxeP0GErdI22fbEAqbMaz-QMumNIDzBNgKZmRsWY", "short-id": "a7b12f3265f97f4a"}}
-  - {"name": "🇺🇸 🎄 США · main (87.242.103.68:443)", "type": "vless", "server": "87.242.103.68", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇺🇸 🧣 США · main (87.242.103.68:443)", "servername": "sbusamicro2.gangtype.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "A88f02j5YK2Zg9DYpTJT-tKpXGRoohF7dILqy_9ZMGY", "short-id": "245d4784b793f853"}}
-  - {"name": "🇷🇺 🧣 Россия · main (45.67.215.21:443)", "type": "vless", "server": "45.67.215.21", "port": 443, "uuid": "3493b1bc-1c65-46e6-9cb6-9dd62b99afea", "udp": true, "tls": true, "network": "xhttp#🇷🇺 ☃️ россия · main (45.67.215.21:443)", "client-fingerprint": "firefox", "servername": "51.baklajann.ru"}
-  - {"name": "🇩🇪 🥂 Германия · main (78.24.92.221:443)", "type": "vless", "server": "78.24.92.221", "port": 443, "uuid": "26156d2f-6cde-455e-a5ac-372d989161f1", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "qq", "servername": "cdn.cdnphotos.org"}
-  - {"name": "🎅 ☃️ 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)", "type": "vless", "server": "129.101.106.233", "port": 8443, "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c", "udp": true, "tls": true, "network": "tcp#🌐 🌐 мир 3 · main", "client-fingerprint": "firefox", "servername": "durov.sky-vault.top", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI", "short-id": "3cbc3d737fb9c4af"}}
-  - {"name": "🇫🇷 🕯️ Франция · main (145.223.71.220:443)", "type": "vless", "server": "145.223.71.220", "port": 443, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "fr.chick-chirik.com", "ws-opts": {"path": "/fr-ws-5b927c40#🇫🇷 Франция · main (145.223.71.220:443)", "headers": {"Host": "fr.chick-chirik.com"}}}
-  - {"name": "🇵🇱 ✨ Польша · main (zorvik.klyck.online:443)", "type": "vless", "server": "zorvik.klyck.online", "port": 443, "uuid": "de32225b-374c-4a6a-830e-7c4e367fcfb5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇵🇱 Польша · main (zorvik.klyck.online:443)", "servername": "zorvik.klyck.online", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "qTwivTdhfTMDVJPsPrpx833IyxQM1DZqxnCby0VF5XE", "short-id": "cfe386d1e27b6085"}}
-  - {"name": "🇩🇪 🧣 Германия · main (45.131.214.89:443)", "type": "vless", "server": "45.131.214.89", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "mhost-de.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
-  - {"name": "🇩🇪 🎁 Германия · main (187.7.206.143:443)", "type": "vless", "server": "187.7.206.143", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "expresshostde-rkn-anty1.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
-  - {"name": "🇷🇺 🛷 Россия · main (200.165.225.235:443)", "type": "vless", "server": "200.165.225.235", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "tw-mnz.zalupa231313.shop", "reality-opts": {"public-key": "Oy2qH2q5DkJgT0mt0N3Ec48NzAUsI2YlulZlaavs1QI", "short-id": "def012"}}
-  - {"name": "🇵🇱 🦌 Польша · main (201.58.139.106:443)", "type": "vless", "server": "201.58.139.106", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "astra-vps-pl.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
-  - {"name": "🇳🇱 🔔 Нидерланды · main (78.17.215.120:443)", "type": "vless", "server": "78.17.215.120", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "viston-de-2-site.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
-  - {"name": "🇷🇺 ☃️ Россия · main (186.246.8.13:443)", "type": "vless", "server": "186.246.8.13", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp#🇷🇺 ❄️ россия · main (186.246.8.13:443)", "client-fingerprint": "firefox", "servername": "wnl.bootless.ru"}
-  - {"name": "🇺🇸 🛷 США · main (31.59.156.16:443)", "type": "vless", "server": "31.59.156.16", "port": 443, "uuid": "80b3cf20-c77c-4fb9-a69e-55c9dadd58c8", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "broe.primetap.cards", "flow": "xtls-rprx-vision#🇺🇸 США · main (31.59.156.16:443)", "reality-opts": {"public-key": "M102pOyYWWXO23uugneRjqRqc30SGQN1jIwCYg9STRE", "short-id": "8acb6e79c1b29c4b"}}
-  - {"name": "🇫🇮 ✨ Финляндия · main (194.87.250.49:443)", "type": "vless", "server": "194.87.250.49", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fial.bootless.ru"}
-  - {"name": "🇳🇱 🔔 Нидерланды · main (72.56.69.70:443)", "type": "vless", "server": "72.56.69.70", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "plaksa.bootless.ru"}
-  - {"name": "🇫🇮 ⭐ Финляндия · main (13.143.166.167:443)", "type": "vless", "server": "13.143.166.167", "port": 443, "uuid": "a38e3651-a36c-445d-87e1-336a7855edb4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fin01.deflink.net"}
-  - {"name": "🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)", "type": "vless", "server": "45.145.42.36", "port": 8443, "uuid": "7c7e1ef3-d6dc-429b-a4be-d70620572995", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "m3.mincreaft.com", "reality-opts": {"public-key": "Mb7cu4CuJgPzszbkMu_P9e_k7EZ0wE_b0qf5m4fK_lQ", "short-id": "2adaed0eb21c336f"}}
+  - {"name": "🇩🇪 🎄 Германия · main (6b878dx.nl24.h1clayd.shop:443)", "type": "vless", "server": "6b878dx.nl24.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "6b878dx.nl24.h1clayd.shop", "reality-opts": {"public-key": "_nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8", "short-id": "eaf16e75feabc584"}}
+  - {"name": "🇩🇪 🕯️ Германия · main (8ba6c3t.nl24.h1clayd.shop:443)", "type": "vless", "server": "8ba6c3t.nl24.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "8ba6c3t.nl24.h1clayd.shop", "reality-opts": {"public-key": "43bHrvqzL5Sw8lvtDSE3LAlp_0WbixVc7nYcAf17bhg", "short-id": "16b6715de8577aaa"}}
+  - {"name": "🇵🇱 🥂 Польша · main (af48d6t.pl10.h1clayd.shop:443)", "type": "vless", "server": "af48d6t.pl10.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "af48d6t.pl10.h1clayd.shop", "reality-opts": {"public-key": "yELja29OBDJ2V0qacVXg_5NDN7uNk1YQVMgGKN9Kc2g", "short-id": "f36b61d044905efb"}}
+  - {"name": "🇵🇱 ❄️ Польша · main (9030b9g.pl10.h1clayd.shop:443)", "type": "vless", "server": "9030b9g.pl10.h1clayd.shop", "port": 443, "uuid": "d92038b6-b470-4267-9c69-2c649bf3f4a4", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "9030b9g.pl10.h1clayd.shop", "reality-opts": {"public-key": "oE6MuoxfZqB5fkSnx_XWL28kNoBGODAQk58pRNS3qXY", "short-id": "d28c89350a91e479"}}
+  - {"name": "🎅 🎁 🌐 LTE 2 · main · main (185.31.114.249:443)", "type": "vless", "server": "185.31.114.249", "port": 443, "uuid": "c358d323-c2c7-4457-bfdb-dd736ba16d38", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "d7pcwwyzii.a.trbcdn.net"}
+  - {"name": "🇸🇪 ❄️ Швеция · main (88.218.170.118:443)", "type": "vless", "server": "88.218.170.118", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇸🇪 🛷 Швеция · main (88.218.170.118:443)", "servername": "ruswedmicro2.gangplatform.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Hk7E17R41exzrPKAOeETobKQ0LOAmuLSzFXdEwLSmiQ", "short-id": "b92d7008f05da71e"}}
+  - {"name": "🎅 🥂 🌐 LTE 1 · main · main (178.248.236.11:443)", "type": "vless", "server": "178.248.236.11", "port": 443, "uuid": "1afa09d0-d359-11f1-b20f-366953a4fe86", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "tiktok.transitbp2systems.com", "flow": "xtls-rprx-vision#🌐 LTE 1 · main", "reality-opts": {"public-key": "KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU", "short-id": "e34fbbe0114a2ae9"}}
+  - {"name": "🇳🇱 ✨ Нидерланды · main (186.246.48.214:443)", "type": "vless", "server": "186.246.48.214", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇳🇱 Нидерланды · main (186.246.48.214:443)", "servername": "rusbox596.aidating.am", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "WSoclfqxCDnfT4JJOeRXkXedigewJQFCvfKrScqvYTs", "short-id": "5d4c3c6c3990a22a"}}
+  - {"name": "🇩🇪 ❄️ Германия · main (217.216.217.127:443)", "type": "vless", "server": "217.216.217.127", "port": 443, "uuid": "By-BlackRay-Channel", "udp": true, "tls": true, "network": "tcp#🇩🇪 германия · main (217.216.217.127:443)", "client-fingerprint": "chrome", "servername": "nl.wordpress.org", "reality-opts": {"public-key": "DHhDwTmyUJETVMQUC3xCUK2yApgnRMsyOUK8oVUceRY", "short-id": "21439457"}}
+  - {"name": "🇳🇱 🔔 Нидерланды · main (84.54.44.117:443)", "type": "vless", "server": "84.54.44.117", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp#🇳🇱 нидерланды · main (84.54.44.117:443)", "client-fingerprint": "firefox", "servername": "rumicro642.richhoodfoc.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "fPvZxeP0GErdI22fbEAqbMaz-QMumNIDzBNgKZmRsWY", "short-id": "a7b12f3265f97f4a"}}
+  - {"name": "🇺🇸 ⭐ США · main (87.242.103.68:443)", "type": "vless", "server": "87.242.103.68", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇺🇸 🧣 США · main (87.242.103.68:443)", "servername": "sbusamicro2.gangtype.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "A88f02j5YK2Zg9DYpTJT-tKpXGRoohF7dILqy_9ZMGY", "short-id": "245d4784b793f853"}}
+  - {"name": "🇷🇺 🔔 Россия · main (45.67.215.21:443)", "type": "vless", "server": "45.67.215.21", "port": 443, "uuid": "3493b1bc-1c65-46e6-9cb6-9dd62b99afea", "udp": true, "tls": true, "network": "xhttp#🇷🇺 ☃️ россия · main (45.67.215.21:443)", "client-fingerprint": "firefox", "servername": "51.baklajann.ru"}
+  - {"name": "🇩🇪 🕯️ Германия · main (78.24.92.221:443)", "type": "vless", "server": "78.24.92.221", "port": 443, "uuid": "26156d2f-6cde-455e-a5ac-372d989161f1", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "qq", "servername": "cdn.cdnphotos.org"}
+  - {"name": "🎅 🥂 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)", "type": "vless", "server": "129.101.106.233", "port": 8443, "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c", "udp": true, "tls": true, "network": "tcp#🌐 🌐 мир 3 · main", "client-fingerprint": "firefox", "servername": "durov.sky-vault.top", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI", "short-id": "3cbc3d737fb9c4af"}}
+  - {"name": "🇫🇷 ❄️ Франция · main (145.223.71.220:443)", "type": "vless", "server": "145.223.71.220", "port": 443, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "fr.chick-chirik.com", "ws-opts": {"path": "/fr-ws-5b927c40#🇫🇷 Франция · main (145.223.71.220:443)", "headers": {"Host": "fr.chick-chirik.com"}}}
+  - {"name": "🇵🇱 ⭐ Польша · main (zorvik.klyck.online:443)", "type": "vless", "server": "zorvik.klyck.online", "port": 443, "uuid": "de32225b-374c-4a6a-830e-7c4e367fcfb5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇵🇱 Польша · main (zorvik.klyck.online:443)", "servername": "zorvik.klyck.online", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "qTwivTdhfTMDVJPsPrpx833IyxQM1DZqxnCby0VF5XE", "short-id": "cfe386d1e27b6085"}}
+  - {"name": "🇩🇪 🥂 Германия · main (45.131.214.89:443)", "type": "vless", "server": "45.131.214.89", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "mhost-de.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
+  - {"name": "🇩🇪 ❄️ Германия · main (187.7.206.143:443)", "type": "vless", "server": "187.7.206.143", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "expresshostde-rkn-anty1.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
+  - {"name": "🇷🇺 🦌 Россия · main (200.165.225.235:443)", "type": "vless", "server": "200.165.225.235", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "tw-mnz.zalupa231313.shop", "reality-opts": {"public-key": "Oy2qH2q5DkJgT0mt0N3Ec48NzAUsI2YlulZlaavs1QI", "short-id": "def012"}}
+  - {"name": "🇵🇱 ✨ Польша · main (201.58.139.106:443)", "type": "vless", "server": "201.58.139.106", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "astra-vps-pl.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
+  - {"name": "🇳🇱 🥂 Нидерланды · main (78.17.215.120:443)", "type": "vless", "server": "78.17.215.120", "port": 443, "uuid": "ca5b2bab-e5f7-4dd4-a4b7-ebd4a34a02ca", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "viston-de-2-site.zalupa231313.shop", "reality-opts": {"public-key": "EoeKDsLFEs6F6XMnkQZgvHJ4FfB4s5g0hSP5JE2RCl0", "short-id": "a1b2c3d4"}}
+  - {"name": "🇷🇺 🎁 Россия · main (186.246.8.13:443)", "type": "vless", "server": "186.246.8.13", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp#🇷🇺 ❄️ россия · main (186.246.8.13:443)", "client-fingerprint": "firefox", "servername": "wnl.bootless.ru"}
+  - {"name": "🇺🇸 🧣 США · main (31.59.156.16:443)", "type": "vless", "server": "31.59.156.16", "port": 443, "uuid": "80b3cf20-c77c-4fb9-a69e-55c9dadd58c8", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "broe.primetap.cards", "flow": "xtls-rprx-vision#🇺🇸 США · main (31.59.156.16:443)", "reality-opts": {"public-key": "M102pOyYWWXO23uugneRjqRqc30SGQN1jIwCYg9STRE", "short-id": "8acb6e79c1b29c4b"}}
+  - {"name": "🇫🇮 🕯️ Финляндия · main (194.87.250.49:443)", "type": "vless", "server": "194.87.250.49", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fial.bootless.ru"}
+  - {"name": "🇳🇱 🎁 Нидерланды · main (72.56.69.70:443)", "type": "vless", "server": "72.56.69.70", "port": 443, "uuid": "00799b08-1090-4ed3-bec0-0fa26816a703", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "plaksa.bootless.ru"}
+  - {"name": "🇫🇮 ☃️ Финляндия · main (13.143.166.167:443)", "type": "vless", "server": "13.143.166.167", "port": 443, "uuid": "a38e3651-a36c-445d-87e1-336a7855edb4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fin01.deflink.net"}
+  - {"name": "🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)", "type": "vless", "server": "45.145.42.36", "port": 8443, "uuid": "7c7e1ef3-d6dc-429b-a4be-d70620572995", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "m3.mincreaft.com", "reality-opts": {"public-key": "Mb7cu4CuJgPzszbkMu_P9e_k7EZ0wE_b0qf5m4fK_lQ", "short-id": "2adaed0eb21c336f"}}
   - {"name": "🇩🇪 🥂 Германия · main (5.83.142.50:443)", "type": "vless", "server": "5.83.142.50", "port": 443, "uuid": "7ce93cef-119d-4cba-9d9d-da0056ba979c", "udp": true, "tls": true, "network": "xhttp#🇩🇪 германия · main (5.83.142.50:443)", "client-fingerprint": "firefox", "servername": "gm1.green-tg.com", "reality-opts": {"public-key": "EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls", "short-id": "0bf13fb706784403"}}
   - {"name": "🇫🇮 🦌 Финляндия · main (45.14.165.62:11811)", "type": "vless", "server": "45.14.165.62", "port": 11811, "uuid": "9bd0f300-082d-4bf3-9f9a-6df689d36b2b", "udp": true, "tls": true, "network": "tcp#🇫🇮 финляндия · main (45.14.165.62:11811)", "client-fingerprint": "firefox", "servername": "cdn.dom.gosuslugi.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "lDw4rTS3T3KS11F92ZtDMJGmbdUJn_IdwpUNgZhGPko", "short-id": "3a"}}
-  - {"name": "🇧🇬 🎁 Болгария · main (13.143.198.140:443)", "type": "vless", "server": "13.143.198.140", "port": 443, "uuid": "a38e3651-a36c-445d-87e1-336a7855edb4", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "blg01.deflink.net", "reality-opts": {"public-key": "pqZCztpkaSLv6LDBXXoxYRCclCC85M7LfxEAg3-RDDI", "short-id": "844ca9e88fa64958"}}
+  - {"name": "🇧🇬 🎅 Болгария · main (13.143.198.140:443)", "type": "vless", "server": "13.143.198.140", "port": 443, "uuid": "a38e3651-a36c-445d-87e1-336a7855edb4", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "blg01.deflink.net", "reality-opts": {"public-key": "pqZCztpkaSLv6LDBXXoxYRCclCC85M7LfxEAg3-RDDI", "short-id": "844ca9e88fa64958"}}
   - {"name": "🇩🇪 🕯️ Германия · main (2.26.252.27:443)", "type": "vless", "server": "2.26.252.27", "port": 443, "uuid": "a38e3651-a36c-445d-87e1-336a7855edb4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "ger01.deflink.net", "reality-opts": {"public-key": "TwjCmZPEnOHZW5QYa2LhobAO8E2LveyrMdX1ZEha9Bo", "short-id": "78270c5caade48d7"}}
-  - {"name": "🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)", "type": "vless", "server": "depius.aether-runet.top", "port": 443, "uuid": "34f837f3-e927-4195-a9ed-b30242a64634", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "depius.aether-runet.top", "flow": "xtls-rprx-vision#🌐 🌐 Мир 11 · main", "reality-opts": {"public-key": "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs", "short-id": "4fa44664f6a566d3"}}
-  - {"name": "🇫🇮 🥂 Финляндия · main (ee.prosetupvideo.shop:443)", "type": "vless", "server": "ee.prosetupvideo.shop", "port": 443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇫🇮 🎅 Финляндия · main (ee.prosetupvideo.shop:443)", "servername": "ee.prosetupvideo.shop", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "lqtZwWjlEE8Sx1ayGSlEZETEAC33mxHWbf-Py8mgrEc", "short-id": "b4146cf5c1af7f90"}}
-  - {"name": "🇫🇷 🦌 Франция · main (82.22.2.137:443)", "type": "vless", "server": "82.22.2.137", "port": 443, "uuid": "7ce93cef-119d-4cba-9d9d-da0056ba979c", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fr2.green-tg.com", "reality-opts": {"public-key": "EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls", "short-id": "0bf13fb706784403"}}
-  - {"name": "🇩🇪 🦌 Германия · main (185.147.26.235:443)", "type": "vless", "server": "185.147.26.235", "port": 443, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "tcp#🇩🇪 германия · main (185.147.26.235:443)", "client-fingerprint": "firefox", "servername": "de.chick-chirik.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY", "short-id": "4098a82e9c343413"}}
-  - {"name": "🎅 ✨ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)", "type": "vless", "server": "ee.prosetupvideo.shop", "port": 61374, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "ee.prosetupvideo.shop", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
-  - {"name": "🇷🇺 ✨ Россия · main (213.171.24.52:443)", "type": "vless", "server": "213.171.24.52", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇷🇺 ✨ Россия · main (213.171.24.52:443)", "servername": "sbrussia1.richhoodfoc.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "NLshsrwmeg_cL7kbLW4sqMfl_Xo6vCOOcB5NcmYhDyE", "short-id": "32cbd8937afcd477"}}
-  - {"name": "🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)", "type": "vless", "server": "vrubivpn.com", "port": 443, "uuid": "800e2f0d-dba0-4acb-96f5-8a276ec21bec", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "vrubivpn.com"}
+  - {"name": "🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)", "type": "vless", "server": "depius.aether-runet.top", "port": 443, "uuid": "34f837f3-e927-4195-a9ed-b30242a64634", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "depius.aether-runet.top", "flow": "xtls-rprx-vision#🌐 🌐 Мир 11 · main", "reality-opts": {"public-key": "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs", "short-id": "4fa44664f6a566d3"}}
+  - {"name": "🇫🇮 🧣 Финляндия · main (ee.prosetupvideo.shop:443)", "type": "vless", "server": "ee.prosetupvideo.shop", "port": 443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇫🇮 🎅 Финляндия · main (ee.prosetupvideo.shop:443)", "servername": "ee.prosetupvideo.shop", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "lqtZwWjlEE8Sx1ayGSlEZETEAC33mxHWbf-Py8mgrEc", "short-id": "b4146cf5c1af7f90"}}
+  - {"name": "🇫🇷 🎁 Франция · main (82.22.2.137:443)", "type": "vless", "server": "82.22.2.137", "port": 443, "uuid": "7ce93cef-119d-4cba-9d9d-da0056ba979c", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fr2.green-tg.com", "reality-opts": {"public-key": "EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls", "short-id": "0bf13fb706784403"}}
+  - {"name": "🇩🇪 🎅 Германия · main (185.147.26.235:443)", "type": "vless", "server": "185.147.26.235", "port": 443, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "tcp#🇩🇪 германия · main (185.147.26.235:443)", "client-fingerprint": "firefox", "servername": "de.chick-chirik.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY", "short-id": "4098a82e9c343413"}}
+  - {"name": "🎅 ⭐ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)", "type": "vless", "server": "ee.prosetupvideo.shop", "port": 61374, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "ee.prosetupvideo.shop", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
+  - {"name": "🇷🇺 🧣 Россия · main (213.171.24.52:443)", "type": "vless", "server": "213.171.24.52", "port": 443, "uuid": "9df9ee1a-0671-4c6c-93c7-65598fb946f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇷🇺 ✨ Россия · main (213.171.24.52:443)", "servername": "sbrussia1.richhoodfoc.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "NLshsrwmeg_cL7kbLW4sqMfl_Xo6vCOOcB5NcmYhDyE", "short-id": "32cbd8937afcd477"}}
+  - {"name": "🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)", "type": "vless", "server": "vrubivpn.com", "port": 443, "uuid": "800e2f0d-dba0-4acb-96f5-8a276ec21bec", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "vrubivpn.com"}
   - {"name": "🇫🇮 ☃️ Финляндия · main (2.27.203.133:443)", "type": "vless", "server": "2.27.203.133", "port": 443, "uuid": "f120881b-3d5c-4583-a039-6ecd07e04c3f", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "p4wd7n.syncpointbase.online"}
-  - {"name": "🇳🇱 🎁 Нидерланды · main (94.183.206.227:443)", "type": "vless", "server": "94.183.206.227", "port": 443, "uuid": "7ce93cef-119d-4cba-9d9d-da0056ba979c", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "nl3.green-tg.com", "reality-opts": {"public-key": "EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls", "short-id": "0bf13fb706784403"}}
-  - {"name": "🇷🇺 🎁 Россия · main (188.72.112.1:443)", "type": "vless", "server": "188.72.112.1", "port": 443, "uuid": "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "cdnok.b2ai.top"}
-  - {"name": "🇵🇱 🎁 Польша · main (153.52.151.53:443)", "type": "vless", "server": "153.52.151.53", "port": 443, "uuid": "7078176e-bb3e-4dd2-aa74-b126e9d51315", "udp": true, "tls": true, "network": "tcp#🇵🇱 польша · main (153.52.151.53:443)", "client-fingerprint": "firefox", "servername": "gateway.icloud.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "6vyMICTvCe2EYyiBt_ErZ4j3yh51MUSRvHUa4veZA1M", "short-id": "da75774ab7dff38b"}}
-  - {"name": "🇺🇸 🦌 США · main (162.35.38.120:25155)", "type": "vless", "server": "162.35.38.120", "port": 25155, "uuid": "62995b2a-8f82-41f8-ac80-dfdfc1253e76", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "48688cr.us12.h1clayd.click", "reality-opts": {"public-key": "I4mzdgz1mvaVDtkDD9AzK1ZJkEaQu_GYEbGIfm_a5UM", "short-id": "0ebb438948cdf356"}}
-  - {"name": "🇳🇱 🎅 Нидерланды · main (194.238.79.86:443)", "type": "vless", "server": "194.238.79.86", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "e60833x.nl7.h1clayd.click", "reality-opts": {"public-key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q", "short-id": "2d2598d60447a967"}}
-  - {"name": "🇫🇮 🕯️ Финляндия · main (104.26.12.54:443)", "type": "vless", "server": "104.26.12.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇫🇮 🎁 Финляндия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇫🇮 🎁 Финляндия · main"}}}
-  - {"name": "🇪🇺 🔔 EU · main (saas.sin.fan:2083)", "type": "vless", "server": "saas.sin.fan", "port": 2083, "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec", "udp": true, "tls": false, "network": "ws", "client-fingerprint": "firefox", "servername": "vp25.1145678.xyz", "ws-opts": {"path": "/comics/ads/threadfp=chrome", "headers": {"Host": "vp25.1145678.xyz"}}}
-  - {"name": "🇨🇾 ☃️ Кипр · main (45.89.105.218:443)", "type": "vless", "server": "45.89.105.218", "port": 443, "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "e293c7t.us3.h1clayd.click#🇨🇾 🛷 Кипр · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w", "short-id": "449f801b009f33f4"}}
-  - {"name": "🇬🇧 🎄 Великобритания · main (160.5.217.235:18569)", "type": "vless", "server": "160.5.217.235", "port": 18569, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇬🇧 🎄 Великобритания · main", "servername": "bg.chick-chirik.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY", "short-id": "67ce41457763df90"}}
-  - {"name": "🇸🇬 🎁 Сингапур · main (185.18.250.7:8443)", "type": "vless", "server": "185.18.250.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🔔 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
-  - {"name": "🇨🇭 ⭐ Швейцария · main (finland.claudpath.com:8443)", "type": "vless", "server": "finland.claudpath.com", "port": 8443, "uuid": "b369df68-e90c-51a7-9025-c5d49376dfe5", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "cdn8-68.cachemesh.top", "reality-opts": {"public-key": "wKtWduFeuLfED3gUZo3KE4_EKlBTK7sNk3DXgRF7HSk", "short-id": "172066e9"}}
-  - {"name": "🇫🇮 ❄️ Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)", "type": "vless", "server": "c3f5cb9e.fi23.h1clayd.shop", "port": 443, "uuid": "018cc321-b683-400c-84df-9f94fc14e44f", "udp": true, "tls": true, "network": "raw", "client-fingerprint": "firefox", "servername": "c3f5cb9e.fi23.h1clayd.shop", "flow": "xtls-rprx-vision#🇫🇮 🧣 Финляндия · main", "reality-opts": {"public-key": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4", "short-id": "aaf5efcafe9a1b1e"}}
-  - {"name": "🇷🇺 🧣 Россия · main (8.6.112.86:443)", "type": "vless", "server": "8.6.112.86", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇷🇺 🎄 Россия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇷🇺 🎄 Россия · main"}}}
-  - {"name": "🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)", "type": "vless", "server": "89.116.46.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🧣 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
-  - {"name": "🇧🇪 ☃️ Бельгия · main (104.254.140.7:8443)", "type": "vless", "server": "104.254.140.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "speed.dulacloud.store#🇧🇪 ⭐ Бельгия · main", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store#🇧🇪 ⭐ Бельгия · main"}}}
+  - {"name": "🇳🇱 🎄 Нидерланды · main (94.183.206.227:443)", "type": "vless", "server": "94.183.206.227", "port": 443, "uuid": "7ce93cef-119d-4cba-9d9d-da0056ba979c", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "nl3.green-tg.com", "reality-opts": {"public-key": "EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls", "short-id": "0bf13fb706784403"}}
+  - {"name": "🇷🇺 🦌 Россия · main (188.72.112.1:443)", "type": "vless", "server": "188.72.112.1", "port": 443, "uuid": "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "cdnok.b2ai.top"}
+  - {"name": "🇵🇱 🎄 Польша · main (153.52.151.53:443)", "type": "vless", "server": "153.52.151.53", "port": 443, "uuid": "7078176e-bb3e-4dd2-aa74-b126e9d51315", "udp": true, "tls": true, "network": "tcp#🇵🇱 польша · main (153.52.151.53:443)", "client-fingerprint": "firefox", "servername": "gateway.icloud.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "6vyMICTvCe2EYyiBt_ErZ4j3yh51MUSRvHUa4veZA1M", "short-id": "da75774ab7dff38b"}}
+  - {"name": "🇺🇸 ☃️ США · main (162.35.38.120:25155)", "type": "vless", "server": "162.35.38.120", "port": 25155, "uuid": "62995b2a-8f82-41f8-ac80-dfdfc1253e76", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "48688cr.us12.h1clayd.click", "reality-opts": {"public-key": "I4mzdgz1mvaVDtkDD9AzK1ZJkEaQu_GYEbGIfm_a5UM", "short-id": "0ebb438948cdf356"}}
+  - {"name": "🇳🇱 🕯️ Нидерланды · main (194.238.79.86:443)", "type": "vless", "server": "194.238.79.86", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "e60833x.nl7.h1clayd.click", "reality-opts": {"public-key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q", "short-id": "2d2598d60447a967"}}
+  - {"name": "🇫🇮 ☃️ Финляндия · main (104.26.12.54:443)", "type": "vless", "server": "104.26.12.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇫🇮 🎁 Финляндия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇫🇮 🎁 Финляндия · main"}}}
+  - {"name": "🇪🇺 🎅 EU · main (saas.sin.fan:2083)", "type": "vless", "server": "saas.sin.fan", "port": 2083, "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec", "udp": true, "tls": false, "network": "ws", "client-fingerprint": "firefox", "servername": "vp25.1145678.xyz", "ws-opts": {"path": "/comics/ads/threadfp=chrome", "headers": {"Host": "vp25.1145678.xyz"}}}
+  - {"name": "🇨🇾 ✨ Кипр · main (45.89.105.218:443)", "type": "vless", "server": "45.89.105.218", "port": 443, "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "e293c7t.us3.h1clayd.click#🇨🇾 🛷 Кипр · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w", "short-id": "449f801b009f33f4"}}
+  - {"name": "🇬🇧 🔔 Великобритания · main (160.5.217.235:18569)", "type": "vless", "server": "160.5.217.235", "port": 18569, "uuid": "7cbd9bf9-a3b1-4257-8406-df6109cd882f", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇬🇧 🎄 Великобритания · main", "servername": "bg.chick-chirik.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY", "short-id": "67ce41457763df90"}}
+  - {"name": "🇸🇬 🛷 Сингапур · main (185.18.250.7:8443)", "type": "vless", "server": "185.18.250.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🔔 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
+  - {"name": "🇨🇭 ✨ Швейцария · main (finland.claudpath.com:8443)", "type": "vless", "server": "finland.claudpath.com", "port": 8443, "uuid": "b369df68-e90c-51a7-9025-c5d49376dfe5", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "cdn8-68.cachemesh.top", "reality-opts": {"public-key": "wKtWduFeuLfED3gUZo3KE4_EKlBTK7sNk3DXgRF7HSk", "short-id": "172066e9"}}
+  - {"name": "🇫🇮 🦌 Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)", "type": "vless", "server": "c3f5cb9e.fi23.h1clayd.shop", "port": 443, "uuid": "018cc321-b683-400c-84df-9f94fc14e44f", "udp": true, "tls": true, "network": "raw", "client-fingerprint": "firefox", "servername": "c3f5cb9e.fi23.h1clayd.shop", "flow": "xtls-rprx-vision#🇫🇮 🧣 Финляндия · main", "reality-opts": {"public-key": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4", "short-id": "aaf5efcafe9a1b1e"}}
+  - {"name": "🇷🇺 🎅 Россия · main (8.6.112.86:443)", "type": "vless", "server": "8.6.112.86", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇷🇺 🎄 Россия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇷🇺 🎄 Россия · main"}}}
+  - {"name": "🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)", "type": "vless", "server": "89.116.46.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🧣 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
+  - {"name": "🇧🇪 🦌 Бельгия · main (104.254.140.7:8443)", "type": "vless", "server": "104.254.140.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "speed.dulacloud.store#🇧🇪 ⭐ Бельгия · main", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store#🇧🇪 ⭐ Бельгия · main"}}}
   - {"name": "🇷🇺 🕯️ Россия · main (brookhaven.moltex.click:443)", "type": "vless", "server": "brookhaven.moltex.click", "port": 443, "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "brookhaven.moltex.click"}
-  - {"name": "🎅 🔔 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)", "type": "vless", "server": "146.75.117.242", "port": 443, "uuid": "4612b62d-3bc7-4a12-9957-eda9797ddee6", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "barbered-mattocks.video-streams.org", "ws-opts": {"path": "/ws#🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms · main", "headers": {"Host": "barbered-mattocks.video-streams.org"}}}
-  - {"name": "🎅 🕯️ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)", "type": "vless", "server": "ancient-haze-d203.vpnetwork3567.workers.dev", "port": 443, "uuid": "963A4918-A630-29DA-A873-093CDF8AD784", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "ancient-haze-d203.vpnetwork3567.workers.dev#🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)", "ws-opts": {"path": "/", "headers": {"Host": "ancient-haze-d203.vpnetwork3567.workers.dev#🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"}}}
-  - {"name": "🇸🇪 🎅 Швеция · main (172.67.168.139:443)", "type": "vless", "server": "172.67.168.139", "port": 443, "uuid": "50414e45-4c5f-5a45-5553-647c99716a54", "udp": true, "tls": true, "network": "ws#🇸🇪 ⭐ швеция · main (172.67.168.139:443)", "client-fingerprint": "firefox", "servername": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"}
-  - {"name": "🇭🇰 🎄 Гонконг · main (46.8.101.232:8443)", "type": "vless", "server": "46.8.101.232", "port": 8443, "uuid": "f09b4bbe-a817-48aa-b698-1c537f7c4cb0", "udp": true, "tls": true, "network": "ws#🇭🇰 🛷 гонконг · main", "client-fingerprint": "firefox", "servername": "next-8zs.pages.dev"}
-  - {"name": "🇹🇼 🕯️ Тайвань · main (104.18.33.141:443)", "type": "vless", "server": "104.18.33.141", "port": 443, "uuid": "0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇹🇼 🎅 Тайвань · main", "servername": "kclx.eu.org", "ws-opts": {"path": "/154.16.10.34-8080", "headers": {"Host": "kclx.eu.org"}}}
-  - {"name": "🇽🇽 🔔 XX · main (103.24.207.130:9443)", "type": "vless", "server": "103.24.207.130", "port": 9443, "uuid": "9cf3ab06-71c2-4777-97de-342d16fafc19", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "internity.ru", "reality-opts": {"public-key": "6vubZmkLVtaiFF8JyGFy7XSy2pc7ywN4P625QLKw8wc", "short-id": "11979c0c9b2da371"}}
-  - {"name": "🇪🇺 🧣 EU · main (201.51.2.188:443)", "type": "vless", "server": "201.51.2.188", "port": 443, "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fieldmark.merlano.monster"}
-  - {"name": "🇬🇧 🕯️ Великобритания · main (195.206.235.139:443)", "type": "vless", "server": "195.206.235.139", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "717252g.nl8.h1clayd.click", "reality-opts": {"public-key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU", "short-id": "d3bd772514c87d28"}}
-  - {"name": "🇩🇪 🎁 Германия · main (154.197.64.252:443)", "type": "vless", "server": "154.197.64.252", "port": 443, "uuid": "783aaf61-33c6-4e9b-be63-db2dad0cd6db", "udp": true, "tls": true, "network": "ws#🇩🇪 🦌 германия · main (154.197.64.252:443)", "client-fingerprint": "firefox", "servername": "worker3.fifed36752.workers.dev"}
-  - {"name": "🇩🇪 🕯️ Германия · main (tapestry.gerqix.online:443)", "type": "vless", "server": "tapestry.gerqix.online", "port": 443, "uuid": "0b6a7fe0-206b-4071-9f96-cd397d1ec01a", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "tapestry.gerqix.online"}
-  - {"name": "🇷🇺 🛷 Россия · main (188.225.36.19:443)", "type": "vless", "server": "188.225.36.19", "port": 443, "uuid": "a077dc9a-712f-48ea-b75c-d94af64011ec", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇷🇺 ❄️ Россия · main (188.225.36.19:443)", "servername": "spb.b2ai.top", "flow": "xtls-rprx-vision-udp443"}
-  - {"name": "🇩🇪 🎁 Германия · main (172.67.68.157:443)", "type": "vless", "server": "172.67.68.157", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇩🇪 🕯️ Германия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇩🇪 🕯️ Германия · main"}}}
-  - {"name": "🇸🇬 🥂 Сингапур · main (5.10.244.7:8443)", "type": "vless", "server": "5.10.244.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🎄 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
-  - {"name": "🇫🇮 🎅 Финляндия · main (2.27.26.142:443)", "type": "vless", "server": "2.27.26.142", "port": 443, "uuid": "9fdec6be-b6b5-4f18-bac0-461cb7953ff0", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇫🇮 🎄 Финляндия · main", "servername": "aq-1.global-cdn.org", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8", "short-id": "90f9d05bf95cb335"}}
-  - {"name": "🇬🇧 🛷 Великобритания · main (162.159.135.234:8443)", "type": "vless", "server": "162.159.135.234", "port": 8443, "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "vp17.1145678.xyz", "ws-opts": {"path": "/class/toolfp#🇬🇧 🎁 Великобритания · main", "headers": {"Host": "vp17.1145678.xyz"}}}
-  - {"name": "🇸🇪 ☃️ Швеция · main (104.21.26.207:443)", "type": "vless", "server": "104.21.26.207", "port": 443, "uuid": "50414e45-4c5f-5a45-5553-647c99716a54", "udp": true, "tls": true, "network": "ws#🇸🇪 ☃️ швеция · main (104.21.26.207:443)", "client-fingerprint": "firefox", "servername": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"}
-  - {"name": "🇱🇻 🎅 Латвия · main (latvia-1.shared-download.vip:443)", "type": "vless", "server": "latvia-1.shared-download.vip", "port": 443, "uuid": "24073efa-b561-4a0f-bc4c-7ef4e73f641c", "udp": true, "tls": true, "network": "raw", "client-fingerprint": "firefox", "servername": "latvia-1.shared-download.vip#🇱🇻 🎅 Латвия · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ", "short-id": "6ba85179e30d4fc2"}}
+  - {"name": "🎅 ✨ 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)", "type": "vless", "server": "146.75.117.242", "port": 443, "uuid": "4612b62d-3bc7-4a12-9957-eda9797ddee6", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "barbered-mattocks.video-streams.org", "ws-opts": {"path": "/ws#🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms · main", "headers": {"Host": "barbered-mattocks.video-streams.org"}}}
+  - {"name": "🎅 ⭐ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)", "type": "vless", "server": "ancient-haze-d203.vpnetwork3567.workers.dev", "port": 443, "uuid": "963A4918-A630-29DA-A873-093CDF8AD784", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "ancient-haze-d203.vpnetwork3567.workers.dev#🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)", "ws-opts": {"path": "/", "headers": {"Host": "ancient-haze-d203.vpnetwork3567.workers.dev#🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"}}}
+  - {"name": "🇸🇪 🎁 Швеция · main (172.67.168.139:443)", "type": "vless", "server": "172.67.168.139", "port": 443, "uuid": "50414e45-4c5f-5a45-5553-647c99716a54", "udp": true, "tls": true, "network": "ws#🇸🇪 ⭐ швеция · main (172.67.168.139:443)", "client-fingerprint": "firefox", "servername": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"}
+  - {"name": "🇭🇰 ✨ Гонконг · main (46.8.101.232:8443)", "type": "vless", "server": "46.8.101.232", "port": 8443, "uuid": "f09b4bbe-a817-48aa-b698-1c537f7c4cb0", "udp": true, "tls": true, "network": "ws#🇭🇰 🛷 гонконг · main", "client-fingerprint": "firefox", "servername": "next-8zs.pages.dev"}
+  - {"name": "🇹🇼 🎅 Тайвань · main (104.18.33.141:443)", "type": "vless", "server": "104.18.33.141", "port": 443, "uuid": "0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇹🇼 🎅 Тайвань · main", "servername": "kclx.eu.org", "ws-opts": {"path": "/154.16.10.34-8080", "headers": {"Host": "kclx.eu.org"}}}
+  - {"name": "🇽🇽 🦌 XX · main (103.24.207.130:9443)", "type": "vless", "server": "103.24.207.130", "port": 9443, "uuid": "9cf3ab06-71c2-4777-97de-342d16fafc19", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "internity.ru", "reality-opts": {"public-key": "6vubZmkLVtaiFF8JyGFy7XSy2pc7ywN4P625QLKw8wc", "short-id": "11979c0c9b2da371"}}
+  - {"name": "🇪🇺 🎁 EU · main (201.51.2.188:443)", "type": "vless", "server": "201.51.2.188", "port": 443, "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "fieldmark.merlano.monster"}
+  - {"name": "🇬🇧 🥂 Великобритания · main (195.206.235.139:443)", "type": "vless", "server": "195.206.235.139", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "717252g.nl8.h1clayd.click", "reality-opts": {"public-key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU", "short-id": "d3bd772514c87d28"}}
+  - {"name": "🇩🇪 🔔 Германия · main (154.197.64.252:443)", "type": "vless", "server": "154.197.64.252", "port": 443, "uuid": "783aaf61-33c6-4e9b-be63-db2dad0cd6db", "udp": true, "tls": true, "network": "ws#🇩🇪 🦌 германия · main (154.197.64.252:443)", "client-fingerprint": "firefox", "servername": "worker3.fifed36752.workers.dev"}
+  - {"name": "🇩🇪 ❄️ Германия · main (tapestry.gerqix.online:443)", "type": "vless", "server": "tapestry.gerqix.online", "port": 443, "uuid": "0b6a7fe0-206b-4071-9f96-cd397d1ec01a", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "tapestry.gerqix.online"}
+  - {"name": "🇷🇺 🎁 Россия · main (188.225.36.19:443)", "type": "vless", "server": "188.225.36.19", "port": 443, "uuid": "a077dc9a-712f-48ea-b75c-d94af64011ec", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇷🇺 ❄️ Россия · main (188.225.36.19:443)", "servername": "spb.b2ai.top", "flow": "xtls-rprx-vision-udp443"}
+  - {"name": "🇩🇪 ✨ Германия · main (172.67.68.157:443)", "type": "vless", "server": "172.67.68.157", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇩🇪 🕯️ Германия · main", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇩🇪 🕯️ Германия · main"}}}
+  - {"name": "🇸🇬 🧣 Сингапур · main (5.10.244.7:8443)", "type": "vless", "server": "5.10.244.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🎄 Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
+  - {"name": "🇫🇮 🛷 Финляндия · main (2.27.26.142:443)", "type": "vless", "server": "2.27.26.142", "port": 443, "uuid": "9fdec6be-b6b5-4f18-bac0-461cb7953ff0", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇫🇮 🎄 Финляндия · main", "servername": "aq-1.global-cdn.org", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8", "short-id": "90f9d05bf95cb335"}}
+  - {"name": "🇬🇧 🕯️ Великобритания · main (162.159.135.234:8443)", "type": "vless", "server": "162.159.135.234", "port": 8443, "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "vp17.1145678.xyz", "ws-opts": {"path": "/class/toolfp#🇬🇧 🎁 Великобритания · main", "headers": {"Host": "vp17.1145678.xyz"}}}
+  - {"name": "🇸🇪 ❄️ Швеция · main (104.21.26.207:443)", "type": "vless", "server": "104.21.26.207", "port": 443, "uuid": "50414e45-4c5f-5a45-5553-647c99716a54", "udp": true, "tls": true, "network": "ws#🇸🇪 ☃️ швеция · main (104.21.26.207:443)", "client-fingerprint": "firefox", "servername": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"}
+  - {"name": "🇱🇻 🧣 Латвия · main (latvia-1.shared-download.vip:443)", "type": "vless", "server": "latvia-1.shared-download.vip", "port": 443, "uuid": "24073efa-b561-4a0f-bc4c-7ef4e73f641c", "udp": true, "tls": true, "network": "raw", "client-fingerprint": "firefox", "servername": "latvia-1.shared-download.vip#🇱🇻 🎅 Латвия · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ", "short-id": "6ba85179e30d4fc2"}}
   - {"name": "🇫🇮 ❄️ Финляндия · main (kclx.eu.org:443)", "type": "vless", "server": "kclx.eu.org", "port": 443, "uuid": "0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "kclx.eu.org", "ws-opts": {"path": "/154.16.10.34-8080#🇫🇮 🥂 Финляндия · main", "headers": {"Host": "kclx.eu.org"}}}
-  - {"name": "🇸🇬 ✨ Сингапур · main (27.50.49.7:8443)", "type": "vless", "server": "27.50.49.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 ⭐ Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
-  - {"name": "🇸🇬 ☃️ Сингапур · main (news.zoom.us:8443)", "type": "vless", "server": "news.zoom.us", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🎅 Сингапур · main", "servername": "matrix.learnpodedu.com", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com"}}}
-  - {"name": "🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)", "type": "vless", "server": "e60833x.nl7.h1clayd.click", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "e60833x.nl7.h1clayd.click", "reality-opts": {"public-key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q", "short-id": "2d2598d60447a967"}}
-  - {"name": "🇺🇸 🎁 США · main (38.95.76.93:443)", "type": "vless", "server": "38.95.76.93", "port": 443, "uuid": "b4d03a4c-3e34-4cbc-b0c9-05957748552a", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "www.amazon.com#🇺🇸 🔔 США · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "rsEOeimpWDYomTH1LDjPTMktj39p7yjPPZ1eG16yFRM", "short-id": "d78582da98f963c8"}}
-  - {"name": "🇷🇺 🎅 Россия · main (189.74.117.15:443)", "type": "vless", "server": "189.74.117.15", "port": 443, "uuid": "ffc83d95-6d95-436c-8dd9-3cfd587251ea", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "api.videodolina.cc#🇷🇺 🦌 Россия · main (189.74.117.15:443)", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs", "short-id": "a8"}}
-  - {"name": "🇨🇦 ❄️ Канада · main (104.21.6.60:8443)", "type": "vless", "server": "104.21.6.60", "port": 8443, "uuid": "53035563-df32-463c-b23a-5e14535793b2", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "ios#🇨🇦 🎅 Канада · main (104.21.6.60:8443)", "servername": "dimu-vz7e.ezaccess1717bbf.workers.dev", "ws-opts": {"path": "/stream/DEVCOP/5e14535793b2?ed=2048", "headers": {"Host": "dimu-vz7e.ezaccess1717bbf.workers.dev"}}}
-  - {"name": "🇷🇺 🦌 Россия · main (188.68.216.33:443)", "type": "vless", "server": "188.68.216.33", "port": 443, "uuid": "f139c8e2-d5f6-0001-bf9e-1601f0c40a6f", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "chrome", "servername": "pmdhivnevikmltdhqp.fcloudservices.site#🇷🇺 ☃️ Россия · main"}
+  - {"name": "🇸🇬 🥂 Сингапур · main (27.50.49.7:8443)", "type": "vless", "server": "27.50.49.7", "port": 8443, "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 ⭐ Сингапур · main", "servername": "speed.dulacloud.store", "ws-opts": {"path": "/dula?Telegram-WangCai2", "headers": {"Host": "speed.dulacloud.store"}}}
+  - {"name": "🇸🇬 🥂 Сингапур · main (news.zoom.us:8443)", "type": "vless", "server": "news.zoom.us", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome#🇸🇬 🎅 Сингапур · main", "servername": "matrix.learnpodedu.com", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com"}}}
+  - {"name": "🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)", "type": "vless", "server": "e60833x.nl7.h1clayd.click", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "e60833x.nl7.h1clayd.click", "reality-opts": {"public-key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q", "short-id": "2d2598d60447a967"}}
+  - {"name": "🇺🇸 🧣 США · main (38.95.76.93:443)", "type": "vless", "server": "38.95.76.93", "port": 443, "uuid": "b4d03a4c-3e34-4cbc-b0c9-05957748552a", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "www.amazon.com#🇺🇸 🔔 США · main", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "rsEOeimpWDYomTH1LDjPTMktj39p7yjPPZ1eG16yFRM", "short-id": "d78582da98f963c8"}}
+  - {"name": "🇷🇺 🕯️ Россия · main (189.74.117.15:443)", "type": "vless", "server": "189.74.117.15", "port": 443, "uuid": "ffc83d95-6d95-436c-8dd9-3cfd587251ea", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "api.videodolina.cc#🇷🇺 🦌 Россия · main (189.74.117.15:443)", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs", "short-id": "a8"}}
+  - {"name": "🇨🇦 ☃️ Канада · main (104.21.6.60:8443)", "type": "vless", "server": "104.21.6.60", "port": 8443, "uuid": "53035563-df32-463c-b23a-5e14535793b2", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "ios#🇨🇦 🎅 Канада · main (104.21.6.60:8443)", "servername": "dimu-vz7e.ezaccess1717bbf.workers.dev", "ws-opts": {"path": "/stream/DEVCOP/5e14535793b2?ed=2048", "headers": {"Host": "dimu-vz7e.ezaccess1717bbf.workers.dev"}}}
+  - {"name": "🇷🇺 🛷 Россия · main (188.68.216.33:443)", "type": "vless", "server": "188.68.216.33", "port": 443, "uuid": "f139c8e2-d5f6-0001-bf9e-1601f0c40a6f", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "chrome", "servername": "pmdhivnevikmltdhqp.fcloudservices.site#🇷🇺 ☃️ Россия · main"}
   - {"name": "🇳🇱 ⭐ Нидерланды · main (xinnusvpn.duckdns.org:8443)", "type": "vless", "server": "xinnusvpn.duckdns.org", "port": 8443, "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef", "udp": true, "tls": true, "network": "ws#🇳🇱 🧣 нидерланды · main (xinnusvpn.duckdns.org:8443)", "client-fingerprint": "chrome", "servername": "xinnusvpn.duckdns.org"}
-  - {"name": "🇪🇪 🎅 Эстония · main (31.58.212.76:8443)", "type": "vless", "server": "31.58.212.76", "port": 8443, "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173", "udp": true, "tls": true, "network": "raw#🇪🇪 ⭐ эстония · main", "client-fingerprint": "firefox", "servername": "frames.larchstatic.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM", "short-id": "8c5d1aac44870976"}}
-  - {"name": "🇺🇸 🧣 США · main (rrrrrrrr.260920-006.ccwu.cc:443)", "type": "vless", "server": "rrrrrrrr.260920-006.ccwu.cc", "port": 443, "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "android", "servername": "rrrrrrrr.260920-006.ccwu.cc"}
-  - {"name": "🇩🇪 🔔 Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-5hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇩🇪 Германия ➔ 🇳🇱 Нидерланды · каскад #10", "servername": "river-3-369.rtbcdn.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "4b227777d4dd"}}
-  - {"name": "🇳🇱 🕯️ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-4hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "chrome#🇳🇱 Нидерланды ➔ 🇷🇺 Россия · каскад #2", "servername": "player.mediavitrina.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "d4735e3a265e"}}
-  - {"name": "🇬🇧 🔔 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)", "type": "vless", "server": "37.18.14.156", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "ios#🇬🇧 ❄️ Великобритания ➔ 🇷🇺 Россия · каскад", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
+  - {"name": "🇪🇪 🧣 Эстония · main (31.58.212.76:8443)", "type": "vless", "server": "31.58.212.76", "port": 8443, "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173", "udp": true, "tls": true, "network": "raw#🇪🇪 ⭐ эстония · main", "client-fingerprint": "firefox", "servername": "frames.larchstatic.com", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM", "short-id": "8c5d1aac44870976"}}
+  - {"name": "🇺🇸 ☃️ США · main (rrrrrrrr.260920-006.ccwu.cc:443)", "type": "vless", "server": "rrrrrrrr.260920-006.ccwu.cc", "port": 443, "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "android", "servername": "rrrrrrrr.260920-006.ccwu.cc"}
+  - {"name": "🇩🇪 ⭐ Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-5hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇩🇪 Германия ➔ 🇳🇱 Нидерланды · каскад #10", "servername": "river-3-369.rtbcdn.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "4b227777d4dd"}}
+  - {"name": "🇳🇱 ✨ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-4hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "chrome#🇳🇱 Нидерланды ➔ 🇷🇺 Россия · каскад #2", "servername": "player.mediavitrina.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "d4735e3a265e"}}
+  - {"name": "🇬🇧 🎅 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)", "type": "vless", "server": "37.18.14.156", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "ios#🇬🇧 ❄️ Великобритания ➔ 🇷🇺 Россия · каскад", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
   - {"name": "🇦🇹 🎅 Австрия ➔ 🇳🇱 Нидерланды · каскад (45.10.54.220:443)", "type": "vless", "server": "45.10.54.220", "port": 443, "uuid": "7174e769-b7e0-006f-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "android#🇦🇹 ✨ Австрия ➔ 🇳🇱 Нидерланды · каскад", "servername": "mt220.marketmust.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
-  - {"name": "🇩🇪 🧣 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)", "type": "vless", "server": "37.228.91.218", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "ios#🇩🇪 🎄 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)", "servername": "mst18.salesmarketmsk.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
-  - {"name": "🇮🇱 🧣 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)", "type": "vless", "server": "95.215.108.91", "port": 2083, "uuid": "fb721937-6284-0024-9cbd-c3ba2cb66b4a", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge#🇮🇱 🔔 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)", "servername": "95-215-108-91.sslip.io"}
-  - {"name": "🇳🇱 🧣 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)", "type": "vless", "server": "37.228.91.155", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "safari#🇳🇱 🧣 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)", "servername": "mst5.marketmust.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
-  - {"name": "🇳🇱 🥂 Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)", "type": "vless", "server": "mst5.marketmust.ru", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "ios#🇳🇱 🥂 Нидерланды ➔ 🇸🇪 Швеция · каскад", "servername": "mst5.marketmust.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
-  - {"name": "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)", "type": "vless", "server": "104.18.20.69", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 ⭐ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 ⭐ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"}}}
-  - {"name": "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)", "type": "vless", "server": "104.18.21.69", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
-  - {"name": "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "type": "vless", "server": "104.20.5.134", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"}}}
-  - {"name": "🇨🇦 🥂 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)", "type": "vless", "server": "104.20.6.134", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"}}}
-  - {"name": "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)", "type": "vless", "server": "104.24.196.20", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
-  - {"name": "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)", "type": "vless", "server": "104.24.197.20", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад"}}}
-  - {"name": "🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)", "type": "vless", "server": "104.26.12.31", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"}}}
-  - {"name": "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)", "type": "vless", "server": "104.26.12.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
-  - {"name": "🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)", "type": "vless", "server": "104.26.13.31", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"}}}
-  - {"name": "🇨🇦 🎁 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)", "type": "vless", "server": "104.26.13.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
-  - {"name": "🎅 🛷 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)", "type": "vless", "server": "r3.pythonmakemigreat.wiki", "port": 8443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge#🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8", "servername": "assets.study.golangwikito.cfd", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
-  - {"name": "🎅 🎁 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)", "type": "vless", "server": "r4.pythonmakemigreat.wiki", "port": 8443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "ios#🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13", "servername": "assets.study.golangwikito.cfd", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
-  - {"name": "🇪🇪 🎄 Эстония — обход БС (185.178.208.167:443)", "type": "vless", "server": "185.178.208.167", "port": 443, "uuid": "c2b17066-5386-0001-803b-5e652c0528f9", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox#🇪🇪 Эстония — обход БС #13", "servername": "trx.tools", "ws-opts": {"path": "/session", "headers": {"Host": "trx.tools"}}}
-  - {"name": "🇳🇱 ❄️ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-4hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "safari#🇳🇱 Нидерланды — обход БС #12", "servername": "player.mediavitrina.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "d4735e3a265e"}}
-  - {"name": "🇺🇸 ❄️ США — обход БС (ggssstreaming.ru:443)", "type": "vless", "server": "ggssstreaming.ru", "port": 443, "uuid": "9a9f167d-b461-466f-be50-f0ffd598a6f8", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "ios#🇺🇸 США — обход БС #21", "servername": "ggssstreaming.ru", "reality-opts": {"public-key": "eEFdwr8aYs2rk6zKvJH1rZgA7ovy42WSH-iFa9K6cTU", "short-id": "c8b4a5719bd797b8"}}
-  - {"name": "🇺🇸 ☃️ США — обход БС (api.ggssstreaming.ru:443)", "type": "vless", "server": "api.ggssstreaming.ru", "port": 443, "uuid": "9a9f167d-b461-466f-be50-f0ffd598a6f8", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "qq#🇺🇸 США — обход БС #29", "servername": "api.ggssstreaming.ru", "reality-opts": {"public-key": "r445h-YroH5eENllZFKxE6XndWGAc9SBPAzfyIHnajQ", "short-id": "07b7580eec1fec3a"}}
-  - {"name": "🇷🇺 ✨ Россия — обход БС (curlypebble.com:2053)", "type": "vless", "server": "curlypebble.com", "port": 2053, "uuid": "37af0181-5598-4aad-a040-d926bcb65757", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome#🇷🇺 Россия — обход БС #30", "servername": "curlypebble.com"}
-  - {"name": "🎅 🧣 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)", "type": "vless", "server": "196.245.52.187", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "04535dt.us8.h1clayd.click"}
-  - {"name": "🇳🇱 🎄 Нидерланды — обход БС (93.183.127.54:2087)", "type": "vless", "server": "93.183.127.54", "port": 2087, "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox#🇳🇱 ❄️ Нидерланды — обход БС", "servername": "harbor.blog-forme.ru", "reality-opts": {"public-key": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY", "short-id": "3258252d44113e23"}}
-  - {"name": "🇫🇮 ⭐ Финляндия — обход БС (144.31.249.159:2053)", "type": "vless", "server": "144.31.249.159", "port": 2053, "uuid": "7c768ae5-33eb-4460-b901-cffa40948c5f", "udp": true, "tls": true, "network": "xhttp#🇫🇮 ❄️ финляндия — обход бс", "client-fingerprint": "firefox", "servername": "flsh.luna-nodes.com", "reality-opts": {"public-key": "4zpFl-kdSaBlWcL9tqunp9gQQRwNrpeua_OFx3oD7WI", "short-id": "98383c4e8a3f1b74"}}
-  - {"name": "🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)", "type": "wireguard", "server": "tel.de.tribukvy.ltd", "port": 4198, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
-  - {"name": "🇩🇪 ✨ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)", "type": "wireguard", "server": "tel.de.tribukvy.ltd", "port": 2408, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
-  - {"name": "🇫🇮 🧣 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)", "type": "wireguard", "server": "tel.fi.tribukvy.ltd", "port": 8742, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
-  - {"name": "🇪🇪 🛷 Эстония — обход БС (82.202.182.32:5269)", "type": "vless", "server": "82.202.182.32", "port": 5269, "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq", "servername": "max.ru", "reality-opts": {"public-key": "meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA", "short-id": "4b198dc3bfffb7af"}}
-  - {"name": "🇬🇧 🛷 Великобритания — обход БС (217.19.122.144:1505)", "type": "vless", "server": "217.19.122.144", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc#🇬🇧 ⭐ великобритания — обход бс", "client-fingerprint": "firefox", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
-  - {"name": "🇬🇧 🥂 Великобритания — обход БС (37.18.14.156:1505)", "type": "vless", "server": "37.18.14.156", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc#🇬🇧 🧣 великобритания — обход бс", "client-fingerprint": "chrome", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
-  - {"name": "🇬🇧 🎅 Великобритания — обход БС (185.86.147.85:48123)", "type": "vless", "server": "185.86.147.85", "port": 48123, "uuid": "08fad098-c34a-4c7e-9434-b8360a0a0415", "udp": true, "tls": true, "network": "tcp#🇬🇧 ❄️ великобритания — обход бс", "client-fingerprint": "firefox", "servername": "passport.yandex.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ", "short-id": "cf6a9710478b871b"}}
-  - {"name": "🇳🇱 🕯️ Нидерланды — обход БС (185.86.147.184:10490)", "type": "vless", "server": "185.86.147.184", "port": 10490, "uuid": "8328e61d-a855-46da-8b04-0a34e7d9558c", "udp": true, "tls": true, "network": "tcp#🇳🇱 🔔 нидерланды — обход бс (185.86.147.184:10490)", "client-fingerprint": "firefox", "servername": "ads.x5.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI", "short-id": "4326"}}
-  - {"name": "🇳🇱 🦌 Нидерланды — обход БС (217.19.123.47:443)", "type": "vless", "server": "217.19.123.47", "port": 443, "uuid": "68eb9113-416b-4ac9-8b10-4de023aec876", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "api-maps.yandex.ru", "flow": "xtls-rprx-vision#🇳🇱 🦌 Нидерланды — обход БС", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "6b86b273ff34"}}
-  - {"name": "🇵🇱 ☃️ Польша — обход БС (95.167.57.139:8443)", "type": "vless", "server": "95.167.57.139", "port": 8443, "uuid": "11dc0bb7-c8ef-4033-9924-81524723866f", "udp": true, "tls": true, "network": "tcp#🇵🇱 🎄 польша — обход бс", "client-fingerprint": "firefox", "servername": "passport.yandex.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "MviR51bIrtPRyzCJ3DGQCpKBXBFJN7RHQF2UxhTBV1A", "short-id": "cb324d1ae051ec2a"}}
-  - {"name": "🇷🇺 ❄️ Россия — обход БС (188.225.83.89:443)", "type": "vless", "server": "188.225.83.89", "port": 443, "uuid": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "hellofirefox_120", "servername": "max.ru", "reality-opts": {"public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI", "short-id": "db04ce8bdb8900f1"}}
-  - {"name": "🇷🇺 ❄️ Россия — обход БС (159.194.229.179:443)", "type": "vless", "server": "159.194.229.179", "port": 443, "uuid": "de541dcc-653b-42a9-9609-ce3646cb81d1", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇷🇺 ✨ Россия — обход БС", "servername": "static.rutube.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno", "short-id": "00000000"}}
-  - {"name": "🎅 🎄 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)", "type": "vless", "server": "95.215.108.91", "port": 2083, "uuid": "fb721937-6284-0024-9cbd-c3ba2cb66b4a", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox#🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС", "servername": "95-215-108-91.sslip.io"}
-  - {"name": "🇩🇪 🕯️ Германия — обход БС (104.19.229.21:443)", "type": "vless", "server": "104.19.229.21", "port": 443, "uuid": "a25e0e1d-a6ee-41a7-89d6-5dda0e9a6c49", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.libagom721.workers.dev", "ws-opts": {"path": "/qllyWMia8CQn9X3A?ed=2560", "headers": {"Host": "worker3.libagom721.workers.dev"}}}
-  - {"name": "🇳🇱 ✨ Нидерланды — обход БС (nl-07.avroraservice.online:8443)", "type": "vless", "server": "nl-07.avroraservice.online", "port": 8443, "uuid": "1ade7da3-edbe-4e1d-acd3-9738379a0dac", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "safari", "servername": "cdn-nl.cahmes.space", "reality-opts": {"public-key": "R3xeImGP5Bsx42LkRruIs3vIKHnPVR9aodbouAiemzM", "short-id": "d73a212e98084d3b"}}
-  - {"name": "🇧🇾 ⭐ Беларусь — обход БС (45.67.215.178:443)", "type": "vless", "server": "45.67.215.178", "port": 443, "uuid": "fae12007-4319-42fb-a968-dc851e8719b9", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "19.baklajann.ru"}
-  - {"name": "🇫🇷 🎄 Франция — обход БС (87.120.126.127:443)", "type": "vless", "server": "87.120.126.127", "port": 443, "uuid": "fae12007-4319-42fb-a968-dc851e8719b9", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "mama147.baklajann.ru"}
-  - {"name": "🇪🇸 🥂 Испания — обход БС (145.249.109.248:443)", "type": "vless", "server": "145.249.109.248", "port": 443, "uuid": "5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "mcsp.67resserv67.info", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4", "short-id": "29455a3a790acbd0"}}
-  - {"name": "🇯🇴 🔔 Иордания — обход БС (167.82.64.7:443)", "type": "vless", "server": "167.82.64.7", "port": 443, "uuid": "%58pnTeam-4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "cdn.akamai.steamstatic.com#🇯🇴 🛷 Иордания — обход БС (167.82.64.7:443)"}
-  - {"name": "🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)", "type": "vless", "server": "cdn-ams.edgeptr.org", "port": 443, "uuid": "0e366659-5f34-4e2c-96ba-9b934574bc61", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "cdn-ams.edgeptr.org#🇯🇴 🥂 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "cdn-ams.edgeptr.org#🇯🇴 🥂 Иордания — обход БС"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (185.18.250.2:443)", "type": "vless", "server": "185.18.250.2", "port": 443, "uuid": "10997f19-2951-4a9b-a26f-611a6bd72d02", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "worker3.sicoro1729.workers.dev#🇯🇴 🔔 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "worker3.sicoro1729.workers.dev#🇯🇴 🔔 Иордания — обход БС"}}}
-  - {"name": "🇯🇴 ✨ Иордания — обход БС (172.64.155.209:443)", "type": "vless", "server": "172.64.155.209", "port": 443, "uuid": "14eccb4f-ca88-4732-b191-d8daacf63448", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "sinavm3.soft10.ir", "ws-opts": {"path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM", "headers": {"Host": "sinavm3.soft10.ir"}}}
-  - {"name": "🇯🇴 🎅 Иордания — обход БС (172.64.155.209:8443)", "type": "vless", "server": "172.64.155.209", "port": 8443, "uuid": "14eccb4f-ca88-4732-b191-d8daacf63448", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "sinavm3.soft10.ir"}
-  - {"name": "🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)", "type": "vless", "server": "ipfast.kingmna.com", "port": 443, "uuid": "16b6e5a8-1b90-42d2-9726-30945bd80f4b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "community.fastly.steamstatic.com#🇯🇴 🎄 Иордания — обход БС (ipfast.kingmna.com:443)", "ws-opts": {"path": "/", "headers": {"Host": "community.fastly.steamstatic.com#🇯🇴 🎄 Иордания — обход БС (ipfast.kingmna.com:443)"}}}
-  - {"name": "🇯🇴 🛷 Иордания — обход БС (45.130.125.76:443)", "type": "vless", "server": "45.130.125.76", "port": 443, "uuid": "1f9d104e-ca0e-4202-ba4b-a0afb969c747", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "www.multiplydose.cc.cd"}
-  - {"name": "🇯🇴 🎅 Иордания — обход БС (154.197.64.252:443)", "type": "vless", "server": "154.197.64.252", "port": 443, "uuid": "20b436fc-2c54-4248-b70d-14b8d6916d41", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.harijo3330.workers.dev#🇯🇴 ⭐ Иордания — обход БС", "ws-opts": {"path": "/HGCmKaXbRNqpZqMv", "headers": {"Host": "worker3.harijo3330.workers.dev#🇯🇴 ⭐ Иордания — обход БС"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (104.21.94.203:443)", "type": "vless", "server": "104.21.94.203", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com#🇯🇴 🎅 Иордания — обход БС", "ws-opts": {"path": "/700gvl?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "fr-free.fastestrelay.com#🇯🇴 🎅 Иордания — обход БС"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (172.67.139.189:443)", "type": "vless", "server": "172.67.139.189", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com", "ws-opts": {"path": "/700gvl#🇯🇴 🔔 Иордания — обход БС (172.67.139.189:443)", "headers": {"Host": "fr-free.fastestrelay.com"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (fr-free.fastestrelay.com:443)", "type": "vless", "server": "fr-free.fastestrelay.com", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com#🇯🇴 🎁 Иордания — обход БС (fr-free.fastestrelay.com:443)", "ws-opts": {"path": "/700gvl", "headers": {"Host": "fr-free.fastestrelay.com#🇯🇴 🎁 Иордания — обход БС (fr-free.fastestrelay.com:443)"}}}
-  - {"name": "🇯🇴 ❄️ Иордания — обход БС (141.193.213.20:8443)", "type": "vless", "server": "141.193.213.20", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "matrix.learnpodedu.com#🇯🇴 🦌 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 🦌 Иордания — обход БС"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (141.193.213.21:8443)", "type": "vless", "server": "141.193.213.21", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "matrix.learnpodedu.com#🇯🇴 🛷 Иордания — обход БС (141.193.213.21:8443)", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 🛷 Иордания — обход БС (141.193.213.21:8443)"}}}
-  - {"name": "🇯🇴 🕯️ Иордания — обход БС (news.zoom.us:8443)", "type": "vless", "server": "news.zoom.us", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "edge", "servername": "matrix.learnpodedu.com#🇯🇴 ✨ Иордания — обход БС (news.zoom.us:8443)", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 ✨ Иордания — обход БС (news.zoom.us:8443)"}}}
-  - {"name": "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2053)", "type": "vless", "server": "104.19.183.145", "port": 2053, "uuid": "50414e45-4c5f-5a45-5553-89990af1220e", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🔔 Иордания — обход БС (104.19.183.145:2053)", "ws-opts": {"path": "/stream/PANEL_ZEUS/89990af1220e", "headers": {"Host": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🔔 Иордания — обход БС (104.19.183.145:2053)"}}}
+  - {"name": "🇩🇪 🦌 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)", "type": "vless", "server": "37.228.91.218", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "ios#🇩🇪 🎄 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)", "servername": "mst18.salesmarketmsk.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
+  - {"name": "🇮🇱 🥂 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)", "type": "vless", "server": "95.215.108.91", "port": 2083, "uuid": "fb721937-6284-0024-9cbd-c3ba2cb66b4a", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge#🇮🇱 🔔 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)", "servername": "95-215-108-91.sslip.io"}
+  - {"name": "🇳🇱 🎄 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)", "type": "vless", "server": "37.228.91.155", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "safari#🇳🇱 🧣 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)", "servername": "mst5.marketmust.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
+  - {"name": "🇳🇱 ❄️ Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)", "type": "vless", "server": "mst5.marketmust.ru", "port": 443, "uuid": "7174e769-b7e0-006e-860c-c3230a2d3eb6", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "ios#🇳🇱 🥂 Нидерланды ➔ 🇸🇪 Швеция · каскад", "servername": "mst5.marketmust.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag", "short-id": "75f8575e5396a2fe"}}
+  - {"name": "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)", "type": "vless", "server": "104.18.20.69", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 ⭐ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 ⭐ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"}}}
+  - {"name": "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)", "type": "vless", "server": "104.18.21.69", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
+  - {"name": "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "type": "vless", "server": "104.20.5.134", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"}}}
+  - {"name": "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)", "type": "vless", "server": "104.20.6.134", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"}}}
+  - {"name": "🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)", "type": "vless", "server": "104.24.196.20", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
+  - {"name": "🇨🇦 ❄️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)", "type": "vless", "server": "104.24.197.20", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад"}}}
+  - {"name": "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)", "type": "vless", "server": "104.26.12.31", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"}}}
+  - {"name": "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)", "type": "vless", "server": "104.26.12.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
+  - {"name": "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)", "type": "vless", "server": "104.26.13.31", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"}}}
+  - {"name": "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)", "type": "vless", "server": "104.26.13.54", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "freeceshi6.frii.site", "ws-opts": {"path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "freeceshi6.frii.site"}}}
+  - {"name": "🎅 ❄️ 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)", "type": "vless", "server": "r3.pythonmakemigreat.wiki", "port": 8443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge#🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8", "servername": "assets.study.golangwikito.cfd", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
+  - {"name": "🎅 🔔 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)", "type": "vless", "server": "r4.pythonmakemigreat.wiki", "port": 8443, "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "ios#🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13", "servername": "assets.study.golangwikito.cfd", "reality-opts": {"public-key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI", "short-id": "40a4b9403abe554c"}}
+  - {"name": "🇪🇪 🧣 Эстония — обход БС (185.178.208.167:443)", "type": "vless", "server": "185.178.208.167", "port": 443, "uuid": "c2b17066-5386-0001-803b-5e652c0528f9", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox#🇪🇪 Эстония — обход БС #13", "servername": "trx.tools", "ws-opts": {"path": "/session", "headers": {"Host": "trx.tools"}}}
+  - {"name": "🇳🇱 ✨ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)", "type": "vless", "server": "yellow-4hmq5ehr3ievlnabv8l2.concept7.ru", "port": 443, "uuid": "48818046-00b5-4576-bbe8-d2971fe0f844", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "safari#🇳🇱 Нидерланды — обход БС #12", "servername": "player.mediavitrina.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "d4735e3a265e"}}
+  - {"name": "🇺🇸 🕯️ США — обход БС (ggssstreaming.ru:443)", "type": "vless", "server": "ggssstreaming.ru", "port": 443, "uuid": "9a9f167d-b461-466f-be50-f0ffd598a6f8", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "ios#🇺🇸 США — обход БС #21", "servername": "ggssstreaming.ru", "reality-opts": {"public-key": "eEFdwr8aYs2rk6zKvJH1rZgA7ovy42WSH-iFa9K6cTU", "short-id": "c8b4a5719bd797b8"}}
+  - {"name": "🇺🇸 ✨ США — обход БС (api.ggssstreaming.ru:443)", "type": "vless", "server": "api.ggssstreaming.ru", "port": 443, "uuid": "9a9f167d-b461-466f-be50-f0ffd598a6f8", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "qq#🇺🇸 США — обход БС #29", "servername": "api.ggssstreaming.ru", "reality-opts": {"public-key": "r445h-YroH5eENllZFKxE6XndWGAc9SBPAzfyIHnajQ", "short-id": "07b7580eec1fec3a"}}
+  - {"name": "🇷🇺 🧣 Россия — обход БС (curlypebble.com:2053)", "type": "vless", "server": "curlypebble.com", "port": 2053, "uuid": "37af0181-5598-4aad-a040-d926bcb65757", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome#🇷🇺 Россия — обход БС #30", "servername": "curlypebble.com"}
+  - {"name": "🎅 🎄 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)", "type": "vless", "server": "196.245.52.187", "port": 443, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "04535dt.us8.h1clayd.click"}
+  - {"name": "🇳🇱 🕯️ Нидерланды — обход БС (93.183.127.54:2087)", "type": "vless", "server": "93.183.127.54", "port": 2087, "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox#🇳🇱 ❄️ Нидерланды — обход БС", "servername": "harbor.blog-forme.ru", "reality-opts": {"public-key": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY", "short-id": "3258252d44113e23"}}
+  - {"name": "🇫🇮 🕯️ Финляндия — обход БС (144.31.249.159:2053)", "type": "vless", "server": "144.31.249.159", "port": 2053, "uuid": "7c768ae5-33eb-4460-b901-cffa40948c5f", "udp": true, "tls": true, "network": "xhttp#🇫🇮 ❄️ финляндия — обход бс", "client-fingerprint": "firefox", "servername": "flsh.luna-nodes.com", "reality-opts": {"public-key": "4zpFl-kdSaBlWcL9tqunp9gQQRwNrpeua_OFx3oD7WI", "short-id": "98383c4e8a3f1b74"}}
+  - {"name": "🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)", "type": "wireguard", "server": "tel.de.tribukvy.ltd", "port": 4198, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
+  - {"name": "🇩🇪 ⭐ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)", "type": "wireguard", "server": "tel.de.tribukvy.ltd", "port": 2408, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
+  - {"name": "🇫🇮 🛷 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)", "type": "wireguard", "server": "tel.fi.tribukvy.ltd", "port": 8742, "ip": "10.0.0.2", "public-key": "", "private-key": "", "udp": true, "remote-dns-resolve": true}
+  - {"name": "🇪🇪 🦌 Эстония — обход БС (82.202.182.32:5269)", "type": "vless", "server": "82.202.182.32", "port": 5269, "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq", "servername": "max.ru", "reality-opts": {"public-key": "meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA", "short-id": "4b198dc3bfffb7af"}}
+  - {"name": "🇬🇧 🧣 Великобритания — обход БС (217.19.122.144:1505)", "type": "vless", "server": "217.19.122.144", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc#🇬🇧 ⭐ великобритания — обход бс", "client-fingerprint": "firefox", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
+  - {"name": "🇬🇧 🎅 Великобритания — обход БС (37.18.14.156:1505)", "type": "vless", "server": "37.18.14.156", "port": 1505, "uuid": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54", "udp": true, "tls": true, "network": "grpc#🇬🇧 🧣 великобритания — обход бс", "client-fingerprint": "chrome", "servername": "iv.kommersant.ru", "reality-opts": {"public-key": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw", "short-id": "a5bd715862513387"}}
+  - {"name": "🇬🇧 🕯️ Великобритания — обход БС (185.86.147.85:48123)", "type": "vless", "server": "185.86.147.85", "port": 48123, "uuid": "08fad098-c34a-4c7e-9434-b8360a0a0415", "udp": true, "tls": true, "network": "tcp#🇬🇧 ❄️ великобритания — обход бс", "client-fingerprint": "firefox", "servername": "passport.yandex.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ", "short-id": "cf6a9710478b871b"}}
+  - {"name": "🇳🇱 🎅 Нидерланды — обход БС (185.86.147.184:10490)", "type": "vless", "server": "185.86.147.184", "port": 10490, "uuid": "8328e61d-a855-46da-8b04-0a34e7d9558c", "udp": true, "tls": true, "network": "tcp#🇳🇱 🔔 нидерланды — обход бс (185.86.147.184:10490)", "client-fingerprint": "firefox", "servername": "ads.x5.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI", "short-id": "4326"}}
+  - {"name": "🇳🇱 🕯️ Нидерланды — обход БС (217.19.123.47:443)", "type": "vless", "server": "217.19.123.47", "port": 443, "uuid": "68eb9113-416b-4ac9-8b10-4de023aec876", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "api-maps.yandex.ru", "flow": "xtls-rprx-vision#🇳🇱 🦌 Нидерланды — обход БС", "reality-opts": {"public-key": "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg", "short-id": "6b86b273ff34"}}
+  - {"name": "🇵🇱 🎅 Польша — обход БС (95.167.57.139:8443)", "type": "vless", "server": "95.167.57.139", "port": 8443, "uuid": "11dc0bb7-c8ef-4033-9924-81524723866f", "udp": true, "tls": true, "network": "tcp#🇵🇱 🎄 польша — обход бс", "client-fingerprint": "firefox", "servername": "passport.yandex.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "MviR51bIrtPRyzCJ3DGQCpKBXBFJN7RHQF2UxhTBV1A", "short-id": "cb324d1ae051ec2a"}}
+  - {"name": "🇷🇺 🦌 Россия — обход БС (188.225.83.89:443)", "type": "vless", "server": "188.225.83.89", "port": 443, "uuid": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "hellofirefox_120", "servername": "max.ru", "reality-opts": {"public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI", "short-id": "db04ce8bdb8900f1"}}
+  - {"name": "🇷🇺 🛷 Россия — обход БС (159.194.229.179:443)", "type": "vless", "server": "159.194.229.179", "port": 443, "uuid": "de541dcc-653b-42a9-9609-ce3646cb81d1", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "edge#🇷🇺 ✨ Россия — обход БС", "servername": "static.rutube.ru", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno", "short-id": "00000000"}}
+  - {"name": "🎅 🛷 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)", "type": "vless", "server": "95.215.108.91", "port": 2083, "uuid": "fb721937-6284-0024-9cbd-c3ba2cb66b4a", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox#🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС", "servername": "95-215-108-91.sslip.io"}
+  - {"name": "🇩🇪 ⭐ Германия — обход БС (104.19.229.21:443)", "type": "vless", "server": "104.19.229.21", "port": 443, "uuid": "a25e0e1d-a6ee-41a7-89d6-5dda0e9a6c49", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.libagom721.workers.dev", "ws-opts": {"path": "/qllyWMia8CQn9X3A?ed=2560", "headers": {"Host": "worker3.libagom721.workers.dev"}}}
+  - {"name": "🇳🇱 🧣 Нидерланды — обход БС (nl-07.avroraservice.online:8443)", "type": "vless", "server": "nl-07.avroraservice.online", "port": 8443, "uuid": "1ade7da3-edbe-4e1d-acd3-9738379a0dac", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "safari", "servername": "cdn-nl.cahmes.space", "reality-opts": {"public-key": "R3xeImGP5Bsx42LkRruIs3vIKHnPVR9aodbouAiemzM", "short-id": "d73a212e98084d3b"}}
+  - {"name": "🇧🇾 🎅 Беларусь — обход БС (45.67.215.178:443)", "type": "vless", "server": "45.67.215.178", "port": 443, "uuid": "fae12007-4319-42fb-a968-dc851e8719b9", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "19.baklajann.ru"}
+  - {"name": "🇫🇷 🧣 Франция — обход БС (87.120.126.127:443)", "type": "vless", "server": "87.120.126.127", "port": 443, "uuid": "fae12007-4319-42fb-a968-dc851e8719b9", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "mama147.baklajann.ru"}
+  - {"name": "🇪🇸 🕯️ Испания — обход БС (145.249.109.248:443)", "type": "vless", "server": "145.249.109.248", "port": 443, "uuid": "5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox", "servername": "mcsp.67resserv67.info", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4", "short-id": "29455a3a790acbd0"}}
+  - {"name": "🇯🇴 ☃️ Иордания — обход БС (167.82.64.7:443)", "type": "vless", "server": "167.82.64.7", "port": 443, "uuid": "%58pnTeam-4", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "firefox", "servername": "cdn.akamai.steamstatic.com#🇯🇴 🛷 Иордания — обход БС (167.82.64.7:443)"}
+  - {"name": "🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)", "type": "vless", "server": "cdn-ams.edgeptr.org", "port": 443, "uuid": "0e366659-5f34-4e2c-96ba-9b934574bc61", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "cdn-ams.edgeptr.org#🇯🇴 🥂 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "cdn-ams.edgeptr.org#🇯🇴 🥂 Иордания — обход БС"}}}
+  - {"name": "🇯🇴 🔔 Иордания — обход БС (185.18.250.2:443)", "type": "vless", "server": "185.18.250.2", "port": 443, "uuid": "10997f19-2951-4a9b-a26f-611a6bd72d02", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "worker3.sicoro1729.workers.dev#🇯🇴 🔔 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "worker3.sicoro1729.workers.dev#🇯🇴 🔔 Иордания — обход БС"}}}
+  - {"name": "🇯🇴 ❄️ Иордания — обход БС (172.64.155.209:443)", "type": "vless", "server": "172.64.155.209", "port": 443, "uuid": "14eccb4f-ca88-4732-b191-d8daacf63448", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "sinavm3.soft10.ir", "ws-opts": {"path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM", "headers": {"Host": "sinavm3.soft10.ir"}}}
+  - {"name": "🇯🇴 🎄 Иордания — обход БС (172.64.155.209:8443)", "type": "vless", "server": "172.64.155.209", "port": 8443, "uuid": "14eccb4f-ca88-4732-b191-d8daacf63448", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "sinavm3.soft10.ir"}
+  - {"name": "🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)", "type": "vless", "server": "ipfast.kingmna.com", "port": 443, "uuid": "16b6e5a8-1b90-42d2-9726-30945bd80f4b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "community.fastly.steamstatic.com#🇯🇴 🎄 Иордания — обход БС (ipfast.kingmna.com:443)", "ws-opts": {"path": "/", "headers": {"Host": "community.fastly.steamstatic.com#🇯🇴 🎄 Иордания — обход БС (ipfast.kingmna.com:443)"}}}
+  - {"name": "🇯🇴 🔔 Иордания — обход БС (45.130.125.76:443)", "type": "vless", "server": "45.130.125.76", "port": 443, "uuid": "1f9d104e-ca0e-4202-ba4b-a0afb969c747", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "chrome", "servername": "www.multiplydose.cc.cd"}
+  - {"name": "🇯🇴 🥂 Иордания — обход БС (154.197.64.252:443)", "type": "vless", "server": "154.197.64.252", "port": 443, "uuid": "20b436fc-2c54-4248-b70d-14b8d6916d41", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.harijo3330.workers.dev#🇯🇴 ⭐ Иордания — обход БС", "ws-opts": {"path": "/HGCmKaXbRNqpZqMv", "headers": {"Host": "worker3.harijo3330.workers.dev#🇯🇴 ⭐ Иордания — обход БС"}}}
+  - {"name": "🇯🇴 🎄 Иордания — обход БС (104.21.94.203:443)", "type": "vless", "server": "104.21.94.203", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com#🇯🇴 🎅 Иордания — обход БС", "ws-opts": {"path": "/700gvl?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", "headers": {"Host": "fr-free.fastestrelay.com#🇯🇴 🎅 Иордания — обход БС"}}}
+  - {"name": "🇯🇴 🎄 Иордания — обход БС (172.67.139.189:443)", "type": "vless", "server": "172.67.139.189", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com", "ws-opts": {"path": "/700gvl#🇯🇴 🔔 Иордания — обход БС (172.67.139.189:443)", "headers": {"Host": "fr-free.fastestrelay.com"}}}
+  - {"name": "🇯🇴 ☃️ Иордания — обход БС (fr-free.fastestrelay.com:443)", "type": "vless", "server": "fr-free.fastestrelay.com", "port": 443, "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "fr-free.fastestrelay.com#🇯🇴 🎁 Иордания — обход БС (fr-free.fastestrelay.com:443)", "ws-opts": {"path": "/700gvl", "headers": {"Host": "fr-free.fastestrelay.com#🇯🇴 🎁 Иордания — обход БС (fr-free.fastestrelay.com:443)"}}}
+  - {"name": "🇯🇴 🎄 Иордания — обход БС (141.193.213.20:8443)", "type": "vless", "server": "141.193.213.20", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "matrix.learnpodedu.com#🇯🇴 🦌 Иордания — обход БС", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 🦌 Иордания — обход БС"}}}
+  - {"name": "🇯🇴 🎁 Иордания — обход БС (141.193.213.21:8443)", "type": "vless", "server": "141.193.213.21", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "matrix.learnpodedu.com#🇯🇴 🛷 Иордания — обход БС (141.193.213.21:8443)", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 🛷 Иордания — обход БС (141.193.213.21:8443)"}}}
+  - {"name": "🇯🇴 🎄 Иордания — обход БС (news.zoom.us:8443)", "type": "vless", "server": "news.zoom.us", "port": 8443, "uuid": "4d8d9640-7cc7-4c55-ba54-6ce0d1709541", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "edge", "servername": "matrix.learnpodedu.com#🇯🇴 ✨ Иордания — обход БС (news.zoom.us:8443)", "ws-opts": {"path": "/", "headers": {"Host": "matrix.learnpodedu.com#🇯🇴 ✨ Иордания — обход БС (news.zoom.us:8443)"}}}
+  - {"name": "🇯🇴 ⭐ Иордания — обход БС (104.19.183.145:2053)", "type": "vless", "server": "104.19.183.145", "port": 2053, "uuid": "50414e45-4c5f-5a45-5553-89990af1220e", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🔔 Иордания — обход БС (104.19.183.145:2053)", "ws-opts": {"path": "/stream/PANEL_ZEUS/89990af1220e", "headers": {"Host": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🔔 Иордания — обход БС (104.19.183.145:2053)"}}}
   - {"name": "🇯🇴 🛷 Иордания — обход БС (helcf.shop-goldserver.shop:8443)", "type": "vless", "server": "helcf.shop-goldserver.shop", "port": 8443, "uuid": "4eb9fe00-6a58-4e3f-a6ca-d9813928b828", "udp": true, "tls": true, "network": "ws#🇯🇴 🧣 иордания — обход бс (helcf.shop-goldserver.shop:8443)", "client-fingerprint": "chrome", "servername": "helcf.shop-goldserver.shop"}
-  - {"name": "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2083)", "type": "vless", "server": "104.19.183.145", "port": 2083, "uuid": "50414e45-4c5f-5a45-5553-89990af1220e", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🎄 Иордания — обход БС (104.19.183.145:2083)", "ws-opts": {"path": "/stream/PANEL_ZEUS/89990af1220e/loc-0", "headers": {"Host": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🎄 Иордания — обход БС (104.19.183.145:2083)"}}}
-  - {"name": "🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)", "type": "vless", "server": "104.16.250.250", "port": 8443, "uuid": "531f2275-df96-46a1-be70-e654f0ed402f", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.hemip3575.workers.dev#🇯🇴 🥂 Иордания — обход БС (104.16.250.250:8443)", "ws-opts": {"path": "/", "headers": {"Host": "worker3.hemip3575.workers.dev#🇯🇴 🥂 Иордания — обход БС (104.16.250.250:8443)"}}}
-  - {"name": "🇯🇴 🧣 Иордания — обход БС (162.159.254.201:443)", "type": "vless", "server": "162.159.254.201", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇯🇴 ⭐ Иордания — обход БС (162.159.254.201:443)", "ws-opts": {"path": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 ⭐ Иордания — обход БС (162.159.254.201:443)"}}}
-  - {"name": "🇯🇴 🧣 Иордания — обход БС (172.64.154.113:8443)", "type": "vless", "server": "172.64.154.113", "port": 8443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇯🇴 🔔 Иордания — обход БС (172.64.154.113:8443)", "ws-opts": {"path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram—PLANB_NET—PLANB_NET—PLANB_NET—PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 🔔 Иордания — обход БС (172.64.154.113:8443)"}}}
-  - {"name": "🇯🇴 🦌 Иордания — обход БС (188.114.98.0:443)", "type": "vless", "server": "188.114.98.0", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "unsafe", "servername": "freeceshi6.frii.site#🇯🇴 🎅 Иордания — обход БС (188.114.98.0:443)", "ws-opts": {"path": "%2Fproxyip%3DProxyIP.JP.CMLiussss.net", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 🎅 Иордания — обход БС (188.114.98.0:443)"}}}
-  - {"name": "🇯🇴 🎁 Иордания — обход БС (chatgpt.com:443)", "type": "vless", "server": "chatgpt.com", "port": 443, "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "sinavm2.soft10.ir#🇯🇴 ☃️ Иордания — обход БС", "ws-opts": {"path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM", "headers": {"Host": "sinavm2.soft10.ir#🇯🇴 ☃️ Иордания — обход БС"}}}
-  - {"name": "🇯🇴 🥂 Иордания — обход БС (chatgpt.com:8443)", "type": "vless", "server": "chatgpt.com", "port": 8443, "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge", "servername": "sinavm2.soft10.ir#🇯🇴 🧣 Иордания — обход БС (chatgpt.com:8443)"}
-  - {"name": "🇯🇴 ✨ Иордания — обход БС (188.114.96.3:443)", "type": "vless", "server": "188.114.96.3", "port": 443, "uuid": "5b716e51-489e-4e97-b5c8-dd10803eff93", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev", "ws-opts": {"path": "Telegram+channel+:+@pandavpntc#🇯🇴 ☃️ Иордания — обход БС (188.114.96.3:443)", "headers": {"Host": "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev"}}}
-  - {"name": "🇯🇴 🎁 Иордания — обход БС (midjourney.com:443)", "type": "vless", "server": "midjourney.com", "port": 443, "uuid": "5988b269-9ed5-4061-97b0-9123a9062876", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "unsafe", "servername": "googoosh.subgift.cyou", "flow": "xtls-rprx-vision", "ws-opts": {"path": "/t.me-SubGift#🇯🇴 🥂 Иордания — обход БС (midjourney.com:443)", "headers": {"Host": "googoosh.subgift.cyou"}}}
-  - {"name": "🇯🇴 🔔 Иордания — обход БС (104.16.72.41:443)", "type": "vless", "server": "104.16.72.41", "port": 443, "uuid": "659a9075-d5ab-4fd2-bf34-b37043fae832", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "nbhhh.mrcool.kdns.fr#🇯🇴 ☃️ Иордания — обход БС (104.16.72.41:443)", "ws-opts": {"path": "/proxyip", "headers": {"Host": "nbhhh.mrcool.kdns.fr#🇯🇴 ☃️ Иордания — обход БС (104.16.72.41:443)"}}}
-  - {"name": "🇯🇴 🛷 Иордания — обход БС (162.159.13.71:443)", "type": "vless", "server": "162.159.13.71", "port": 443, "uuid": "659a9075-d5ab-4fd2-bf34-b37043fae832", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "nbhhh.mrcool.kdns.fr", "ws-opts": {"path": "/@ThePackageCom#🇯🇴 🎅 Иордания — обход БС (162.159.13.71:443)", "headers": {"Host": "nbhhh.mrcool.kdns.fr"}}}
-  - {"name": "🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)", "type": "vless", "server": "146.75.117.242", "port": 443, "uuid": "4612b62d-3bc7-4a12-9957-eda9797ddee6", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "barbered-mattocks.video-streams.org", "ws-opts": {"path": "/ws#🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход БС", "headers": {"Host": "barbered-mattocks.video-streams.org"}}}
-  - {"name": "🇰🇿 🔔 Казахстан — обход БС (196.198.111.189:8443)", "type": "vless", "server": "196.198.111.189", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇰🇿 🎁 Казахстан — обход БС", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
-  - {"name": "🇷🇺 ❄️ Россия — обход БС (one.alpheratzz.org:8443)", "type": "vless", "server": "one.alpheratzz.org", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇷🇺 🎄 Россия — обход БС", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
-  - {"name": "🇻🇰 🎅 VK — обход БС (185.86.147.33:443)", "type": "vless", "server": "185.86.147.33", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "get.rtkdvbr.cc", "ws-opts": {"path": "/g189ws#🇻🇰 🔔 VK — обход БС", "headers": {"Host": "get.rtkdvbr.cc"}}}
-  - {"name": "🇨🇿 🦌 Чехия — обход БС (95.85.230.31:443)", "type": "vless", "server": "95.85.230.31", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "dea.899themes.pro", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
-  - {"name": "🎅 ⭐ 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)", "type": "vless", "server": "151.101.1.242", "port": 443, "uuid": "d4fb9d35-6ae7-422a-8ac1-8903d12f8962", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "minimize-evenness.cdn-content.com", "ws-opts": {"path": "/ws#🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход БС", "headers": {"Host": "minimize-evenness.cdn-content.com"}}}
-  - {"name": "🇸🇪 🕯️ Швеция — обход БС (79.141.174.144:443)", "type": "vless", "server": "79.141.174.144", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "seb.899themes.pro", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
-  - {"name": "🇲🇩 🔔 Молдова — обход БС (217.156.123.25:443)", "type": "vless", "server": "217.156.123.25", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "farlantern.xyz", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
-  - {"name": "🇧🇬 ⭐ Болгария — обход БС (131.123.38.29:443)", "type": "vless", "server": "131.123.38.29", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "cindermoss.xyz", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
-  - {"name": "🇻🇰 ❄️ VK — обход БС (185.86.145.40:5443)", "type": "vless", "server": "185.86.145.40", "port": 5443, "uuid": "287ad9d1-692f-4db1-b6cd-972239afcfea", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "qq", "servername": "k2.r-fi-1.dokomon.com", "ws-opts": {"path": "/ws/#🇻🇰 🎁 VK — обход БС", "headers": {"Host": "k2.r-fi-1.dokomon.com"}}}
-  - {"name": "🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)", "type": "vless", "server": "165.231.157.162", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "android#🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
-  - {"name": "⚡ SmartCascade #1 ➔ 🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"]}
-  - {"name": "⚡ SmartCascade #2 ➔ 🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"]}
-  - {"name": "⚡ SmartCascade #3 ➔ 🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)"]}
-  - {"name": "⚡ SmartCascade #4 ➔ 🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"]}
-  - {"name": "⚡ SmartCascade #5 ➔ 🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"]}
-  - {"name": "⚡ SmartCascade #6 ➔ 🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)"]}
-  - {"name": "⚡ SmartCascade #7 ➔ 🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)"]}
-  - {"name": "⚡ SmartCascade #8 ➔ 🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"]}
-  - {"name": "⚡ SmartCascade #9 ➔ 🇩🇪 🥂 Германия · main (5.83.142.50:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇩🇪 🥂 Германия · main (5.83.142.50:443)"]}
-  - {"name": "⚡ SmartCascade #10 ➔ 🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)"]}
-  - {"name": "⚡ SmartCascade #11 ➔ 🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"]}
-  - {"name": "⚡ SmartCascade #12 ➔ 🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)", "type": "relay", "proxies": ["🇷🇺 🧣 Россия · main (45.67.215.21:443)", "🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)"]}
+  - {"name": "🇯🇴 ☃️ Иордания — обход БС (104.19.183.145:2083)", "type": "vless", "server": "104.19.183.145", "port": 2083, "uuid": "50414e45-4c5f-5a45-5553-89990af1220e", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🎄 Иордания — обход БС (104.19.183.145:2083)", "ws-opts": {"path": "/stream/PANEL_ZEUS/89990af1220e/loc-0", "headers": {"Host": "paz6i4eiuyrs.orz9joepuv3s.workers.dev#🇯🇴 🎄 Иордания — обход БС (104.19.183.145:2083)"}}}
+  - {"name": "🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)", "type": "vless", "server": "104.16.250.250", "port": 8443, "uuid": "531f2275-df96-46a1-be70-e654f0ed402f", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "worker3.hemip3575.workers.dev#🇯🇴 🥂 Иордания — обход БС (104.16.250.250:8443)", "ws-opts": {"path": "/", "headers": {"Host": "worker3.hemip3575.workers.dev#🇯🇴 🥂 Иордания — обход БС (104.16.250.250:8443)"}}}
+  - {"name": "🇯🇴 🦌 Иордания — обход БС (162.159.254.201:443)", "type": "vless", "server": "162.159.254.201", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇯🇴 ⭐ Иордания — обход БС (162.159.254.201:443)", "ws-opts": {"path": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 ⭐ Иордания — обход БС (162.159.254.201:443)"}}}
+  - {"name": "🇯🇴 🕯️ Иордания — обход БС (172.64.154.113:8443)", "type": "vless", "server": "172.64.154.113", "port": 8443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "freeceshi6.frii.site#🇯🇴 🔔 Иордания — обход БС (172.64.154.113:8443)", "ws-opts": {"path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram—PLANB_NET—PLANB_NET—PLANB_NET—PLANB_NET", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 🔔 Иордания — обход БС (172.64.154.113:8443)"}}}
+  - {"name": "🇯🇴 ⭐ Иордания — обход БС (188.114.98.0:443)", "type": "vless", "server": "188.114.98.0", "port": 443, "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "unsafe", "servername": "freeceshi6.frii.site#🇯🇴 🎅 Иордания — обход БС (188.114.98.0:443)", "ws-opts": {"path": "%2Fproxyip%3DProxyIP.JP.CMLiussss.net", "headers": {"Host": "freeceshi6.frii.site#🇯🇴 🎅 Иордания — обход БС (188.114.98.0:443)"}}}
+  - {"name": "🇯🇴 ⭐ Иордания — обход БС (chatgpt.com:443)", "type": "vless", "server": "chatgpt.com", "port": 443, "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "sinavm2.soft10.ir#🇯🇴 ☃️ Иордания — обход БС", "ws-opts": {"path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM", "headers": {"Host": "sinavm2.soft10.ir#🇯🇴 ☃️ Иордания — обход БС"}}}
+  - {"name": "🇯🇴 🛷 Иордания — обход БС (chatgpt.com:8443)", "type": "vless", "server": "chatgpt.com", "port": 8443, "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30", "udp": true, "tls": true, "network": "xhttp", "client-fingerprint": "edge", "servername": "sinavm2.soft10.ir#🇯🇴 🧣 Иордания — обход БС (chatgpt.com:8443)"}
+  - {"name": "🇯🇴 🛷 Иордания — обход БС (188.114.96.3:443)", "type": "vless", "server": "188.114.96.3", "port": 443, "uuid": "5b716e51-489e-4e97-b5c8-dd10803eff93", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "chrome", "servername": "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev", "ws-opts": {"path": "Telegram+channel+:+@pandavpntc#🇯🇴 ☃️ Иордания — обход БС (188.114.96.3:443)", "headers": {"Host": "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev"}}}
+  - {"name": "🇯🇴 ☃️ Иордания — обход БС (midjourney.com:443)", "type": "vless", "server": "midjourney.com", "port": 443, "uuid": "5988b269-9ed5-4061-97b0-9123a9062876", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "unsafe", "servername": "googoosh.subgift.cyou", "flow": "xtls-rprx-vision", "ws-opts": {"path": "/t.me-SubGift#🇯🇴 🥂 Иордания — обход БС (midjourney.com:443)", "headers": {"Host": "googoosh.subgift.cyou"}}}
+  - {"name": "🇯🇴 🎅 Иордания — обход БС (104.16.72.41:443)", "type": "vless", "server": "104.16.72.41", "port": 443, "uuid": "659a9075-d5ab-4fd2-bf34-b37043fae832", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "nbhhh.mrcool.kdns.fr#🇯🇴 ☃️ Иордания — обход БС (104.16.72.41:443)", "ws-opts": {"path": "/proxyip", "headers": {"Host": "nbhhh.mrcool.kdns.fr#🇯🇴 ☃️ Иордания — обход БС (104.16.72.41:443)"}}}
+  - {"name": "🇯🇴 🎁 Иордания — обход БС (162.159.13.71:443)", "type": "vless", "server": "162.159.13.71", "port": 443, "uuid": "659a9075-d5ab-4fd2-bf34-b37043fae832", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "nbhhh.mrcool.kdns.fr", "ws-opts": {"path": "/@ThePackageCom#🇯🇴 🎅 Иордания — обход БС (162.159.13.71:443)", "headers": {"Host": "nbhhh.mrcool.kdns.fr"}}}
+  - {"name": "🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)", "type": "vless", "server": "146.75.117.242", "port": 443, "uuid": "4612b62d-3bc7-4a12-9957-eda9797ddee6", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "barbered-mattocks.video-streams.org", "ws-opts": {"path": "/ws#🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход БС", "headers": {"Host": "barbered-mattocks.video-streams.org"}}}
+  - {"name": "🇰🇿 🎁 Казахстан — обход БС (196.198.111.189:8443)", "type": "vless", "server": "196.198.111.189", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "firefox#🇰🇿 🎁 Казахстан — обход БС", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
+  - {"name": "🇷🇺 ⭐ Россия — обход БС (one.alpheratzz.org:8443)", "type": "vless", "server": "one.alpheratzz.org", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "qq#🇷🇺 🎄 Россия — обход БС", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
+  - {"name": "🇻🇰 🥂 VK — обход БС (185.86.147.33:443)", "type": "vless", "server": "185.86.147.33", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "get.rtkdvbr.cc", "ws-opts": {"path": "/g189ws#🇻🇰 🔔 VK — обход БС", "headers": {"Host": "get.rtkdvbr.cc"}}}
+  - {"name": "🇨🇿 ✨ Чехия — обход БС (95.85.230.31:443)", "type": "vless", "server": "95.85.230.31", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "dea.899themes.pro", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
+  - {"name": "🎅 🛷 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)", "type": "vless", "server": "151.101.1.242", "port": 443, "uuid": "d4fb9d35-6ae7-422a-8ac1-8903d12f8962", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "firefox", "servername": "minimize-evenness.cdn-content.com", "ws-opts": {"path": "/ws#🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход БС", "headers": {"Host": "minimize-evenness.cdn-content.com"}}}
+  - {"name": "🇸🇪 🦌 Швеция — обход БС (79.141.174.144:443)", "type": "vless", "server": "79.141.174.144", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "seb.899themes.pro", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
+  - {"name": "🇲🇩 🕯️ Молдова — обход БС (217.156.123.25:443)", "type": "vless", "server": "217.156.123.25", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "farlantern.xyz", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
+  - {"name": "🇧🇬 ❄️ Болгария — обход БС (131.123.38.29:443)", "type": "vless", "server": "131.123.38.29", "port": 443, "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b", "udp": true, "tls": true, "network": "grpc", "client-fingerprint": "firefox", "servername": "cindermoss.xyz", "reality-opts": {"public-key": "pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ", "short-id": "27350908de933e09"}}
+  - {"name": "🇻🇰 🎄 VK — обход БС (185.86.145.40:5443)", "type": "vless", "server": "185.86.145.40", "port": 5443, "uuid": "287ad9d1-692f-4db1-b6cd-972239afcfea", "udp": true, "tls": true, "network": "ws", "client-fingerprint": "qq", "servername": "k2.r-fi-1.dokomon.com", "ws-opts": {"path": "/ws/#🇻🇰 🎁 VK — обход БС", "headers": {"Host": "k2.r-fi-1.dokomon.com"}}}
+  - {"name": "🇷🇺 ☃️ Россия — обход БС (165.231.157.162:8443)", "type": "vless", "server": "165.231.157.162", "port": 8443, "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5", "udp": true, "tls": true, "network": "tcp", "client-fingerprint": "android#🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)", "servername": "usr-6b09ce88-api-v3.alcors.net", "flow": "xtls-rprx-vision"}
+  - {"name": "⚡ SmartCascade #1 ➔ 🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"]}
+  - {"name": "⚡ SmartCascade #2 ➔ 🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"]}
+  - {"name": "⚡ SmartCascade #3 ➔ 🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)"]}
+  - {"name": "⚡ SmartCascade #4 ➔ 🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"]}
+  - {"name": "⚡ SmartCascade #5 ➔ 🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"]}
+  - {"name": "⚡ SmartCascade #6 ➔ 🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)"]}
+  - {"name": "⚡ SmartCascade #7 ➔ 🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)"]}
+  - {"name": "⚡ SmartCascade #8 ➔ 🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"]}
+  - {"name": "⚡ SmartCascade #9 ➔ 🇩🇪 🥂 Германия · main (5.83.142.50:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇩🇪 🥂 Германия · main (5.83.142.50:443)"]}
+  - {"name": "⚡ SmartCascade #10 ➔ 🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)"]}
+  - {"name": "⚡ SmartCascade #11 ➔ 🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"]}
+  - {"name": "⚡ SmartCascade #12 ➔ 🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)", "type": "relay", "proxies": ["🇷🇺 🔔 Россия · main (45.67.215.21:443)", "🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)"]}
 
 proxy-groups:
   - name: "Режим"
@@ -224,18 +224,18 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "⚡ SmartCascade #1 ➔ 🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
-      - "⚡ SmartCascade #2 ➔ 🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
-      - "⚡ SmartCascade #3 ➔ 🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)"
-      - "⚡ SmartCascade #4 ➔ 🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
-      - "⚡ SmartCascade #5 ➔ 🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
-      - "⚡ SmartCascade #6 ➔ 🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)"
-      - "⚡ SmartCascade #7 ➔ 🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)"
-      - "⚡ SmartCascade #8 ➔ 🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
+      - "⚡ SmartCascade #1 ➔ 🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
+      - "⚡ SmartCascade #2 ➔ 🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
+      - "⚡ SmartCascade #3 ➔ 🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)"
+      - "⚡ SmartCascade #4 ➔ 🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
+      - "⚡ SmartCascade #5 ➔ 🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
+      - "⚡ SmartCascade #6 ➔ 🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)"
+      - "⚡ SmartCascade #7 ➔ 🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)"
+      - "⚡ SmartCascade #8 ➔ 🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
       - "⚡ SmartCascade #9 ➔ 🇩🇪 🥂 Германия · main (5.83.142.50:443)"
-      - "⚡ SmartCascade #10 ➔ 🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
-      - "⚡ SmartCascade #11 ➔ 🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
-      - "⚡ SmartCascade #12 ➔ 🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)"
+      - "⚡ SmartCascade #10 ➔ 🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
+      - "⚡ SmartCascade #11 ➔ 🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
+      - "⚡ SmartCascade #12 ➔ 🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)"
   - name: "Автовыбор"
     type: url-test
     url: "http://cp.cloudflare.com/generate_204"
@@ -243,173 +243,173 @@ proxy-groups:
     tolerance: 60
     lazy: false
     proxies:
-      - "🇩🇪 ⭐ Германия · main (6b878dx.nl24.h1clayd.shop:443)"
-      - "🇩🇪 🔔 Германия · main (8ba6c3t.nl24.h1clayd.shop:443)"
-      - "🇵🇱 ☃️ Польша · main (af48d6t.pl10.h1clayd.shop:443)"
-      - "🇵🇱 ⭐ Польша · main (9030b9g.pl10.h1clayd.shop:443)"
-      - "🎅 ⭐ 🌐 LTE 2 · main · main (185.31.114.249:443)"
-      - "🇸🇪 ⭐ Швеция · main (88.218.170.118:443)"
-      - "🎅 🛷 🌐 LTE 1 · main · main (178.248.236.11:443)"
-      - "🇳🇱 🛷 Нидерланды · main (186.246.48.214:443)"
-      - "🇩🇪 🎅 Германия · main (217.216.217.127:443)"
-      - "🇳🇱 ❄️ Нидерланды · main (84.54.44.117:443)"
-      - "🇺🇸 🎄 США · main (87.242.103.68:443)"
-      - "🇷🇺 🧣 Россия · main (45.67.215.21:443)"
-      - "🇩🇪 🥂 Германия · main (78.24.92.221:443)"
-      - "🎅 ☃️ 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)"
-      - "🇫🇷 🕯️ Франция · main (145.223.71.220:443)"
-      - "🇵🇱 ✨ Польша · main (zorvik.klyck.online:443)"
-      - "🇩🇪 🧣 Германия · main (45.131.214.89:443)"
-      - "🇩🇪 🎁 Германия · main (187.7.206.143:443)"
-      - "🇷🇺 🛷 Россия · main (200.165.225.235:443)"
-      - "🇵🇱 🦌 Польша · main (201.58.139.106:443)"
-      - "🇳🇱 🔔 Нидерланды · main (78.17.215.120:443)"
-      - "🇷🇺 ☃️ Россия · main (186.246.8.13:443)"
-      - "🇺🇸 🛷 США · main (31.59.156.16:443)"
-      - "🇫🇮 ✨ Финляндия · main (194.87.250.49:443)"
-      - "🇳🇱 🔔 Нидерланды · main (72.56.69.70:443)"
-      - "🇫🇮 ⭐ Финляндия · main (13.143.166.167:443)"
-      - "🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
+      - "🇩🇪 🎄 Германия · main (6b878dx.nl24.h1clayd.shop:443)"
+      - "🇩🇪 🕯️ Германия · main (8ba6c3t.nl24.h1clayd.shop:443)"
+      - "🇵🇱 🥂 Польша · main (af48d6t.pl10.h1clayd.shop:443)"
+      - "🇵🇱 ❄️ Польша · main (9030b9g.pl10.h1clayd.shop:443)"
+      - "🎅 🎁 🌐 LTE 2 · main · main (185.31.114.249:443)"
+      - "🇸🇪 ❄️ Швеция · main (88.218.170.118:443)"
+      - "🎅 🥂 🌐 LTE 1 · main · main (178.248.236.11:443)"
+      - "🇳🇱 ✨ Нидерланды · main (186.246.48.214:443)"
+      - "🇩🇪 ❄️ Германия · main (217.216.217.127:443)"
+      - "🇳🇱 🔔 Нидерланды · main (84.54.44.117:443)"
+      - "🇺🇸 ⭐ США · main (87.242.103.68:443)"
+      - "🇷🇺 🔔 Россия · main (45.67.215.21:443)"
+      - "🇩🇪 🕯️ Германия · main (78.24.92.221:443)"
+      - "🎅 🥂 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)"
+      - "🇫🇷 ❄️ Франция · main (145.223.71.220:443)"
+      - "🇵🇱 ⭐ Польша · main (zorvik.klyck.online:443)"
+      - "🇩🇪 🥂 Германия · main (45.131.214.89:443)"
+      - "🇩🇪 ❄️ Германия · main (187.7.206.143:443)"
+      - "🇷🇺 🦌 Россия · main (200.165.225.235:443)"
+      - "🇵🇱 ✨ Польша · main (201.58.139.106:443)"
+      - "🇳🇱 🥂 Нидерланды · main (78.17.215.120:443)"
+      - "🇷🇺 🎁 Россия · main (186.246.8.13:443)"
+      - "🇺🇸 🧣 США · main (31.59.156.16:443)"
+      - "🇫🇮 🕯️ Финляндия · main (194.87.250.49:443)"
+      - "🇳🇱 🎁 Нидерланды · main (72.56.69.70:443)"
+      - "🇫🇮 ☃️ Финляндия · main (13.143.166.167:443)"
+      - "🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
       - "🇩🇪 🥂 Германия · main (5.83.142.50:443)"
       - "🇫🇮 🦌 Финляндия · main (45.14.165.62:11811)"
-      - "🇧🇬 🎁 Болгария · main (13.143.198.140:443)"
+      - "🇧🇬 🎅 Болгария · main (13.143.198.140:443)"
       - "🇩🇪 🕯️ Германия · main (2.26.252.27:443)"
-      - "🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
-      - "🇫🇮 🥂 Финляндия · main (ee.prosetupvideo.shop:443)"
-      - "🇫🇷 🦌 Франция · main (82.22.2.137:443)"
-      - "🇩🇪 🦌 Германия · main (185.147.26.235:443)"
-      - "🎅 ✨ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)"
-      - "🇷🇺 ✨ Россия · main (213.171.24.52:443)"
-      - "🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
+      - "🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
+      - "🇫🇮 🧣 Финляндия · main (ee.prosetupvideo.shop:443)"
+      - "🇫🇷 🎁 Франция · main (82.22.2.137:443)"
+      - "🇩🇪 🎅 Германия · main (185.147.26.235:443)"
+      - "🎅 ⭐ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)"
+      - "🇷🇺 🧣 Россия · main (213.171.24.52:443)"
+      - "🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
       - "🇫🇮 ☃️ Финляндия · main (2.27.203.133:443)"
-      - "🇳🇱 🎁 Нидерланды · main (94.183.206.227:443)"
-      - "🇷🇺 🎁 Россия · main (188.72.112.1:443)"
-      - "🇵🇱 🎁 Польша · main (153.52.151.53:443)"
-      - "🇺🇸 🦌 США · main (162.35.38.120:25155)"
-      - "🇳🇱 🎅 Нидерланды · main (194.238.79.86:443)"
-      - "🇫🇮 🕯️ Финляндия · main (104.26.12.54:443)"
-      - "🇪🇺 🔔 EU · main (saas.sin.fan:2083)"
-      - "🇨🇾 ☃️ Кипр · main (45.89.105.218:443)"
-      - "🇬🇧 🎄 Великобритания · main (160.5.217.235:18569)"
-      - "🇸🇬 🎁 Сингапур · main (185.18.250.7:8443)"
-      - "🇨🇭 ⭐ Швейцария · main (finland.claudpath.com:8443)"
-      - "🇫🇮 ❄️ Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)"
-      - "🇷🇺 🧣 Россия · main (8.6.112.86:443)"
-      - "🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)"
-      - "🇧🇪 ☃️ Бельгия · main (104.254.140.7:8443)"
+      - "🇳🇱 🎄 Нидерланды · main (94.183.206.227:443)"
+      - "🇷🇺 🦌 Россия · main (188.72.112.1:443)"
+      - "🇵🇱 🎄 Польша · main (153.52.151.53:443)"
+      - "🇺🇸 ☃️ США · main (162.35.38.120:25155)"
+      - "🇳🇱 🕯️ Нидерланды · main (194.238.79.86:443)"
+      - "🇫🇮 ☃️ Финляндия · main (104.26.12.54:443)"
+      - "🇪🇺 🎅 EU · main (saas.sin.fan:2083)"
+      - "🇨🇾 ✨ Кипр · main (45.89.105.218:443)"
+      - "🇬🇧 🔔 Великобритания · main (160.5.217.235:18569)"
+      - "🇸🇬 🛷 Сингапур · main (185.18.250.7:8443)"
+      - "🇨🇭 ✨ Швейцария · main (finland.claudpath.com:8443)"
+      - "🇫🇮 🦌 Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)"
+      - "🇷🇺 🎅 Россия · main (8.6.112.86:443)"
+      - "🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)"
+      - "🇧🇪 🦌 Бельгия · main (104.254.140.7:8443)"
       - "🇷🇺 🕯️ Россия · main (brookhaven.moltex.click:443)"
-      - "🎅 🔔 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)"
-      - "🎅 🕯️ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"
-      - "🇸🇪 🎅 Швеция · main (172.67.168.139:443)"
-      - "🇭🇰 🎄 Гонконг · main (46.8.101.232:8443)"
-      - "🇹🇼 🕯️ Тайвань · main (104.18.33.141:443)"
-      - "🇽🇽 🔔 XX · main (103.24.207.130:9443)"
-      - "🇪🇺 🧣 EU · main (201.51.2.188:443)"
-      - "🇬🇧 🕯️ Великобритания · main (195.206.235.139:443)"
-      - "🇩🇪 🎁 Германия · main (154.197.64.252:443)"
-      - "🇩🇪 🕯️ Германия · main (tapestry.gerqix.online:443)"
-      - "🇷🇺 🛷 Россия · main (188.225.36.19:443)"
-      - "🇩🇪 🎁 Германия · main (172.67.68.157:443)"
-      - "🇸🇬 🥂 Сингапур · main (5.10.244.7:8443)"
-      - "🇫🇮 🎅 Финляндия · main (2.27.26.142:443)"
-      - "🇬🇧 🛷 Великобритания · main (162.159.135.234:8443)"
-      - "🇸🇪 ☃️ Швеция · main (104.21.26.207:443)"
-      - "🇱🇻 🎅 Латвия · main (latvia-1.shared-download.vip:443)"
+      - "🎅 ✨ 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)"
+      - "🎅 ⭐ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"
+      - "🇸🇪 🎁 Швеция · main (172.67.168.139:443)"
+      - "🇭🇰 ✨ Гонконг · main (46.8.101.232:8443)"
+      - "🇹🇼 🎅 Тайвань · main (104.18.33.141:443)"
+      - "🇽🇽 🦌 XX · main (103.24.207.130:9443)"
+      - "🇪🇺 🎁 EU · main (201.51.2.188:443)"
+      - "🇬🇧 🥂 Великобритания · main (195.206.235.139:443)"
+      - "🇩🇪 🔔 Германия · main (154.197.64.252:443)"
+      - "🇩🇪 ❄️ Германия · main (tapestry.gerqix.online:443)"
+      - "🇷🇺 🎁 Россия · main (188.225.36.19:443)"
+      - "🇩🇪 ✨ Германия · main (172.67.68.157:443)"
+      - "🇸🇬 🧣 Сингапур · main (5.10.244.7:8443)"
+      - "🇫🇮 🛷 Финляндия · main (2.27.26.142:443)"
+      - "🇬🇧 🕯️ Великобритания · main (162.159.135.234:8443)"
+      - "🇸🇪 ❄️ Швеция · main (104.21.26.207:443)"
+      - "🇱🇻 🧣 Латвия · main (latvia-1.shared-download.vip:443)"
       - "🇫🇮 ❄️ Финляндия · main (kclx.eu.org:443)"
-      - "🇸🇬 ✨ Сингапур · main (27.50.49.7:8443)"
-      - "🇸🇬 ☃️ Сингапур · main (news.zoom.us:8443)"
-      - "🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
-      - "🇺🇸 🎁 США · main (38.95.76.93:443)"
-      - "🇷🇺 🎅 Россия · main (189.74.117.15:443)"
-      - "🇨🇦 ❄️ Канада · main (104.21.6.60:8443)"
-      - "🇷🇺 🦌 Россия · main (188.68.216.33:443)"
+      - "🇸🇬 🥂 Сингапур · main (27.50.49.7:8443)"
+      - "🇸🇬 🥂 Сингапур · main (news.zoom.us:8443)"
+      - "🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
+      - "🇺🇸 🧣 США · main (38.95.76.93:443)"
+      - "🇷🇺 🕯️ Россия · main (189.74.117.15:443)"
+      - "🇨🇦 ☃️ Канада · main (104.21.6.60:8443)"
+      - "🇷🇺 🛷 Россия · main (188.68.216.33:443)"
       - "🇳🇱 ⭐ Нидерланды · main (xinnusvpn.duckdns.org:8443)"
-      - "🇪🇪 🎅 Эстония · main (31.58.212.76:8443)"
-      - "🇺🇸 🧣 США · main (rrrrrrrr.260920-006.ccwu.cc:443)"
-      - "🇩🇪 🔔 Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇳🇱 🕯️ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇬🇧 🔔 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)"
+      - "🇪🇪 🧣 Эстония · main (31.58.212.76:8443)"
+      - "🇺🇸 ☃️ США · main (rrrrrrrr.260920-006.ccwu.cc:443)"
+      - "🇩🇪 ⭐ Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇳🇱 ✨ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇬🇧 🎅 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)"
       - "🇦🇹 🎅 Австрия ➔ 🇳🇱 Нидерланды · каскад (45.10.54.220:443)"
-      - "🇩🇪 🧣 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)"
-      - "🇮🇱 🧣 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)"
-      - "🇳🇱 🧣 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)"
-      - "🇳🇱 🥂 Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)"
-      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)"
-      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
-      - "🇨🇦 🥂 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)"
-      - "🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"
-      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)"
-      - "🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"
-      - "🇨🇦 🎁 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)"
-      - "🎅 🛷 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
-      - "🎅 🎁 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
-      - "🇪🇪 🎄 Эстония — обход БС (185.178.208.167:443)"
-      - "🇳🇱 ❄️ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇺🇸 ❄️ США — обход БС (ggssstreaming.ru:443)"
-      - "🇺🇸 ☃️ США — обход БС (api.ggssstreaming.ru:443)"
-      - "🇷🇺 ✨ Россия — обход БС (curlypebble.com:2053)"
-      - "🎅 🧣 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
-      - "🇳🇱 🎄 Нидерланды — обход БС (93.183.127.54:2087)"
-      - "🇫🇮 ⭐ Финляндия — обход БС (144.31.249.159:2053)"
-      - "🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
-      - "🇩🇪 ✨ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
-      - "🇫🇮 🧣 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
-      - "🇪🇪 🛷 Эстония — обход БС (82.202.182.32:5269)"
-      - "🇬🇧 🛷 Великобритания — обход БС (217.19.122.144:1505)"
-      - "🇬🇧 🥂 Великобритания — обход БС (37.18.14.156:1505)"
-      - "🇬🇧 🎅 Великобритания — обход БС (185.86.147.85:48123)"
-      - "🇳🇱 🕯️ Нидерланды — обход БС (185.86.147.184:10490)"
-      - "🇳🇱 🦌 Нидерланды — обход БС (217.19.123.47:443)"
-      - "🇵🇱 ☃️ Польша — обход БС (95.167.57.139:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (188.225.83.89:443)"
-      - "🇷🇺 ❄️ Россия — обход БС (159.194.229.179:443)"
-      - "🎅 🎄 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
-      - "🇩🇪 🕯️ Германия — обход БС (104.19.229.21:443)"
-      - "🇳🇱 ✨ Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
-      - "🇧🇾 ⭐ Беларусь — обход БС (45.67.215.178:443)"
-      - "🇫🇷 🎄 Франция — обход БС (87.120.126.127:443)"
-      - "🇪🇸 🥂 Испания — обход БС (145.249.109.248:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (167.82.64.7:443)"
-      - "🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (185.18.250.2:443)"
-      - "🇯🇴 ✨ Иордания — обход БС (172.64.155.209:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (172.64.155.209:8443)"
-      - "🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (45.130.125.76:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (154.197.64.252:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (104.21.94.203:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (172.67.139.189:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (fr-free.fastestrelay.com:443)"
-      - "🇯🇴 ❄️ Иордания — обход БС (141.193.213.20:8443)"
-      - "🇯🇴 🥂 Иордания — обход БС (141.193.213.21:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (news.zoom.us:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2053)"
+      - "🇩🇪 🦌 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)"
+      - "🇮🇱 🥂 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)"
+      - "🇳🇱 🎄 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)"
+      - "🇳🇱 ❄️ Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)"
+      - "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"
+      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)"
+      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"
+      - "🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)"
+      - "🇨🇦 ❄️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"
+      - "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)"
+      - "🎅 ❄️ 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
+      - "🎅 🔔 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
+      - "🇪🇪 🧣 Эстония — обход БС (185.178.208.167:443)"
+      - "🇳🇱 ✨ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇺🇸 🕯️ США — обход БС (ggssstreaming.ru:443)"
+      - "🇺🇸 ✨ США — обход БС (api.ggssstreaming.ru:443)"
+      - "🇷🇺 🧣 Россия — обход БС (curlypebble.com:2053)"
+      - "🎅 🎄 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (93.183.127.54:2087)"
+      - "🇫🇮 🕯️ Финляндия — обход БС (144.31.249.159:2053)"
+      - "🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
+      - "🇩🇪 ⭐ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
+      - "🇫🇮 🛷 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
+      - "🇪🇪 🦌 Эстония — обход БС (82.202.182.32:5269)"
+      - "🇬🇧 🧣 Великобритания — обход БС (217.19.122.144:1505)"
+      - "🇬🇧 🎅 Великобритания — обход БС (37.18.14.156:1505)"
+      - "🇬🇧 🕯️ Великобритания — обход БС (185.86.147.85:48123)"
+      - "🇳🇱 🎅 Нидерланды — обход БС (185.86.147.184:10490)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (217.19.123.47:443)"
+      - "🇵🇱 🎅 Польша — обход БС (95.167.57.139:8443)"
+      - "🇷🇺 🦌 Россия — обход БС (188.225.83.89:443)"
+      - "🇷🇺 🛷 Россия — обход БС (159.194.229.179:443)"
+      - "🎅 🛷 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
+      - "🇩🇪 ⭐ Германия — обход БС (104.19.229.21:443)"
+      - "🇳🇱 🧣 Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
+      - "🇧🇾 🎅 Беларусь — обход БС (45.67.215.178:443)"
+      - "🇫🇷 🧣 Франция — обход БС (87.120.126.127:443)"
+      - "🇪🇸 🕯️ Испания — обход БС (145.249.109.248:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (167.82.64.7:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (185.18.250.2:443)"
+      - "🇯🇴 ❄️ Иордания — обход БС (172.64.155.209:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.64.155.209:8443)"
+      - "🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (45.130.125.76:443)"
+      - "🇯🇴 🥂 Иордания — обход БС (154.197.64.252:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (104.21.94.203:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.67.139.189:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (fr-free.fastestrelay.com:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (141.193.213.20:8443)"
+      - "🇯🇴 🎁 Иордания — обход БС (141.193.213.21:8443)"
+      - "🇯🇴 🎄 Иордания — обход БС (news.zoom.us:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.19.183.145:2053)"
       - "🇯🇴 🛷 Иордания — обход БС (helcf.shop-goldserver.shop:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2083)"
-      - "🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)"
-      - "🇯🇴 🧣 Иордания — обход БС (162.159.254.201:443)"
-      - "🇯🇴 🧣 Иордания — обход БС (172.64.154.113:8443)"
-      - "🇯🇴 🦌 Иордания — обход БС (188.114.98.0:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (chatgpt.com:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (chatgpt.com:8443)"
-      - "🇯🇴 ✨ Иордания — обход БС (188.114.96.3:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (midjourney.com:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (104.16.72.41:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (162.159.13.71:443)"
-      - "🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
-      - "🇰🇿 🔔 Казахстан — обход БС (196.198.111.189:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (one.alpheratzz.org:8443)"
-      - "🇻🇰 🎅 VK — обход БС (185.86.147.33:443)"
-      - "🇨🇿 🦌 Чехия — обход БС (95.85.230.31:443)"
-      - "🎅 ⭐ 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
-      - "🇸🇪 🕯️ Швеция — обход БС (79.141.174.144:443)"
-      - "🇲🇩 🔔 Молдова — обход БС (217.156.123.25:443)"
-      - "🇧🇬 ⭐ Болгария — обход БС (131.123.38.29:443)"
-      - "🇻🇰 ❄️ VK — обход БС (185.86.145.40:5443)"
-      - "🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (104.19.183.145:2083)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)"
+      - "🇯🇴 🦌 Иордания — обход БС (162.159.254.201:443)"
+      - "🇯🇴 🕯️ Иордания — обход БС (172.64.154.113:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (188.114.98.0:443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (chatgpt.com:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (chatgpt.com:8443)"
+      - "🇯🇴 🛷 Иордания — обход БС (188.114.96.3:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (midjourney.com:443)"
+      - "🇯🇴 🎅 Иордания — обход БС (104.16.72.41:443)"
+      - "🇯🇴 🎁 Иордания — обход БС (162.159.13.71:443)"
+      - "🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
+      - "🇰🇿 🎁 Казахстан — обход БС (196.198.111.189:8443)"
+      - "🇷🇺 ⭐ Россия — обход БС (one.alpheratzz.org:8443)"
+      - "🇻🇰 🥂 VK — обход БС (185.86.147.33:443)"
+      - "🇨🇿 ✨ Чехия — обход БС (95.85.230.31:443)"
+      - "🎅 🛷 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
+      - "🇸🇪 🦌 Швеция — обход БС (79.141.174.144:443)"
+      - "🇲🇩 🕯️ Молдова — обход БС (217.156.123.25:443)"
+      - "🇧🇬 ❄️ Болгария — обход БС (131.123.38.29:443)"
+      - "🇻🇰 🎄 VK — обход БС (185.86.145.40:5443)"
+      - "🇷🇺 ☃️ Россия — обход БС (165.231.157.162:8443)"
   - name: "Режим БС"
     type: select
     proxies: ["Автоматический", "Ручной БС", "DIRECT"]
@@ -420,141 +420,141 @@ proxy-groups:
     tolerance: 60
     lazy: false
     proxies:
-      - "🎅 🛷 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
-      - "🎅 🎁 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
-      - "🇪🇪 🎄 Эстония — обход БС (185.178.208.167:443)"
-      - "🇳🇱 ❄️ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇺🇸 ❄️ США — обход БС (ggssstreaming.ru:443)"
-      - "🇺🇸 ☃️ США — обход БС (api.ggssstreaming.ru:443)"
-      - "🇷🇺 ✨ Россия — обход БС (curlypebble.com:2053)"
-      - "🎅 🧣 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
-      - "🇳🇱 🎄 Нидерланды — обход БС (93.183.127.54:2087)"
-      - "🇫🇮 ⭐ Финляндия — обход БС (144.31.249.159:2053)"
-      - "🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
-      - "🇩🇪 ✨ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
-      - "🇫🇮 🧣 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
-      - "🇪🇪 🛷 Эстония — обход БС (82.202.182.32:5269)"
-      - "🇬🇧 🛷 Великобритания — обход БС (217.19.122.144:1505)"
-      - "🇬🇧 🥂 Великобритания — обход БС (37.18.14.156:1505)"
-      - "🇬🇧 🎅 Великобритания — обход БС (185.86.147.85:48123)"
-      - "🇳🇱 🕯️ Нидерланды — обход БС (185.86.147.184:10490)"
-      - "🇳🇱 🦌 Нидерланды — обход БС (217.19.123.47:443)"
-      - "🇵🇱 ☃️ Польша — обход БС (95.167.57.139:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (188.225.83.89:443)"
-      - "🇷🇺 ❄️ Россия — обход БС (159.194.229.179:443)"
-      - "🎅 🎄 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
-      - "🇩🇪 🕯️ Германия — обход БС (104.19.229.21:443)"
-      - "🇳🇱 ✨ Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
-      - "🇧🇾 ⭐ Беларусь — обход БС (45.67.215.178:443)"
-      - "🇫🇷 🎄 Франция — обход БС (87.120.126.127:443)"
-      - "🇪🇸 🥂 Испания — обход БС (145.249.109.248:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (167.82.64.7:443)"
-      - "🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (185.18.250.2:443)"
-      - "🇯🇴 ✨ Иордания — обход БС (172.64.155.209:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (172.64.155.209:8443)"
-      - "🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (45.130.125.76:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (154.197.64.252:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (104.21.94.203:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (172.67.139.189:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (fr-free.fastestrelay.com:443)"
-      - "🇯🇴 ❄️ Иордания — обход БС (141.193.213.20:8443)"
-      - "🇯🇴 🥂 Иордания — обход БС (141.193.213.21:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (news.zoom.us:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2053)"
+      - "🎅 ❄️ 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
+      - "🎅 🔔 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
+      - "🇪🇪 🧣 Эстония — обход БС (185.178.208.167:443)"
+      - "🇳🇱 ✨ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇺🇸 🕯️ США — обход БС (ggssstreaming.ru:443)"
+      - "🇺🇸 ✨ США — обход БС (api.ggssstreaming.ru:443)"
+      - "🇷🇺 🧣 Россия — обход БС (curlypebble.com:2053)"
+      - "🎅 🎄 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (93.183.127.54:2087)"
+      - "🇫🇮 🕯️ Финляндия — обход БС (144.31.249.159:2053)"
+      - "🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
+      - "🇩🇪 ⭐ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
+      - "🇫🇮 🛷 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
+      - "🇪🇪 🦌 Эстония — обход БС (82.202.182.32:5269)"
+      - "🇬🇧 🧣 Великобритания — обход БС (217.19.122.144:1505)"
+      - "🇬🇧 🎅 Великобритания — обход БС (37.18.14.156:1505)"
+      - "🇬🇧 🕯️ Великобритания — обход БС (185.86.147.85:48123)"
+      - "🇳🇱 🎅 Нидерланды — обход БС (185.86.147.184:10490)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (217.19.123.47:443)"
+      - "🇵🇱 🎅 Польша — обход БС (95.167.57.139:8443)"
+      - "🇷🇺 🦌 Россия — обход БС (188.225.83.89:443)"
+      - "🇷🇺 🛷 Россия — обход БС (159.194.229.179:443)"
+      - "🎅 🛷 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
+      - "🇩🇪 ⭐ Германия — обход БС (104.19.229.21:443)"
+      - "🇳🇱 🧣 Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
+      - "🇧🇾 🎅 Беларусь — обход БС (45.67.215.178:443)"
+      - "🇫🇷 🧣 Франция — обход БС (87.120.126.127:443)"
+      - "🇪🇸 🕯️ Испания — обход БС (145.249.109.248:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (167.82.64.7:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (185.18.250.2:443)"
+      - "🇯🇴 ❄️ Иордания — обход БС (172.64.155.209:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.64.155.209:8443)"
+      - "🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (45.130.125.76:443)"
+      - "🇯🇴 🥂 Иордания — обход БС (154.197.64.252:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (104.21.94.203:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.67.139.189:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (fr-free.fastestrelay.com:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (141.193.213.20:8443)"
+      - "🇯🇴 🎁 Иордания — обход БС (141.193.213.21:8443)"
+      - "🇯🇴 🎄 Иордания — обход БС (news.zoom.us:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.19.183.145:2053)"
       - "🇯🇴 🛷 Иордания — обход БС (helcf.shop-goldserver.shop:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2083)"
-      - "🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)"
-      - "🇯🇴 🧣 Иордания — обход БС (162.159.254.201:443)"
-      - "🇯🇴 🧣 Иордания — обход БС (172.64.154.113:8443)"
-      - "🇯🇴 🦌 Иордания — обход БС (188.114.98.0:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (chatgpt.com:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (chatgpt.com:8443)"
-      - "🇯🇴 ✨ Иордания — обход БС (188.114.96.3:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (midjourney.com:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (104.16.72.41:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (162.159.13.71:443)"
-      - "🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
-      - "🇰🇿 🔔 Казахстан — обход БС (196.198.111.189:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (one.alpheratzz.org:8443)"
-      - "🇻🇰 🎅 VK — обход БС (185.86.147.33:443)"
-      - "🇨🇿 🦌 Чехия — обход БС (95.85.230.31:443)"
-      - "🎅 ⭐ 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
-      - "🇸🇪 🕯️ Швеция — обход БС (79.141.174.144:443)"
-      - "🇲🇩 🔔 Молдова — обход БС (217.156.123.25:443)"
-      - "🇧🇬 ⭐ Болгария — обход БС (131.123.38.29:443)"
-      - "🇻🇰 ❄️ VK — обход БС (185.86.145.40:5443)"
-      - "🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (104.19.183.145:2083)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)"
+      - "🇯🇴 🦌 Иордания — обход БС (162.159.254.201:443)"
+      - "🇯🇴 🕯️ Иордания — обход БС (172.64.154.113:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (188.114.98.0:443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (chatgpt.com:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (chatgpt.com:8443)"
+      - "🇯🇴 🛷 Иордания — обход БС (188.114.96.3:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (midjourney.com:443)"
+      - "🇯🇴 🎅 Иордания — обход БС (104.16.72.41:443)"
+      - "🇯🇴 🎁 Иордания — обход БС (162.159.13.71:443)"
+      - "🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
+      - "🇰🇿 🎁 Казахстан — обход БС (196.198.111.189:8443)"
+      - "🇷🇺 ⭐ Россия — обход БС (one.alpheratzz.org:8443)"
+      - "🇻🇰 🥂 VK — обход БС (185.86.147.33:443)"
+      - "🇨🇿 ✨ Чехия — обход БС (95.85.230.31:443)"
+      - "🎅 🛷 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
+      - "🇸🇪 🦌 Швеция — обход БС (79.141.174.144:443)"
+      - "🇲🇩 🕯️ Молдова — обход БС (217.156.123.25:443)"
+      - "🇧🇬 ❄️ Болгария — обход БС (131.123.38.29:443)"
+      - "🇻🇰 🎄 VK — обход БС (185.86.145.40:5443)"
+      - "🇷🇺 ☃️ Россия — обход БС (165.231.157.162:8443)"
   - name: "Ручной БС"
     type: select
     proxies:
-      - "🎅 🛷 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
-      - "🎅 🎁 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
-      - "🇪🇪 🎄 Эстония — обход БС (185.178.208.167:443)"
-      - "🇳🇱 ❄️ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇺🇸 ❄️ США — обход БС (ggssstreaming.ru:443)"
-      - "🇺🇸 ☃️ США — обход БС (api.ggssstreaming.ru:443)"
-      - "🇷🇺 ✨ Россия — обход БС (curlypebble.com:2053)"
-      - "🎅 🧣 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
-      - "🇳🇱 🎄 Нидерланды — обход БС (93.183.127.54:2087)"
-      - "🇫🇮 ⭐ Финляндия — обход БС (144.31.249.159:2053)"
-      - "🇩🇪 ❄️ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
-      - "🇩🇪 ✨ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
-      - "🇫🇮 🧣 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
-      - "🇪🇪 🛷 Эстония — обход БС (82.202.182.32:5269)"
-      - "🇬🇧 🛷 Великобритания — обход БС (217.19.122.144:1505)"
-      - "🇬🇧 🥂 Великобритания — обход БС (37.18.14.156:1505)"
-      - "🇬🇧 🎅 Великобритания — обход БС (185.86.147.85:48123)"
-      - "🇳🇱 🕯️ Нидерланды — обход БС (185.86.147.184:10490)"
-      - "🇳🇱 🦌 Нидерланды — обход БС (217.19.123.47:443)"
-      - "🇵🇱 ☃️ Польша — обход БС (95.167.57.139:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (188.225.83.89:443)"
-      - "🇷🇺 ❄️ Россия — обход БС (159.194.229.179:443)"
-      - "🎅 🎄 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
-      - "🇩🇪 🕯️ Германия — обход БС (104.19.229.21:443)"
-      - "🇳🇱 ✨ Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
-      - "🇧🇾 ⭐ Беларусь — обход БС (45.67.215.178:443)"
-      - "🇫🇷 🎄 Франция — обход БС (87.120.126.127:443)"
-      - "🇪🇸 🥂 Испания — обход БС (145.249.109.248:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (167.82.64.7:443)"
-      - "🇯🇴 ⭐ Иордания — обход БС (cdn-ams.edgeptr.org:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (185.18.250.2:443)"
-      - "🇯🇴 ✨ Иордания — обход БС (172.64.155.209:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (172.64.155.209:8443)"
-      - "🇯🇴 🎅 Иордания — обход БС (ipfast.kingmna.com:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (45.130.125.76:443)"
-      - "🇯🇴 🎅 Иордания — обход БС (154.197.64.252:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (104.21.94.203:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (172.67.139.189:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (fr-free.fastestrelay.com:443)"
-      - "🇯🇴 ❄️ Иордания — обход БС (141.193.213.20:8443)"
-      - "🇯🇴 🥂 Иордания — обход БС (141.193.213.21:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (news.zoom.us:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2053)"
+      - "🎅 ❄️ 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #8 · обход БС (r3.pythonmakemigreat.wiki:8443)"
+      - "🎅 🔔 🌐 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС #13 · обход БС (r4.pythonmakemigreat.wiki:8443)"
+      - "🇪🇪 🧣 Эстония — обход БС (185.178.208.167:443)"
+      - "🇳🇱 ✨ Нидерланды — обход БС (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇺🇸 🕯️ США — обход БС (ggssstreaming.ru:443)"
+      - "🇺🇸 ✨ США — обход БС (api.ggssstreaming.ru:443)"
+      - "🇷🇺 🧣 Россия — обход БС (curlypebble.com:2053)"
+      - "🎅 🎄 🌐 U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_3447c6df | 4691ms · обх · обход БС (196.245.52.187:443)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (93.183.127.54:2087)"
+      - "🇫🇮 🕯️ Финляндия — обход БС (144.31.249.159:2053)"
+      - "🇩🇪 🎁 Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:4198)"
+      - "🇩🇪 ⭐ Германия · WireGuard (обход БС) (tel.de.tribukvy.ltd:2408)"
+      - "🇫🇮 🛷 Финляндия · WireGuard (обход БС) (tel.fi.tribukvy.ltd:8742)"
+      - "🇪🇪 🦌 Эстония — обход БС (82.202.182.32:5269)"
+      - "🇬🇧 🧣 Великобритания — обход БС (217.19.122.144:1505)"
+      - "🇬🇧 🎅 Великобритания — обход БС (37.18.14.156:1505)"
+      - "🇬🇧 🕯️ Великобритания — обход БС (185.86.147.85:48123)"
+      - "🇳🇱 🎅 Нидерланды — обход БС (185.86.147.184:10490)"
+      - "🇳🇱 🕯️ Нидерланды — обход БС (217.19.123.47:443)"
+      - "🇵🇱 🎅 Польша — обход БС (95.167.57.139:8443)"
+      - "🇷🇺 🦌 Россия — обход БС (188.225.83.89:443)"
+      - "🇷🇺 🛷 Россия — обход БС (159.194.229.179:443)"
+      - "🎅 🛷 🎅 🎄 .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] · обход БС · обход БС (95.215.108.91:2083)"
+      - "🇩🇪 ⭐ Германия — обход БС (104.19.229.21:443)"
+      - "🇳🇱 🧣 Нидерланды — обход БС (nl-07.avroraservice.online:8443)"
+      - "🇧🇾 🎅 Беларусь — обход БС (45.67.215.178:443)"
+      - "🇫🇷 🧣 Франция — обход БС (87.120.126.127:443)"
+      - "🇪🇸 🕯️ Испания — обход БС (145.249.109.248:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (167.82.64.7:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (cdn-ams.edgeptr.org:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (185.18.250.2:443)"
+      - "🇯🇴 ❄️ Иордания — обход БС (172.64.155.209:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.64.155.209:8443)"
+      - "🇯🇴 🔔 Иордания — обход БС (ipfast.kingmna.com:443)"
+      - "🇯🇴 🔔 Иордания — обход БС (45.130.125.76:443)"
+      - "🇯🇴 🥂 Иордания — обход БС (154.197.64.252:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (104.21.94.203:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (172.67.139.189:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (fr-free.fastestrelay.com:443)"
+      - "🇯🇴 🎄 Иордания — обход БС (141.193.213.20:8443)"
+      - "🇯🇴 🎁 Иордания — обход БС (141.193.213.21:8443)"
+      - "🇯🇴 🎄 Иордания — обход БС (news.zoom.us:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.19.183.145:2053)"
       - "🇯🇴 🛷 Иордания — обход БС (helcf.shop-goldserver.shop:8443)"
-      - "🇯🇴 🕯️ Иордания — обход БС (104.19.183.145:2083)"
-      - "🇯🇴 ✨ Иордания — обход БС (104.16.250.250:8443)"
-      - "🇯🇴 🧣 Иордания — обход БС (162.159.254.201:443)"
-      - "🇯🇴 🧣 Иордания — обход БС (172.64.154.113:8443)"
-      - "🇯🇴 🦌 Иордания — обход БС (188.114.98.0:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (chatgpt.com:443)"
-      - "🇯🇴 🥂 Иордания — обход БС (chatgpt.com:8443)"
-      - "🇯🇴 ✨ Иордания — обход БС (188.114.96.3:443)"
-      - "🇯🇴 🎁 Иордания — обход БС (midjourney.com:443)"
-      - "🇯🇴 🔔 Иордания — обход БС (104.16.72.41:443)"
-      - "🇯🇴 🛷 Иордания — обход БС (162.159.13.71:443)"
-      - "🎅 ⭐ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
-      - "🇰🇿 🔔 Казахстан — обход БС (196.198.111.189:8443)"
-      - "🇷🇺 ❄️ Россия — обход БС (one.alpheratzz.org:8443)"
-      - "🇻🇰 🎅 VK — обход БС (185.86.147.33:443)"
-      - "🇨🇿 🦌 Чехия — обход БС (95.85.230.31:443)"
-      - "🎅 ⭐ 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
-      - "🇸🇪 🕯️ Швеция — обход БС (79.141.174.144:443)"
-      - "🇲🇩 🔔 Молдова — обход БС (217.156.123.25:443)"
-      - "🇧🇬 ⭐ Болгария — обход БС (131.123.38.29:443)"
-      - "🇻🇰 ❄️ VK — обход БС (185.86.145.40:5443)"
-      - "🇷🇺 🦌 Россия — обход БС (165.231.157.162:8443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (104.19.183.145:2083)"
+      - "🇯🇴 ⭐ Иордания — обход БС (104.16.250.250:8443)"
+      - "🇯🇴 🦌 Иордания — обход БС (162.159.254.201:443)"
+      - "🇯🇴 🕯️ Иордания — обход БС (172.64.154.113:8443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (188.114.98.0:443)"
+      - "🇯🇴 ⭐ Иордания — обход БС (chatgpt.com:443)"
+      - "🇯🇴 🛷 Иордания — обход БС (chatgpt.com:8443)"
+      - "🇯🇴 🛷 Иордания — обход БС (188.114.96.3:443)"
+      - "🇯🇴 ☃️ Иордания — обход БС (midjourney.com:443)"
+      - "🇯🇴 🎅 Иордания — обход БС (104.16.72.41:443)"
+      - "🇯🇴 🎁 Иордания — обход БС (162.159.13.71:443)"
+      - "🎅 ☃️ 🎅 🎁 🌐 [FASTLY] Бункер БС #08 | 443 | ⚡0ms · обход  · обход БС (146.75.117.242:443)"
+      - "🇰🇿 🎁 Казахстан — обход БС (196.198.111.189:8443)"
+      - "🇷🇺 ⭐ Россия — обход БС (one.alpheratzz.org:8443)"
+      - "🇻🇰 🥂 VK — обход БС (185.86.147.33:443)"
+      - "🇨🇿 ✨ Чехия — обход БС (95.85.230.31:443)"
+      - "🎅 🛷 🎅 🎄 🌐 [FASTLY] Бункер БС #25 | 443 | ⚡0ms · обход  · обход БС (151.101.1.242:443)"
+      - "🇸🇪 🦌 Швеция — обход БС (79.141.174.144:443)"
+      - "🇲🇩 🕯️ Молдова — обход БС (217.156.123.25:443)"
+      - "🇧🇬 ❄️ Болгария — обход БС (131.123.38.29:443)"
+      - "🇻🇰 🎄 VK — обход БС (185.86.145.40:5443)"
+      - "🇷🇺 ☃️ Россия — обход БС (165.231.157.162:8443)"
       - "DIRECT"
   - name: "Каскад"
     type: url-test
@@ -563,111 +563,111 @@ proxy-groups:
     tolerance: 120
     lazy: false
     proxies:
-      - "🇩🇪 🔔 Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇳🇱 🕯️ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
-      - "🇬🇧 🔔 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)"
+      - "🇩🇪 ⭐ Германия ➔ 🇳🇱 Нидерланды · каскад (yellow-5hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇳🇱 ✨ Нидерланды ➔ 🇷🇺 Россия · каскад (yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443)"
+      - "🇬🇧 🎅 Великобритания ➔ 🇷🇺 Россия · каскад (37.18.14.156:1505)"
       - "🇦🇹 🎅 Австрия ➔ 🇳🇱 Нидерланды · каскад (45.10.54.220:443)"
-      - "🇩🇪 🧣 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)"
-      - "🇮🇱 🧣 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)"
-      - "🇳🇱 🧣 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)"
-      - "🇳🇱 🥂 Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)"
-      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)"
-      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
-      - "🇨🇦 🥂 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)"
-      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)"
-      - "🇨🇦 🦌 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"
-      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)"
-      - "🇨🇦 🛷 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"
-      - "🇨🇦 🎁 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)"
+      - "🇩🇪 🦌 Германия ➔ 🇳🇱 Нидерланды · каскад (37.228.91.218:443)"
+      - "🇮🇱 🥂 Израиль ➔ 🇷🇺 Россия · каскад (95.215.108.91:2083)"
+      - "🇳🇱 🎄 Нидерланды ➔ 🇸🇪 Швеция · каскад (37.228.91.155:443)"
+      - "🇳🇱 ❄️ Нидерланды ➔ 🇸🇪 Швеция · каскад (mst5.marketmust.ru:443)"
+      - "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.18.20.69:443)"
+      - "🇨🇦 ✨ Канада ➔ 🇫🇮 Финляндия · каскад (104.18.21.69:443)"
+      - "🇨🇦 🧣 Канада ➔ 🇫🇮 Финляндия · каскад (104.20.5.134:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.20.6.134:443)"
+      - "🇨🇦 🕯️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.196.20:443)"
+      - "🇨🇦 ❄️ Канада ➔ 🇫🇮 Финляндия · каскад (104.24.197.20:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.31:443)"
+      - "🇨🇦 🎅 Канада ➔ 🇫🇮 Финляндия · каскад (104.26.12.54:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.31:443)"
+      - "🇨🇦 ☃️ Канада ➔ 🇫🇮 Финляндия · каскад (104.26.13.54:443)"
       - "DIRECT"
   - name: "Ручной"
     type: select
     proxies:
-      - "🇩🇪 ⭐ Германия · main (6b878dx.nl24.h1clayd.shop:443)"
-      - "🇩🇪 🔔 Германия · main (8ba6c3t.nl24.h1clayd.shop:443)"
-      - "🇵🇱 ☃️ Польша · main (af48d6t.pl10.h1clayd.shop:443)"
-      - "🇵🇱 ⭐ Польша · main (9030b9g.pl10.h1clayd.shop:443)"
-      - "🎅 ⭐ 🌐 LTE 2 · main · main (185.31.114.249:443)"
-      - "🇸🇪 ⭐ Швеция · main (88.218.170.118:443)"
-      - "🎅 🛷 🌐 LTE 1 · main · main (178.248.236.11:443)"
-      - "🇳🇱 🛷 Нидерланды · main (186.246.48.214:443)"
-      - "🇩🇪 🎅 Германия · main (217.216.217.127:443)"
-      - "🇳🇱 ❄️ Нидерланды · main (84.54.44.117:443)"
-      - "🇺🇸 🎄 США · main (87.242.103.68:443)"
-      - "🇷🇺 🧣 Россия · main (45.67.215.21:443)"
-      - "🇩🇪 🥂 Германия · main (78.24.92.221:443)"
-      - "🎅 ☃️ 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)"
-      - "🇫🇷 🕯️ Франция · main (145.223.71.220:443)"
-      - "🇵🇱 ✨ Польша · main (zorvik.klyck.online:443)"
-      - "🇩🇪 🧣 Германия · main (45.131.214.89:443)"
-      - "🇩🇪 🎁 Германия · main (187.7.206.143:443)"
-      - "🇷🇺 🛷 Россия · main (200.165.225.235:443)"
-      - "🇵🇱 🦌 Польша · main (201.58.139.106:443)"
-      - "🇳🇱 🔔 Нидерланды · main (78.17.215.120:443)"
-      - "🇷🇺 ☃️ Россия · main (186.246.8.13:443)"
-      - "🇺🇸 🛷 США · main (31.59.156.16:443)"
-      - "🇫🇮 ✨ Финляндия · main (194.87.250.49:443)"
-      - "🇳🇱 🔔 Нидерланды · main (72.56.69.70:443)"
-      - "🇫🇮 ⭐ Финляндия · main (13.143.166.167:443)"
-      - "🎅 🧣 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
+      - "🇩🇪 🎄 Германия · main (6b878dx.nl24.h1clayd.shop:443)"
+      - "🇩🇪 🕯️ Германия · main (8ba6c3t.nl24.h1clayd.shop:443)"
+      - "🇵🇱 🥂 Польша · main (af48d6t.pl10.h1clayd.shop:443)"
+      - "🇵🇱 ❄️ Польша · main (9030b9g.pl10.h1clayd.shop:443)"
+      - "🎅 🎁 🌐 LTE 2 · main · main (185.31.114.249:443)"
+      - "🇸🇪 ❄️ Швеция · main (88.218.170.118:443)"
+      - "🎅 🥂 🌐 LTE 1 · main · main (178.248.236.11:443)"
+      - "🇳🇱 ✨ Нидерланды · main (186.246.48.214:443)"
+      - "🇩🇪 ❄️ Германия · main (217.216.217.127:443)"
+      - "🇳🇱 🔔 Нидерланды · main (84.54.44.117:443)"
+      - "🇺🇸 ⭐ США · main (87.242.103.68:443)"
+      - "🇷🇺 🔔 Россия · main (45.67.215.21:443)"
+      - "🇩🇪 🕯️ Германия · main (78.24.92.221:443)"
+      - "🎅 🥂 🌐 🌐 Мир 3 · main · main (129.101.106.233:8443)"
+      - "🇫🇷 ❄️ Франция · main (145.223.71.220:443)"
+      - "🇵🇱 ⭐ Польша · main (zorvik.klyck.online:443)"
+      - "🇩🇪 🥂 Германия · main (45.131.214.89:443)"
+      - "🇩🇪 ❄️ Германия · main (187.7.206.143:443)"
+      - "🇷🇺 🦌 Россия · main (200.165.225.235:443)"
+      - "🇵🇱 ✨ Польша · main (201.58.139.106:443)"
+      - "🇳🇱 🥂 Нидерланды · main (78.17.215.120:443)"
+      - "🇷🇺 🎁 Россия · main (186.246.8.13:443)"
+      - "🇺🇸 🧣 США · main (31.59.156.16:443)"
+      - "🇫🇮 🕯️ Финляндия · main (194.87.250.49:443)"
+      - "🇳🇱 🎁 Нидерланды · main (72.56.69.70:443)"
+      - "🇫🇮 ☃️ Финляндия · main (13.143.166.167:443)"
+      - "🎅 🛷 🌐 🌐 Мир 10 · main · main (45.145.42.36:8443)"
       - "🇩🇪 🥂 Германия · main (5.83.142.50:443)"
       - "🇫🇮 🦌 Финляндия · main (45.14.165.62:11811)"
-      - "🇧🇬 🎁 Болгария · main (13.143.198.140:443)"
+      - "🇧🇬 🎅 Болгария · main (13.143.198.140:443)"
       - "🇩🇪 🕯️ Германия · main (2.26.252.27:443)"
-      - "🎅 ☃️ 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
-      - "🇫🇮 🥂 Финляндия · main (ee.prosetupvideo.shop:443)"
-      - "🇫🇷 🦌 Франция · main (82.22.2.137:443)"
-      - "🇩🇪 🦌 Германия · main (185.147.26.235:443)"
-      - "🎅 ✨ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)"
-      - "🇷🇺 ✨ Россия · main (213.171.24.52:443)"
-      - "🎅 ✨ 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
+      - "🎅 🎁 🌐 🌐 Мир 11 · main · main (depius.aether-runet.top:443)"
+      - "🇫🇮 🧣 Финляндия · main (ee.prosetupvideo.shop:443)"
+      - "🇫🇷 🎁 Франция · main (82.22.2.137:443)"
+      - "🇩🇪 🎅 Германия · main (185.147.26.235:443)"
+      - "🎅 ⭐ 🌐 🌐 Мир 13 · main · main (ee.prosetupvideo.shop:61374)"
+      - "🇷🇺 🧣 Россия · main (213.171.24.52:443)"
+      - "🎅 🛷 🌐 🌐 Мир 14 · main · main (vrubivpn.com:443)"
       - "🇫🇮 ☃️ Финляндия · main (2.27.203.133:443)"
-      - "🇳🇱 🎁 Нидерланды · main (94.183.206.227:443)"
-      - "🇷🇺 🎁 Россия · main (188.72.112.1:443)"
-      - "🇵🇱 🎁 Польша · main (153.52.151.53:443)"
-      - "🇺🇸 🦌 США · main (162.35.38.120:25155)"
-      - "🇳🇱 🎅 Нидерланды · main (194.238.79.86:443)"
-      - "🇫🇮 🕯️ Финляндия · main (104.26.12.54:443)"
-      - "🇪🇺 🔔 EU · main (saas.sin.fan:2083)"
-      - "🇨🇾 ☃️ Кипр · main (45.89.105.218:443)"
-      - "🇬🇧 🎄 Великобритания · main (160.5.217.235:18569)"
-      - "🇸🇬 🎁 Сингапур · main (185.18.250.7:8443)"
-      - "🇨🇭 ⭐ Швейцария · main (finland.claudpath.com:8443)"
-      - "🇫🇮 ❄️ Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)"
-      - "🇷🇺 🧣 Россия · main (8.6.112.86:443)"
-      - "🇸🇬 🎁 Сингапур · main (89.116.46.7:8443)"
-      - "🇧🇪 ☃️ Бельгия · main (104.254.140.7:8443)"
+      - "🇳🇱 🎄 Нидерланды · main (94.183.206.227:443)"
+      - "🇷🇺 🦌 Россия · main (188.72.112.1:443)"
+      - "🇵🇱 🎄 Польша · main (153.52.151.53:443)"
+      - "🇺🇸 ☃️ США · main (162.35.38.120:25155)"
+      - "🇳🇱 🕯️ Нидерланды · main (194.238.79.86:443)"
+      - "🇫🇮 ☃️ Финляндия · main (104.26.12.54:443)"
+      - "🇪🇺 🎅 EU · main (saas.sin.fan:2083)"
+      - "🇨🇾 ✨ Кипр · main (45.89.105.218:443)"
+      - "🇬🇧 🔔 Великобритания · main (160.5.217.235:18569)"
+      - "🇸🇬 🛷 Сингапур · main (185.18.250.7:8443)"
+      - "🇨🇭 ✨ Швейцария · main (finland.claudpath.com:8443)"
+      - "🇫🇮 🦌 Финляндия · main (c3f5cb9e.fi23.h1clayd.shop:443)"
+      - "🇷🇺 🎅 Россия · main (8.6.112.86:443)"
+      - "🇸🇬 🔔 Сингапур · main (89.116.46.7:8443)"
+      - "🇧🇪 🦌 Бельгия · main (104.254.140.7:8443)"
       - "🇷🇺 🕯️ Россия · main (brookhaven.moltex.click:443)"
-      - "🎅 🔔 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)"
-      - "🎅 🕯️ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"
-      - "🇸🇪 🎅 Швеция · main (172.67.168.139:443)"
-      - "🇭🇰 🎄 Гонконг · main (46.8.101.232:8443)"
-      - "🇹🇼 🕯️ Тайвань · main (104.18.33.141:443)"
-      - "🇽🇽 🔔 XX · main (103.24.207.130:9443)"
-      - "🇪🇺 🧣 EU · main (201.51.2.188:443)"
-      - "🇬🇧 🕯️ Великобритания · main (195.206.235.139:443)"
-      - "🇩🇪 🎁 Германия · main (154.197.64.252:443)"
-      - "🇩🇪 🕯️ Германия · main (tapestry.gerqix.online:443)"
-      - "🇷🇺 🛷 Россия · main (188.225.36.19:443)"
-      - "🇩🇪 🎁 Германия · main (172.67.68.157:443)"
-      - "🇸🇬 🥂 Сингапур · main (5.10.244.7:8443)"
-      - "🇫🇮 🎅 Финляндия · main (2.27.26.142:443)"
-      - "🇬🇧 🛷 Великобритания · main (162.159.135.234:8443)"
-      - "🇸🇪 ☃️ Швеция · main (104.21.26.207:443)"
-      - "🇱🇻 🎅 Латвия · main (latvia-1.shared-download.vip:443)"
+      - "🎅 ✨ 🎅 🛷 👑 🌐 [FASTLY] Бункер GOLD #14 | VLESS | ⚡0ms ·  · main (146.75.117.242:443)"
+      - "🎅 ⭐ 🎅 ❄️ @happ_tmn · main (ancient-haze-d203.vpnetwork · main (ancient-haze-d203.vpnetwork3567.workers.dev:443)"
+      - "🇸🇪 🎁 Швеция · main (172.67.168.139:443)"
+      - "🇭🇰 ✨ Гонконг · main (46.8.101.232:8443)"
+      - "🇹🇼 🎅 Тайвань · main (104.18.33.141:443)"
+      - "🇽🇽 🦌 XX · main (103.24.207.130:9443)"
+      - "🇪🇺 🎁 EU · main (201.51.2.188:443)"
+      - "🇬🇧 🥂 Великобритания · main (195.206.235.139:443)"
+      - "🇩🇪 🔔 Германия · main (154.197.64.252:443)"
+      - "🇩🇪 ❄️ Германия · main (tapestry.gerqix.online:443)"
+      - "🇷🇺 🎁 Россия · main (188.225.36.19:443)"
+      - "🇩🇪 ✨ Германия · main (172.67.68.157:443)"
+      - "🇸🇬 🧣 Сингапур · main (5.10.244.7:8443)"
+      - "🇫🇮 🛷 Финляндия · main (2.27.26.142:443)"
+      - "🇬🇧 🕯️ Великобритания · main (162.159.135.234:8443)"
+      - "🇸🇪 ❄️ Швеция · main (104.21.26.207:443)"
+      - "🇱🇻 🧣 Латвия · main (latvia-1.shared-download.vip:443)"
       - "🇫🇮 ❄️ Финляндия · main (kclx.eu.org:443)"
-      - "🇸🇬 ✨ Сингапур · main (27.50.49.7:8443)"
-      - "🇸🇬 ☃️ Сингапур · main (news.zoom.us:8443)"
-      - "🇳🇱 ✨ Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
-      - "🇺🇸 🎁 США · main (38.95.76.93:443)"
-      - "🇷🇺 🎅 Россия · main (189.74.117.15:443)"
-      - "🇨🇦 ❄️ Канада · main (104.21.6.60:8443)"
-      - "🇷🇺 🦌 Россия · main (188.68.216.33:443)"
+      - "🇸🇬 🥂 Сингапур · main (27.50.49.7:8443)"
+      - "🇸🇬 🥂 Сингапур · main (news.zoom.us:8443)"
+      - "🇳🇱 🛷 Нидерланды · main (e60833x.nl7.h1clayd.click:443)"
+      - "🇺🇸 🧣 США · main (38.95.76.93:443)"
+      - "🇷🇺 🕯️ Россия · main (189.74.117.15:443)"
+      - "🇨🇦 ☃️ Канада · main (104.21.6.60:8443)"
+      - "🇷🇺 🛷 Россия · main (188.68.216.33:443)"
       - "🇳🇱 ⭐ Нидерланды · main (xinnusvpn.duckdns.org:8443)"
-      - "🇪🇪 🎅 Эстония · main (31.58.212.76:8443)"
-      - "🇺🇸 🧣 США · main (rrrrrrrr.260920-006.ccwu.cc:443)"
+      - "🇪🇪 🧣 Эстония · main (31.58.212.76:8443)"
+      - "🇺🇸 ☃️ США · main (rrrrrrrr.260920-006.ccwu.cc:443)"
       - "DIRECT"
 
 rules:
