@@ -1,4 +1,4 @@
-# 🎅 🎅 Santa VPN 3.15 🎄 ✨🎁❄️
+# 🎅 🎅 Santa VPN 3.16 🎄 ✨🎁❄️
 
 Здорово, здесь новогодние конфиги, праздничное настроение и анимированные стикеры! 🎄☃️🔔  
 Тут ты можешь найти все наши конфигурации: общественные, закрытые и даже свои. 🎅✨
@@ -11,7 +11,7 @@
 <br>
 
 * **🌐 Новогодний сайт (AMOLED + плеер + плитки):** https://danlil230.github.io/codevpn-config/index.html
-* **🕒 Обновлено:** **29.11.2026 21:21:53** · **Срок общественных и личных ссылок:** **∞ (до 5090 г.)**
+* **🕒 Обновлено:** **29.11.2026 21:42:57** · **Срок общественных и личных ссылок:** **∞ (до 5090 г.)**
 * **🎶 Музыка:** закидывай треки в `music/` или кидай аудио боту — плеер подхватит их автоматически!
 
 </details>
@@ -27,12 +27,12 @@
 
 | Формат / Раздел | Ссылка | QR-код для клиента |
 | :--- | :--- | :--- |
+| **📄 Общая подписка (`sub.txt` + Xray JSON)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt` | ![QR sub](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fraw.githubusercontent.com%2Fdanlil230%2Fcodevpn-config%2Fmain%2Fsub.txt) |
+| **🇪🇺 Xray JSON Автовыбор (`config.json`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/config.json` | ![QR JSON](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fraw.githubusercontent.com%2Fdanlil230%2Fcodevpn-config%2Fmain%2Fconfig.json) |
 | **🛡️ Конфигурация — Белые списки (`sub_bs.txt`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub_bs.txt` | ![QR БС](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fraw.githubusercontent.com%2Fdanlil230%2Fcodevpn-config%2Fmain%2Fsub_bs.txt) |
-| **⚡ Облегчённая подписка (`sub2.txt`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub2.txt` | ![QR sub2](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fraw.githubusercontent.com%2Fdanlil230%2Fcodevpn-config%2Fmain%2Fsub2.txt) |
-| **⚙️ Mihomo YAML (`mihomo.yaml`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/mihomo.yaml` | ![QR YAML](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fraw.githubusercontent.com%2Fdanlil230%2Fcodevpn-config%2Fmain%2Fmihomo.yaml) |
-| **📄 Полная подписка (`sub.txt`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt` | — |
+| **⚡ Облегчённая подписка (`sub2.txt`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub2.txt` | — |
+| **⚙️ Mihomo YAML (`mihomo.yaml`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/mihomo.yaml` | — |
 | **👨‍👩‍👧‍👦 Семейный YAML (`family_mihomo.yaml`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml` | — |
-| **🛣️ Маршрутизация (`road_dania`)** | `https://raw.githubusercontent.com/danlil230/codevpn-config/main/road_dania/road_do_not_enter.json` | — |
 
 </details>
 
