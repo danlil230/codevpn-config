@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>🎅 Santa VPN 3.11 🎄</title>
+  <title>🎅 Santa VPN 3.12 🎄</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -65,7 +65,6 @@
     button.copy-btn.copied { background: #2563eb; }
     a.open-btn { background: #27272a; color: #fff; }
 
-    /* Вторая вкладка: квадратные плитки */
     .tiles-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -93,7 +92,6 @@
       gap: 6px;
     }
 
-    /* Плавающий овальчик главного меню снизу */
     .dock-wrap {
       position: fixed;
       left: 0;
@@ -133,10 +131,9 @@
 </head>
 <body>
   <div class="wrap">
-    <!-- Вкладка 1: Главное -->
     <div class="tab-view active" id="view-main">
       <div class="box top-bar">
-        <div class="brand">🎅 Santa VPN 3.11 🎄 ❄️</div>
+        <div class="brand">🎅 Santa VPN 3.12 🎄 ❄️</div>
         <div class="days-pill" id="ny-days-left">... дн.</div>
       </div>
 
@@ -151,17 +148,15 @@
       </div>
 
       <div class="box tiny-meta">
-        Обновлено: 29.11.2026 18:01:57 · Срок: ∞ (до 5090 г.)
+        Обновлено: 29.11.2026 18:28:03 · Срок: ∞ (до 5090 г.)
       </div>
     </div>
 
-    <!-- Вкладка 2: Все серверы квадратными плитками -->
     <div class="tab-view" id="view-servers">
       <div class="tiles-grid" id="tiles-container"></div>
     </div>
   </div>
 
-  <!-- Овальное главное меню внизу -->
   <div class="dock-wrap">
     <div class="dock">
       <button class="dock-btn active" data-tab="main">🏠 Главное</button>
@@ -207,7 +202,7 @@
       } catch (e) {}
 
       if (!tracks.length) {
-        tracks = [{ title: "🎵 Трек из music/", file: "./music/track1.mp3" }];
+        tracks = [{ title: "🎵 Загрузи трек в music/", file: "./music/track1.mp3" }];
       }
 
       let idx = 0;
@@ -257,6 +252,9 @@
         await tryPlay();
       };
 
+      audio.onerror = () => {
+        label.textContent = "🎶 Положи трек в music/ и обнови страницу";
+      };
       audio.onended = () => nextBtn.click();
     })();
 
