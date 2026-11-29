@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>🎅 Santa VPN 3.15 🎄</title>
+  <title>🎅 Santa VPN 3.16 🎄</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -191,7 +191,7 @@
 </head>
 <body>
   <div id="boot-overlay">
-    <div id="boot-logo">🎅 🎅 Santa VPN 3.15 🎄</div>
+    <div id="boot-logo">🎅 🎅 Santa VPN 3.16 🎄</div>
     <div class="boot-bottom">
       <div class="spinner-ring" id="boot-spinner"></div>
       <div class="boot-caption">Погоди, хитрим</div>
@@ -201,7 +201,7 @@
   <div class="wrap">
     <div class="tab-view active" id="view-main">
       <div class="box top-bar">
-        <div class="brand">🎅 Santa VPN 3.15 🎄 ❄️</div>
+        <div class="brand">🎅 Santa VPN 3.16 🎄 ❄️</div>
         <div class="days-pill" id="ny-days-left">... дн.</div>
       </div>
 
@@ -215,7 +215,7 @@
       </div>
 
       <div class="box tiny-meta">
-        Обновлено: 29.11.2026 21:21:53 · Срок: ∞ (до 5090 г.)
+        Обновлено: 29.11.2026 21:42:57 · Срок: ∞ (до 5090 г.)
       </div>
     </div>
 
@@ -331,12 +331,12 @@
     })();
 
     const TILES = [
+      { title: "📄 sub.txt (+JSON)", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt" },
+      { title: "🇪🇺 Xray JSON", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/config.json" },
       { title: "⚙️ Mihomo YAML", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/mihomo.yaml" },
       { title: "⚡ sub2.txt", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub2.txt" },
-      { title: "📄 sub.txt", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt" },
       { title: "🛡️ Только БС", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub_bs.txt" },
-      { title: "👨‍👩‍👧‍👦 Семья YAML", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml" },
-      { title: "🛣️ road_dania", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/road_dania/road_do_not_enter.json" }
+      { title: "👨‍👩‍👧‍👦 Семья YAML", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml" }
     ];
 
     const gridEl = document.getElementById("tiles-container");
