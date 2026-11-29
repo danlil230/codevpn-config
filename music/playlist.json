@@ -1,6 +1,10 @@
 {
   "tracks": [
     {
+      "title": "🎵 GitHu",
+      "file": "./music/GitHu.mp3"
+    },
+    {
       "title": "🎵 mp3",
       "file": "./music/_________mp3.mp3"
     }
