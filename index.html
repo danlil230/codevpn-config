@@ -3,104 +3,170 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>🎅 Santa VPN 3.9 🎄🎁 — Новогодние общественные ссылки и музыка</title>
+  <title>🎅 Santa VPN 3.11 🎄</title>
   <style>
     * { box-sizing: border-box; }
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      background-color: #6b0f1a;
-      background-image:
-        repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 2px, transparent 6px),
-        repeating-linear-gradient(-45deg, rgba(0,0,0,0.14) 0px, rgba(0,0,0,0.14) 2px, transparent 2px, transparent 6px),
-        radial-gradient(circle at top, #b91c1c 0%, #7f1d1d 55%, #450a0a 100%);
-      color: #fffaf0;
+      background: #000000;
+      color: #ffffff;
       min-height: 100vh;
       margin: 0;
-      padding: 24px 16px 60px;
+      padding: 16px 14px 92px;
     }
-    .wrap {
-      max-width: 600px;
-      margin: 0 auto;
+    .wrap { max-width: 560px; margin: 0 auto; }
+    .tab-view { display: none; flex-direction: column; gap: 12px; }
+    .tab-view.active { display: flex; }
+    .box {
+      background: #0d0d10;
+      border: 1px solid #222228;
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .top-bar {
       display: flex;
-      flex-direction: column;
-      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
     }
-    .hero, .days-counter, .music-box, .link-card {
-      background: rgba(52, 8, 8, 0.84);
-      border: 1px solid rgba(254, 243, 199, 0.28);
-      border-radius: 18px;
-      padding: 16px 18px;
-      box-shadow: 0 12px 28px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,0.08);
-    }
-    .hero { text-align: center; border: 2px dashed rgba(255, 250, 240, 0.45); border-radius: 22px; padding: 22px; }
-    .days-counter { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .days-num { font-size: 20px; font-weight: 800; color: #fde68a; }
-    h1 { margin: 0 0 8px; font-size: 22px; }
-    p { margin: 0; color: #fde68a; font-size: 14px; line-height: 1.5; }
-    .link-card { display: flex; flex-direction: column; gap: 10px; }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px) scale(0.99);
-      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(.22,1,.36,1);
-    }
-    .reveal.visible { opacity: 1; transform: translateY(0) scale(1); }
-    .link-title { font-weight: 700; font-size: 15px; color: #fffaf0; }
-    .link-url {
-      font-family: monospace;
-      font-size: 12px;
+    .brand { font-size: 17px; font-weight: 800; }
+    .days-pill {
+      background: #17171c;
+      border: 1px solid #2c2c35;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
       color: #fde68a;
-      background: rgba(24, 4, 4, 0.75);
-      padding: 8px 10px;
-      border-radius: 10px;
-      word-break: break-all;
+      white-space: nowrap;
     }
-    .row-btns { display: flex; gap: 10px; margin-top: 8px; }
-    button.copy-btn, button.m-btn, a.open-btn {
+    .track-line {
+      font-size: 13px;
+      color: #d4d4d8;
+      margin: 8px 0 10px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .row { display: flex; gap: 8px; }
+    button.btn, a.btn {
       flex: 1;
       text-align: center;
       text-decoration: none;
       border: none;
-      border-radius: 11px;
-      padding: 10px 12px;
+      border-radius: 10px;
+      padding: 9px 10px;
       font-weight: 700;
-      font-size: 13px;
+      font-size: 12px;
       cursor: pointer;
     }
-    button.copy-btn { background: #15803d; color: #fff; }
-    button.copy-btn.copied { background: #0284c7; }
-    button.m-btn { background: #b45309; color: #fffaf0; }
-    a.open-btn { background: #991b1b; color: #fffaf0; border: 1px solid rgba(255,255,255,0.2); }
-    .track-now { font-size: 13px; color: #fde68a; margin-top: 6px; }
-    .meta { text-align: center; font-size: 12px; color: #fef3c7; opacity: 0.9; margin-top: 6px; }
+    button.m-btn { background: #1f1f27; color: #fff; border: 1px solid #32323e; }
+    button.copy-btn { background: #16a34a; color: #fff; }
+    button.copy-btn.copied { background: #2563eb; }
+    a.open-btn { background: #27272a; color: #fff; }
+
+    /* Вторая вкладка: квадратные плитки */
+    .tiles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .tile {
+      background: #0d0d10;
+      border: 1px solid #222228;
+      border-radius: 16px;
+      aspect-ratio: 1 / 1;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tile-title {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #f4f4f5;
+    }
+    .tile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* Плавающий овальчик главного меню снизу */
+    .dock-wrap {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 14px;
+      display: flex;
+      justify-content: center;
+      z-index: 50;
+      pointer-events: none;
+    }
+    .dock {
+      pointer-events: auto;
+      background: rgba(20, 20, 26, 0.94);
+      border: 1px solid #33333f;
+      border-radius: 999px;
+      padding: 5px;
+      display: flex;
+      gap: 6px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.85);
+    }
+    .dock-btn {
+      border: none;
+      background: transparent;
+      color: #a1a1aa;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .dock-btn.active {
+      background: #ffffff;
+      color: #000000;
+    }
+    .tiny-meta { text-align: center; font-size: 11px; color: #71717a; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="hero reveal">
-      <h1>🎅 🎅 Santa VPN 3.9 🎄🎁 ❄️🎁</h1>
-      <p>🎄 Хо-хо, Новый год уже скоро примчит! ✨ Копируй общественные ссылки в 1 клик и включай новогоднюю музыку из папки <code>music/</code>! 🔔☃️</p>
-    </div>
-
-    <div class="days-counter reveal">
-      <div>
-        <div style="font-weight:700; font-size:14px;">⏳ Счётчик дней до Нового года 🎄</div>
-        <div style="font-size:12px; color:#fecaca;">Общественные ссылки: ∞ (до 5090 г.)</div>
+    <!-- Вкладка 1: Главное -->
+    <div class="tab-view active" id="view-main">
+      <div class="box top-bar">
+        <div class="brand">🎅 Santa VPN 3.11 🎄 ❄️</div>
+        <div class="days-pill" id="ny-days-left">... дн.</div>
       </div>
-      <div class="days-num" id="ny-days-left">... дн.</div>
-    </div>
 
-    <div class="music-box reveal">
-      <div class="link-title">🎶 Новогодний плеер (папка <code>music/</code>) 🎄</div>
-      <div class="track-now" id="track-label">Загрузка треков из папки music/...</div>
-      <div class="row-btns">
-        <button class="m-btn" id="music-toggle">▶ Играть</button>
-        <button class="m-btn" id="music-next">⏭ Следующий</button>
+      <div class="box">
+        <div style="font-weight:700; font-size:14px;">🎶 Новогодняя музыка 🎄</div>
+        <div class="track-line" id="track-label">Запуск трека...</div>
+        <div class="row">
+          <button class="btn m-btn" id="music-toggle">⏸ Пауза / ▶</button>
+          <button class="btn m-btn" id="music-next">⏭ Следующий</button>
+        </div>
+        <audio id="ny-audio" autoplay playsinline preload="auto"></audio>
       </div>
-      <audio id="ny-audio" preload="none"></audio>
+
+      <div class="box tiny-meta">
+        Обновлено: 29.11.2026 18:01:57 · Срок: ∞ (до 5090 г.)
+      </div>
     </div>
 
-    <div id="links-container"></div>
-    <div class="meta reveal">❄️ 🔔 Обновлено: 29.11.2026 17:40:08 · Срок: ∞ (до 5090 г.) · Музыка: <code>music/</code> 🎁🎄</div>
+    <!-- Вкладка 2: Все серверы квадратными плитками -->
+    <div class="tab-view" id="view-servers">
+      <div class="tiles-grid" id="tiles-container"></div>
+    </div>
+  </div>
+
+  <!-- Овальное главное меню внизу -->
+  <div class="dock-wrap">
+    <div class="dock">
+      <button class="dock-btn active" data-tab="main">🏠 Главное</button>
+      <button class="dock-btn" data-tab="servers">🧩 Серверы</button>
+    </div>
   </div>
 
   <script>
@@ -109,7 +175,17 @@
       const targetYear = (now.getMonth() === 11 && now.getDate() > 31) ? now.getFullYear() + 1 : now.getFullYear();
       const nyTarget = new Date(targetYear, 11, 31, 23, 59, 59);
       const diffDays = Math.max(0, Math.ceil((nyTarget - now) / 86400000));
-      document.getElementById("ny-days-left").textContent = diffDays + " дн. ❄️";
+      document.getElementById("ny-days-left").textContent = diffDays + " дн. 🎄";
+
+      document.querySelectorAll(".dock-btn").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll(".dock-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          const tab = b.dataset.tab;
+          document.getElementById("view-main").classList.toggle("active", tab === "main");
+          document.getElementById("view-servers").classList.toggle("active", tab === "servers");
+        };
+      });
     })();
 
     (async function initMusic() {
@@ -119,11 +195,7 @@
       const toggleBtn = document.getElementById("music-toggle");
       const nextBtn = document.getElementById("music-next");
 
-      let tracks = [
-        { title: "🎵 Новогодний трек #1 (music/track1.mp3)", file: "./music/track1.mp3" },
-        { title: "🎵 Jingle Bells (music/jingle_bells.mp3)", file: "./music/jingle_bells.mp3" }
-      ];
-
+      let tracks = [];
       try {
         const resp = await fetch(playlistUrl + "?ts=" + Date.now());
         if (resp.ok) {
@@ -134,23 +206,46 @@
         }
       } catch (e) {}
 
-      let idx = 0;
-      function loadTrack(i) {
-        idx = ((i % tracks.length) + tracks.length) % tracks.length;
-        audio.src = tracks[idx].file;
-        label.textContent = `Трек (${idx + 1}/${tracks.length}): ${tracks[idx].title}`;
+      if (!tracks.length) {
+        tracks = [{ title: "🎵 Трек из music/", file: "./music/track1.mp3" }];
       }
 
-      loadTrack(0);
+      let idx = 0;
+      function setTrack(i) {
+        idx = ((i % tracks.length) + tracks.length) % tracks.length;
+        audio.src = tracks[idx].file;
+        label.textContent = `${idx + 1}/${tracks.length}: ${tracks[idx].title}`;
+      }
+
+      async function tryPlay() {
+        try {
+          await audio.play();
+          toggleBtn.textContent = "⏸ Пауза";
+          return true;
+        } catch (e) {
+          toggleBtn.textContent = "▶ Включить звук";
+          return false;
+        }
+      }
+
+      setTrack(0);
+      await tryPlay();
+
+      const unlockOnce = async () => {
+        if (audio.paused) {
+          const ok = await tryPlay();
+          if (ok) {
+            document.removeEventListener("pointerdown", unlockOnce);
+            document.removeEventListener("touchstart", unlockOnce);
+          }
+        }
+      };
+      document.addEventListener("pointerdown", unlockOnce, { passive: true });
+      document.addEventListener("touchstart", unlockOnce, { passive: true });
 
       toggleBtn.onclick = async () => {
         if (audio.paused) {
-          try {
-            await audio.play();
-            toggleBtn.textContent = "⏸ Пауза";
-          } catch (e) {
-            label.textContent = "⚠️ Положи .mp3 в папку music/ на GitHub и нажми снова";
-          }
+          await tryPlay();
         } else {
           audio.pause();
           toggleBtn.textContent = "▶ Играть";
@@ -158,70 +253,55 @@
       };
 
       nextBtn.onclick = async () => {
-        loadTrack(idx + 1);
-        try {
-          await audio.play();
-          toggleBtn.textContent = "⏸ Пауза";
-        } catch (e) {}
+        setTrack(idx + 1);
+        await tryPlay();
       };
 
       audio.onended = () => nextBtn.click();
     })();
 
-    const ITEMS = [
-      { title: "🎅⚙️ Mihomo YAML (Smart Cascade + БС + Каскад) ✨", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/mihomo.yaml" },
-      { title: "🎄⚡ Облегчённая подписка sub2.txt (Топ-100) ❄️", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub2.txt" },
-      { title: "🎁📄 Полная TXT-подписка (sub.txt) 🔔", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt" },
-      { title: "🛡️☃️ Только обход БС (sub_bs.txt) ❄️", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub_bs.txt" },
-      { title: "👨‍👩‍👧‍👦🎄 Семейная подписка (family_mihomo.yaml) 🎁", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml" },
-      { title: "🛣️✨ Маршрутизация (road_do_not_enter.json) 🔔", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/road_dania/road_do_not_enter.json" }
+    const TILES = [
+      { title: "⚙️ Mihomo YAML", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/mihomo.yaml" },
+      { title: "⚡ sub2.txt", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub2.txt" },
+      { title: "📄 sub.txt", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt" },
+      { title: "🛡️ Только БС", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub_bs.txt" },
+      { title: "👨‍👩‍👧‍👦 Семья YAML", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml" },
+      { title: "🛣️ road_dania", url: "https://raw.githubusercontent.com/danlil230/codevpn-config/main/road_dania/road_do_not_enter.json" }
     ];
 
-    const box = document.getElementById("links-container");
-    ITEMS.forEach((it) => {
+    const gridEl = document.getElementById("tiles-container");
+    TILES.forEach((t) => {
       const card = document.createElement("div");
-      card.className = "link-card reveal";
+      card.className = "tile";
       card.innerHTML = `
-        <div class="link-title">${it.title}</div>
-        <div class="link-url">${it.url}</div>
-        <div class="row-btns">
-          <button class="copy-btn">📋 Скопировать 🎁</button>
-          <a class="open-btn" href="${it.url}" target="_blank" rel="noopener">🔗 Открыть 🎄</a>
+        <div class="tile-title">${t.title}</div>
+        <div class="tile-actions">
+          <button class="btn copy-btn">📋 Копировать</button>
+          <a class="btn open-btn" href="${t.url}" target="_blank" rel="noopener">🔗 Перейти</a>
         </div>
       `;
       const btn = card.querySelector(".copy-btn");
       btn.onclick = async () => {
         try {
-          await navigator.clipboard.writeText(it.url);
+          await navigator.clipboard.writeText(t.url);
         } catch (e) {
           const ta = document.createElement("textarea");
-          ta.value = it.url;
+          ta.value = t.url;
           document.body.appendChild(ta);
           ta.select();
           document.execCommand("copy");
           document.body.removeChild(ta);
         }
-        const oldTxt = btn.textContent;
-        btn.textContent = "✅ Скопировано! 🎅";
+        const prev = btn.textContent;
+        btn.textContent = "✅ Готово";
         btn.classList.add("copied");
         setTimeout(() => {
-          btn.textContent = oldTxt;
+          btn.textContent = prev;
           btn.classList.remove("copied");
-        }, 1500);
+        }, 1200);
       };
-      box.appendChild(card);
+      gridEl.appendChild(card);
     });
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 });
-
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
   </script>
 </body>
 </html>
