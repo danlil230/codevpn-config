@@ -1,3 +1,8 @@
 {
-  "tracks": []
+  "tracks": [
+    {
+      "title": "🎵 mp3",
+      "file": "./music/_________mp3.mp3"
+    }
+  ]
 }
