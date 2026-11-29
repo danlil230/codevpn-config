@@ -2,4 +2,4 @@
 
 * **⚙️ Семейный Mihomo YAML (`family_mihomo.yaml`):** `https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_mihomo.yaml`
 * **📄 Семейная TXT-подписка (`family_sub.txt`):** `https://raw.githubusercontent.com/danlil230/codevpn-config/main/relatives/family_sub.txt`
-* **🕒 Обновлено:** `29.11.2026 21:42:57`
+* **🕒 Обновлено:** `29.11.2026 23:09:26`
