@@ -1,8 +1,8 @@
 {
   "profile": "road_dania_do_not_enter",
-  "brand": "🎅 Santa VPN 3.15 🎄",
-  "version": "v3.15-NewYear-JsonSubEdition",
-  "updated_at": "29.11.2026 21:21:53",
+  "brand": "🎅 Santa VPN 3.16 🎄",
+  "version": "v3.16-NewYear-XrayJsonEdition",
+  "updated_at": "29.11.2026 21:42:57",
   "default_outbound": "PROXY",
   "rules": [
     {
