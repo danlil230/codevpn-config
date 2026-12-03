@@ -2,8 +2,8 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>🎅 Santa VPN 3.20 🎄</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>🎅 Santa VPN 3.22 🎄</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -12,7 +12,7 @@
       color: #ffffff;
       min-height: 100vh;
       margin: 0;
-      padding: 16px 14px 92px;
+      padding: 16px 14px 96px;
       overflow-x: hidden;
     }
     #snow-canvas {
@@ -22,6 +22,7 @@
       height: 100%;
       pointer-events: none;
       z-index: 1;
+      will-change: transform;
     }
     #boot-overlay {
       position: fixed;
@@ -37,7 +38,7 @@
     }
     #boot-overlay.done { opacity: 0; pointer-events: none; }
     #boot-logo {
-      font-size: 30px;
+      font-size: 28px;
       font-weight: 800;
       text-align: center;
       margin-top: 28px;
@@ -57,22 +58,77 @@
     @keyframes spinBrake { 0% { transform: rotate(0deg); } 75% { transform: rotate(540deg); } 100% { transform: rotate(540deg); } }
     .boot-caption { font-size: 13px; color: #d4d4d8; }
 
-    .wrap { position: relative; z-index: 5; max-width: 560px; margin: 0 auto; }
+    .wrap { position: relative; z-index: 5; max-width: 580px; margin: 0 auto; }
     .tab-view { display: none; flex-direction: column; gap: 12px; }
     .tab-view.active { display: flex; }
     .box {
-      background: rgba(16, 12, 14, 0.88);
+      background: rgba(16, 12, 14, 0.9);
       border: 1px solid #2b2226;
       border-radius: 16px;
       padding: 14px;
+      transform: translateZ(0);
     }
     .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .brand { font-size: 17px; font-weight: 800; color: #fffaf0; }
     .days-pill {
       background: #1d1416; border: 1px solid #3d282e;
       border-radius: 999px; padding: 6px 12px;
-      font-size: 13px; font-weight: 700; color: #fde68a; white-space: nowrap;
+      font-size: 12px; font-weight: 700; color: #fde68a; white-space: nowrap;
     }
+
+    .advent-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .advent-badge {
+      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: linear-gradient(90deg, #dc2626, #16a34a); color: #fff;
+    }
+    .advent-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin-top: 8px;
+    }
+    .day-cell {
+      background: #171013;
+      border: 1px solid #2f2227;
+      border-radius: 11px;
+      padding: 8px 4px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+      will-change: transform;
+    }
+    .day-cell:hover { transform: translateY(-2px); border-color: #6b4b54; }
+    .day-cell.today-gift {
+      background: linear-gradient(145deg, rgba(220,38,38,0.28), rgba(22,163,74,0.24));
+      border-color: #facc15;
+      box-shadow: 0 0 14px rgba(250, 204, 21, 0.22);
+    }
+    .day-cell.claimed { border-color: #22c55e; background: rgba(22, 163, 74, 0.15); }
+    .day-cell.locked { opacity: 0.45; cursor: not-allowed; }
+    .day-num { font-size: 13px; font-weight: 800; color: #fff; }
+    .day-sub { font-size: 10px; color: #d4d4d8; margin-top: 2px; }
+
+    .quest-box {
+      margin-top: 12px;
+      background: #120c0f;
+      border: 1px solid #3b262d;
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .quest-q { font-size: 13px; font-weight: 700; color: #fef08a; margin-bottom: 8px; line-height: 1.4; }
+    .quest-opts { display: flex; flex-direction: column; gap: 6px; }
+    button.opt-btn {
+      width: 100%; text-align: left; background: #1d1418; color: #fff;
+      border: 1px solid #36252c; border-radius: 10px; padding: 9px 11px;
+      font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    button.opt-btn:hover { background: #291b22; border-color: #6e4a56; }
+    .gift-card {
+      margin-top: 10px; padding: 10px 12px; border-radius: 12px;
+      background: rgba(22, 163, 74, 0.14); border: 1px solid #22c55e;
+      font-size: 12px; color: #dcfce7; word-break: break-all;
+    }
+
     .track-line { font-size: 13px; color: #d4d4d8; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .row { display: flex; gap: 8px; margin-top: 8px; }
     button.btn, a.btn {
@@ -86,7 +142,7 @@
 
     .tiles-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .tile {
-      background: rgba(16, 12, 14, 0.88); border: 1px solid #2b2226; border-radius: 16px;
+      background: rgba(16, 12, 14, 0.9); border: 1px solid #2b2226; border-radius: 16px;
       aspect-ratio: 1 / 1; padding: 12px; display: flex; flex-direction: column; justify-content: space-between;
     }
     .tile-title { font-size: 13px; font-weight: 700; line-height: 1.3; color: #f4f4f5; }
@@ -97,17 +153,16 @@
       display: flex; justify-content: center; z-index: 50; pointer-events: none;
     }
     .dock {
-      pointer-events: auto; background: rgba(20, 16, 18, 0.94); border: 1px solid #3a2b30;
+      pointer-events: auto; background: rgba(20, 16, 18, 0.95); border: 1px solid #3a2b30;
       border-radius: 999px; padding: 5px; display: flex; gap: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.85);
     }
     .dock-btn {
       border: none; background: transparent; color: #a1a1aa;
-      font-weight: 700; font-size: 13px; padding: 9px 18px; border-radius: 999px; cursor: pointer;
+      font-weight: 700; font-size: 12px; padding: 9px 14px; border-radius: 999px; cursor: pointer;
     }
     .dock-btn.active { background: #ffffff; color: #000000; }
     .tiny-meta { text-align: center; font-size: 11px; color: #8c8c96; }
 
-    /* Малюсенькая точка на правом боку экрана (3 клика для открытия админ-панели сайта) */
     #side-secret-dot {
       position: fixed;
       right: 4px;
@@ -145,36 +200,54 @@
   <div id="side-secret-dot" title=""></div>
 
   <div id="boot-overlay">
-    <div id="boot-logo">🎅 🎅 Santa VPN 3.20 🎄</div>
+    <div id="boot-logo">🎅 🎅 Santa VPN 3.22 🎄</div>
     <div class="boot-bottom">
       <div class="spinner-ring" id="boot-spinner"></div>
-      <div class="boot-caption">Погоди, хитрим</div>
+      <div class="boot-caption">Погоди, хитрим · 90 FPS 1080p</div>
     </div>
   </div>
 
   <div class="wrap">
     <div class="tab-view active" id="view-main">
       <div class="box top-bar">
-        <div class="brand">🎅 🎅 Santa VPN 3.20 🎄 ❄️</div>
+        <div class="brand">🎅 🎅 Santa VPN 3.22 🎄 ❄️</div>
         <div class="days-pill" id="ny-days-left">... дн.</div>
       </div>
 
       <div class="box">
-        <div style="font-weight:700; font-size:14px;">🎶 Новогодняя музыка 🎄</div>
+        <div class="advent-header">
+          <div style="font-weight:800; font-size:15px;">🗓️ Адвент-календарь до 31 декабря</div>
+          <div class="advent-badge">90 FPS · 1080p</div>
+        </div>
+        <div style="font-size:12px; color:#d4d4d8;">
+          Открывай дни с <b>3 декабря</b> по <b>31 декабря</b>, разгадай вопросики Деда Мороза и забери подарок — бесплатную индивидуальную ссылку в <code>santa_subs/</code> до конца декабря!
+        </div>
+        <div class="advent-grid" id="advent-grid"></div>
+        <div class="quest-box" id="quest-box" style="display:none;"></div>
+      </div>
+
+      <div class="box tiny-meta">
+        Обновлено: 03.12.2026 22:12:58 · Музыка переехала в «⚙️ Настройки → Новогодняя»
+      </div>
+    </div>
+
+    <div class="tab-view" id="view-servers">
+      <div class="tiles-grid" id="tiles-container"></div>
+    </div>
+
+    <div class="tab-view" id="view-settings">
+      <div class="box">
+        <div style="font-weight:800; font-size:15px;">🎶 Новогодняя</div>
+        <div style="font-size:12px; color:#a1a1aa; margin-top:2px;">Праздничный музыкальный плеер из папки <code>music/</code></div>
         <div class="track-line" id="track-label">Запуск трека...</div>
         <div class="row">
           <button class="btn m-btn" id="music-next">⏭ Следующий трек</button>
         </div>
         <audio id="ny-audio" playsinline preload="auto"></audio>
       </div>
-
       <div class="box tiny-meta">
-        Обновлено: 03.12.2026 21:03:37 · Срок: ∞ (до 5090 г.)
+        Общественные и личные подписки: ∞ (до 5090 г.) · Санта-подписки: до конца декабря
       </div>
-    </div>
-
-    <div class="tab-view" id="view-servers">
-      <div class="tiles-grid" id="tiles-container"></div>
     </div>
   </div>
 
@@ -204,45 +277,191 @@
 
   <div class="dock-wrap">
     <div class="dock">
-      <button class="dock-btn active" data-tab="main">🏠 Главное</button>
+      <button class="dock-btn active" data-tab="main">🎄 Адвент</button>
       <button class="dock-btn" data-tab="servers">🧩 Серверы</button>
+      <button class="dock-btn" data-tab="settings">⚙️ Настройки</button>
     </div>
   </div>
 
   <script>
-    (function initSnow() {
+    (function initSnow90Fps() {
       const canvas = document.getElementById("snow-canvas");
-      const ctx = canvas.getContext("2d");
+      const ctx = canvas.getContext("2d", { alpha: true });
       let w = canvas.width = window.innerWidth;
       let h = canvas.height = window.innerHeight;
       window.addEventListener("resize", () => {
         w = canvas.width = window.innerWidth;
         h = canvas.height = window.innerHeight;
       });
-      const flakes = Array.from({ length: 42 }, () => ({
+      const flakes = Array.from({ length: 48 }, () => ({
         x: Math.random() * w,
         y: Math.random() * h,
-        r: 1.3 + Math.random() * 2.2,
-        s: 0.6 + Math.random() * 1.2,
-        d: (Math.random() - 0.5) * 0.5
+        r: 1.2 + Math.random() * 2.1,
+        s: 0.55 + Math.random() * 1.15,
+        d: (Math.random() - 0.5) * 0.45
       }));
-      function draw() {
-        ctx.clearRect(0, 0, w, h);
-        ctx.fillStyle = "rgba(255, 250, 240, 0.72)";
-        ctx.beginPath();
-        for (const f of flakes) {
-          ctx.moveTo(f.x, f.y);
-          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-          f.y += f.s;
-          f.x += f.d;
-          if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
-          if (f.x > w) f.x = 0;
-          if (f.x < 0) f.x = w;
+      let lastFrame = 0;
+      const targetInterval = 1000 / 90;
+      function draw(now) {
+        if (!lastFrame || now - lastFrame >= targetInterval * 0.85) {
+          lastFrame = now;
+          ctx.clearRect(0, 0, w, h);
+          ctx.fillStyle = "rgba(255, 250, 240, 0.72)";
+          ctx.beginPath();
+          for (const f of flakes) {
+            ctx.moveTo(f.x, f.y);
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            f.y += f.s;
+            f.x += f.d;
+            if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
+            if (f.x > w) f.x = 0;
+            if (f.x < 0) f.x = w;
+          }
+          ctx.fill();
         }
-        ctx.fill();
         requestAnimationFrame(draw);
       }
-      draw();
+      requestAnimationFrame(draw);
+    })();
+
+    (function initAdventAndQuest() {
+      const now = new Date();
+      const isDec = now.getMonth() === 11;
+      const startDay = isDec ? Math.max(3, now.getDate()) : 3;
+      const gridEl = document.getElementById("advent-grid");
+      const questBox = document.getElementById("quest-box");
+      const STORAGE_KEY = "santa_advent_claimed_v322";
+      let claimedDays = [];
+      try { claimedDays = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); } catch (e) {}
+      if (!Array.isArray(claimedDays)) claimedDays = [];
+
+      const QUESTIONS = [
+        {
+          q: "🎅 Вопрос 1 от Деда Мороза: Какая стратегия балансировки в Xray JSON выбирает узел с наименьшим пингом?",
+          opts: ["random", "leastPing", "roundRobin"],
+          ok: 1
+        },
+        {
+          q: "❄️ Вопрос 2 от Деда Мороза: Куда складываются индивидуальные Санта-подписки до конца декабря?",
+          opts: ["в папку santa_subs/", "в корзину", "в /dev/null"],
+          ok: 0
+        },
+        {
+          q: "🎄 Вопрос 3 от Деда Мороза: Какой подарок ждёт за сегодняшний квест при запуске адвента?",
+          opts: ["бесплатная индивидуальная ссылка до конца декабря", "пустой блокнот", "только реклама"],
+          ok: 0
+        }
+      ];
+
+      function saveClaimed(dayNum) {
+        if (!claimedDays.includes(dayNum)) {
+          claimedDays.push(dayNum);
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(claimedDays)); } catch (e) {}
+        }
+      }
+
+      async function claimSantaGift(dayNum) {
+        saveClaimed(dayNum);
+        const slug = "santa_day" + dayNum + "_" + (localStorage.getItem("santa_slug_id") || (() => {
+          const id = "s" + Math.random().toString(36).slice(2, 8);
+          localStorage.setItem("santa_slug_id", id);
+          return id;
+        })());
+        let giftUrl = "https://raw.githubusercontent.com/" + ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/")[3] || "repo") + "/" + ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/")[4] || "user") + "/main/santa_subs/" + slug + "_sub.txt";
+        if ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".indexOf("raw.githubusercontent.com") !== -1) {
+          const parts = "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/");
+          giftUrl = `https://raw.githubusercontent.com/${parts[3]}/${parts[4]}/${parts[5]}/santa_subs/${slug}_sub.txt`;
+        }
+        try {
+          const resp = await fetch("http://127.0.0.1:8765/santa_sub", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ username: slug, day: dayNum, period: "until_dec_31" })
+          });
+          if (resp.ok) {
+            const data = await resp.json();
+            if (data && data.txt_url) giftUrl = data.txt_url;
+          }
+        } catch (e) {}
+
+        questBox.innerHTML = `
+          <div style="font-weight:800; color:#86efac; font-size:13px;">🎁 Квест разгадан! Подарок за ${dayNum} декабря открыт!</div>
+          <div style="font-size:12px; color:#d4d4d8; margin-top:4px;">
+            В честь запуска дарим бесплатную индивидуальную Санта-подписку в папке <code>santa_subs/</code> до конца декабря:
+          </div>
+          <div class="gift-card"><code>${giftUrl}</code></div>
+          <div class="row">
+            <button class="btn copy-btn" id="copy-gift-btn">📋 Скопировать Санта-ссылку</button>
+          </div>
+        `;
+        const cBtn = document.getElementById("copy-gift-btn");
+        if (cBtn) {
+          cBtn.onclick = async () => {
+            try { await navigator.clipboard.writeText(giftUrl); } catch (e) {}
+            cBtn.textContent = "✅ Скопировано";
+            setTimeout(() => { cBtn.textContent = "📋 Скопировать Санта-ссылку"; }, 1200);
+          };
+        }
+        renderGrid();
+      }
+
+      function startQuestForDay(dayNum) {
+        questBox.style.display = "block";
+        if (claimedDays.includes(dayNum)) {
+          claimSantaGift(dayNum);
+          return;
+        }
+        let step = 0;
+        function renderStep() {
+          const item = QUESTIONS[step % QUESTIONS.length];
+          questBox.innerHTML = `
+            <div style="font-size:11px; color:#a1a1aa; margin-bottom:4px;">🎅 Квест Деда Мороза · День ${dayNum} декабря · Вопрос ${step + 1} из ${QUESTIONS.length}</div>
+            <div class="quest-q">${item.q}</div>
+            <div class="quest-opts" id="q-opts"></div>
+            <div id="q-feedback" style="font-size:12px; color:#fda4af; margin-top:6px;"></div>
+          `;
+          const optsEl = document.getElementById("q-opts");
+          item.opts.forEach((optText, idx) => {
+            const b = document.createElement("button");
+            b.className = "opt-btn";
+            b.textContent = `${idx + 1}. ${optText}`;
+            b.onclick = () => {
+              if (idx === item.ok) {
+                step += 1;
+                if (step >= QUESTIONS.length) {
+                  claimSantaGift(dayNum);
+                } else {
+                  renderStep();
+                }
+              } else {
+                const fb = document.getElementById("q-feedback");
+                if (fb) fb.textContent = "❄️ Хо-хо, почти! Попробуй другой вариант ответа.";
+              }
+            };
+            optsEl.appendChild(b);
+          });
+        }
+        renderStep();
+      }
+
+      function renderGrid() {
+        gridEl.innerHTML = "";
+        for (let d = 3; d <= 31; d++) {
+          const cell = document.createElement("div");
+          const isToday = d === startDay;
+          const isClaimed = claimedDays.includes(d);
+          const isAvailable = d <= startDay;
+          cell.className = "day-cell" + (isToday ? " today-gift" : "") + (isClaimed ? " claimed" : "") + (!isAvailable ? " locked" : "");
+          const icon = isClaimed ? "🎁" : (isToday ? "🎅" : (isAvailable ? "🎄" : "🔒"));
+          const subTxt = isClaimed ? "Получен" : (isToday ? "Квест" : (isAvailable ? "День" : "Скоро"));
+          cell.innerHTML = `<div class="day-num">${icon} ${d}</div><div class="day-sub">${subTxt}</div>`;
+          if (isAvailable) {
+            cell.onclick = () => startQuestForDay(d);
+          }
+          gridEl.appendChild(cell);
+        }
+      }
+      renderGrid();
     })();
 
     (function initSecretSideDot() {
@@ -314,6 +533,7 @@
           const tab = b.dataset.tab;
           document.getElementById("view-main").classList.toggle("active", tab === "main");
           document.getElementById("view-servers").classList.toggle("active", tab === "servers");
+          document.getElementById("view-settings").classList.toggle("active", tab === "settings");
         };
       });
     })();
