@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-  <title>🎅 Santa VPN 3.22 🎄</title>
+  <title>🎅 Santa VPN 3.25 🎄</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -200,7 +200,7 @@
   <div id="side-secret-dot" title=""></div>
 
   <div id="boot-overlay">
-    <div id="boot-logo">🎅 🎅 Santa VPN 3.22 🎄</div>
+    <div id="boot-logo">🎅 🎅 Santa VPN 3.25 🎄</div>
     <div class="boot-bottom">
       <div class="spinner-ring" id="boot-spinner"></div>
       <div class="boot-caption">Погоди, хитрим · 90 FPS 1080p</div>
@@ -210,7 +210,7 @@
   <div class="wrap">
     <div class="tab-view active" id="view-main">
       <div class="box top-bar">
-        <div class="brand">🎅 🎅 Santa VPN 3.22 🎄 ❄️</div>
+        <div class="brand">🎅 🎅 Santa VPN 3.25 🎄 ❄️</div>
         <div class="days-pill" id="ny-days-left">... дн.</div>
       </div>
 
@@ -220,14 +220,14 @@
           <div class="advent-badge">90 FPS · 1080p</div>
         </div>
         <div style="font-size:12px; color:#d4d4d8;">
-          Открывай дни с <b>3 декабря</b> по <b>31 декабря</b>, разгадай вопросики Деда Мороза и забери подарок — бесплатную индивидуальную ссылку в <code>santa_subs/</code> до конца декабря!
+          Открывай дни с <b>4 декабря</b> по <b>31 декабря</b>: за 4 декабря — задачки и 48 часов с Dani AI, за 5 декабря — бонус +10 часов, за 6 декабря — статус по 48 дням!
         </div>
         <div class="advent-grid" id="advent-grid"></div>
         <div class="quest-box" id="quest-box" style="display:none;"></div>
       </div>
 
       <div class="box tiny-meta">
-        Обновлено: 04.12.2026 17:40:03 · Музыка переехала в «⚙️ Настройки → Новогодняя»
+        Обновлено: 04.12.2026 19:48:08 · TCP+HEAD+GET проверка · Музыка в «⚙️ Настройки → Новогодняя»
       </div>
     </div>
 
@@ -327,31 +327,40 @@
     (function initAdventAndQuest() {
       const now = new Date();
       const isDec = now.getMonth() === 11;
-      const startDay = isDec ? Math.max(3, now.getDate()) : 3;
+      const startDay = isDec ? Math.max(4, Math.min(31, now.getDate())) : 4;
       const gridEl = document.getElementById("advent-grid");
       const questBox = document.getElementById("quest-box");
-      const STORAGE_KEY = "santa_advent_claimed_v322";
+      const STORAGE_KEY = "santa_advent_claimed_v325";
       let claimedDays = [];
       try { claimedDays = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); } catch (e) {}
       if (!Array.isArray(claimedDays)) claimedDays = [];
 
       const QUESTIONS = [
         {
-          q: "🎅 Вопрос 1 от Деда Мороза: Какая стратегия балансировки в Xray JSON выбирает узел с наименьшим пингом?",
-          opts: ["random", "leastPing", "roundRobin"],
-          ok: 1
-        },
-        {
-          q: "❄️ Вопрос 2 от Деда Мороза: Куда складываются индивидуальные Санта-подписки до конца декабря?",
-          opts: ["в папку santa_subs/", "в корзину", "в /dev/null"],
+          q: "🎅 Задачка 1 от Деда Мороза: Какой этап проверки идёт сразу после мостика TCP connect?",
+          opts: ["HTTP HEAD", "FTP QUIT", "Удаление конфига"],
           ok: 0
         },
         {
-          q: "🎄 Вопрос 3 от Деда Мороза: Какой подарок ждёт за сегодняшний квест при запуске адвента?",
-          opts: ["бесплатная индивидуальная ссылка до конца декабря", "пустой блокнот", "только реклама"],
+          q: "❄️ Задачка 2 от Деда Мороза: Зачем в конце добавляется HTTP GET проверка?",
+          opts: ["Для точности отбора узлов", "Чтобы выключить экран", "Чтобы стереть базу"],
+          ok: 0
+        },
+        {
+          q: "🎄 Задачка 3 от Деда Мороза: Куда нужно скинуть скопированный айдишник?",
+          opts: ["В чатик, куда бот уже добавлен", "В спам-папку", "Никуда не кидать"],
           ok: 0
         }
       ];
+
+      function getOrCreateUserId() {
+        let uid = localStorage.getItem("santa_user_id_48h");
+        if (!uid) {
+          uid = String(Math.floor(100000000 + Math.random() * 899999999));
+          localStorage.setItem("santa_user_id_48h", uid);
+        }
+        return uid;
+      }
 
       function saveClaimed(dayNum) {
         if (!claimedDays.includes(dayNum)) {
@@ -360,62 +369,124 @@
         }
       }
 
-      async function claimSantaGift(dayNum) {
-        saveClaimed(dayNum);
-        const slug = "santa_day" + dayNum + "_" + (localStorage.getItem("santa_slug_id") || (() => {
-          const id = "s" + Math.random().toString(36).slice(2, 8);
-          localStorage.setItem("santa_slug_id", id);
-          return id;
-        })());
-        let giftUrl = "https://raw.githubusercontent.com/" + ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/")[3] || "repo") + "/" + ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/")[4] || "user") + "/main/santa_subs/" + slug + "_sub.txt";
+      async function claimDay4Gift() {
+        saveClaimed(4);
+        const userId = getOrCreateUserId();
+        const slug = "santa_day4_u" + userId;
+        let subUrl = "./santa_subs/" + slug + "_sub.txt";
         if ("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".indexOf("raw.githubusercontent.com") !== -1) {
           const parts = "https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt".split("/");
-          giftUrl = `https://raw.githubusercontent.com/${parts[3]}/${parts[4]}/${parts[5]}/santa_subs/${slug}_sub.txt`;
+          subUrl = `https://raw.githubusercontent.com/${parts[3]}/${parts[4]}/${parts[5]}/santa_subs/${slug}_sub.txt`;
         }
         try {
           const resp = await fetch("http://127.0.0.1:8765/santa_sub", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ username: slug, day: dayNum, period: "until_dec_31" })
+            body: JSON.stringify({ username: slug, day: 4, hours: 48, period: "48 часов (Dani AI)" })
           });
           if (resp.ok) {
             const data = await resp.json();
-            if (data && data.txt_url) giftUrl = data.txt_url;
+            if (data && data.txt_url) subUrl = data.txt_url;
           }
         } catch (e) {}
 
         questBox.innerHTML = `
-          <div style="font-weight:800; color:#86efac; font-size:13px;">🎁 Квест разгадан! Подарок за ${dayNum} декабря открыт!</div>
-          <div style="font-size:12px; color:#d4d4d8; margin-top:4px;">
-            В честь запуска дарим бесплатную индивидуальную Санта-подписку в папке <code>santa_subs/</code> до конца декабря:
+          <div style="font-weight:800; color:#fde047; font-size:13px; line-height:1.45;">
+            Бу-бух! Тебе дано 48 часов испытать нашего бота в чате. Просто скопируй айпишник, то есть айдишник, скинь его в чатик, бот туда уже добавлен, и тебе откроется небольшой доступ с нашим небольшим Dani AI.
           </div>
-          <div class="gift-card"><code>${giftUrl}</code></div>
+          <div class="gift-card">
+            <div><b>Твой айдишник (ID):</b> <code>${userId}</code></div>
+            <div style="margin-top:6px;"><b>Тестовая подписка (48 ч):</b> <code>${subUrl}</code></div>
+          </div>
           <div class="row">
-            <button class="btn copy-btn" id="copy-gift-btn">📋 Скопировать Санта-ссылку</button>
+            <button class="btn copy-btn" id="copy-id-btn">📋 Скопировать айдишник</button>
+            <button class="btn m-btn" id="copy-sub48-btn">🔗 Копировать ссылку</button>
           </div>
         `;
-        const cBtn = document.getElementById("copy-gift-btn");
-        if (cBtn) {
-          cBtn.onclick = async () => {
-            try { await navigator.clipboard.writeText(giftUrl); } catch (e) {}
-            cBtn.textContent = "✅ Скопировано";
-            setTimeout(() => { cBtn.textContent = "📋 Скопировать Санта-ссылку"; }, 1200);
+        const idBtn = document.getElementById("copy-id-btn");
+        if (idBtn) {
+          idBtn.onclick = async () => {
+            try { await navigator.clipboard.writeText(userId); } catch (e) {}
+            idBtn.textContent = "✅ ID скопирован";
+            setTimeout(() => { idBtn.textContent = "📋 Скопировать айдишник"; }, 1300);
+          };
+        }
+        const subBtn = document.getElementById("copy-sub48-btn");
+        if (subBtn) {
+          subBtn.onclick = async () => {
+            try { await navigator.clipboard.writeText(subUrl); } catch (e) {}
+            subBtn.textContent = "✅ Ссылка скопирована";
+            setTimeout(() => { subBtn.textContent = "🔗 Копировать ссылку"; }, 1300);
           };
         }
         renderGrid();
       }
 
-      function startQuestForDay(dayNum) {
+      async function claimDay5JokeAnd10h() {
+        saveClaimed(5);
+        const userId = getOrCreateUserId();
+        try {
+          await fetch("http://127.0.0.1:8765/santa_bonus_10h", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ user_id: Number(userId), hours: 10, day: 5 })
+          });
+        } catch (e) {}
+
+        questBox.innerHTML = `
+          <div style="font-weight:800; color:#86efac; font-size:14px; line-height:1.5;">
+            Хо-хо, пустота. Шучу. Тут тебе мы продлили твою основную подписку на 10 часов.
+          </div>
+          <div class="gift-card">
+            🎄 Без заданий — бонус <b>+10 часов</b> к основной подписке активирован (ID: <code>${userId}</code>).
+          </div>
+          <div class="row">
+            <button class="btn copy-btn" id="copy-main-sub-btn">📋 Скопировать основную подписку</button>
+          </div>
+        `;
+        const mBtn = document.getElementById("copy-main-sub-btn");
+        if (mBtn) {
+          mBtn.onclick = async () => {
+            try { await navigator.clipboard.writeText("https://raw.githubusercontent.com/danlil230/codevpn-config/main/sub.txt"); } catch (e) {}
+            mBtn.textContent = "✅ Основная скопирована";
+            setTimeout(() => { mBtn.textContent = "📋 Скопировать основную подписку"; }, 1300);
+          };
+        }
+        renderGrid();
+      }
+
+      function openDay6Wait() {
+        saveClaimed(6);
+        questBox.innerHTML = `
+          <div style="font-weight:800; color:#fde68a; font-size:14px; line-height:1.5;">
+            Подожди. Мы уже хотели выдать 48 дней свидания AI, но пока не получается.
+          </div>
+          <div class="gift-card">
+            ⏳ Без заданий — следи за обновлениями, скоро всё донастроим!
+          </div>
+        `;
+        renderGrid();
+      }
+
+      function openDay(dayNum) {
         questBox.style.display = "block";
-        if (claimedDays.includes(dayNum)) {
-          claimSantaGift(dayNum);
+        if (dayNum >= 6) {
+          openDay6Wait();
+          return;
+        }
+        if (dayNum === 5) {
+          claimDay5JokeAnd10h();
+          return;
+        }
+        if (claimedDays.includes(4)) {
+          claimDay4Gift();
           return;
         }
         let step = 0;
         function renderStep() {
           const item = QUESTIONS[step % QUESTIONS.length];
           questBox.innerHTML = `
-            <div style="font-size:11px; color:#a1a1aa; margin-bottom:4px;">🎅 Квест Деда Мороза · День ${dayNum} декабря · Вопрос ${step + 1} из ${QUESTIONS.length}</div>
+            <div style="font-size:11px; color:#a1a1aa; margin-bottom:4px;">🎅 Задачки за 4 декабря · Шаг ${step + 1} из ${QUESTIONS.length}</div>
             <div class="quest-q">${item.q}</div>
             <div class="quest-opts" id="q-opts"></div>
             <div id="q-feedback" style="font-size:12px; color:#fda4af; margin-top:6px;"></div>
@@ -429,13 +500,13 @@
               if (idx === item.ok) {
                 step += 1;
                 if (step >= QUESTIONS.length) {
-                  claimSantaGift(dayNum);
+                  claimDay4Gift();
                 } else {
                   renderStep();
                 }
               } else {
                 const fb = document.getElementById("q-feedback");
-                if (fb) fb.textContent = "❄️ Хо-хо, почти! Попробуй другой вариант ответа.";
+                if (fb) fb.textContent = "❄️ Хо-хо, не совсем так! Попробуй другой вариант.";
               }
             };
             optsEl.appendChild(b);
@@ -446,17 +517,33 @@
 
       function renderGrid() {
         gridEl.innerHTML = "";
-        for (let d = 3; d <= 31; d++) {
+        for (let d = 4; d <= 31; d++) {
           const cell = document.createElement("div");
           const isToday = d === startDay;
           const isClaimed = claimedDays.includes(d);
           const isAvailable = d <= startDay;
           cell.className = "day-cell" + (isToday ? " today-gift" : "") + (isClaimed ? " claimed" : "") + (!isAvailable ? " locked" : "");
-          const icon = isClaimed ? "🎁" : (isToday ? "🎅" : (isAvailable ? "🎄" : "🔒"));
-          const subTxt = isClaimed ? "Получен" : (isToday ? "Квест" : (isAvailable ? "День" : "Скоро"));
+          let icon = "🎄";
+          let subTxt = "День";
+          if (d >= 6 && isAvailable) {
+            icon = isClaimed ? "⏳" : "⌛";
+            subTxt = "Подожди";
+          } else if (d === 5 && isAvailable) {
+            icon = isClaimed ? "🎁" : "😂";
+            subTxt = "+10 ч";
+          } else if (isClaimed) {
+            icon = "🎁";
+            subTxt = "Открыто";
+          } else if (isToday) {
+            icon = "🎅";
+            subTxt = "Задачи";
+          } else if (!isAvailable) {
+            icon = "🔒";
+            subTxt = "Скоро";
+          }
           cell.innerHTML = `<div class="day-num">${icon} ${d}</div><div class="day-sub">${subTxt}</div>`;
           if (isAvailable) {
-            cell.onclick = () => startQuestForDay(d);
+            cell.onclick = () => openDay(d);
           }
           gridEl.appendChild(cell);
         }
